@@ -1,0 +1,194 @@
+import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import type { LearningLanguage } from '../../core/database/database'
+import type { Settings } from '../../core/storage/settings'
+import { Vocabulary } from '../vocabulary/Vocabulary'
+import { Phrases } from '../phrases/Phrases'
+import { Grammar } from '../grammar/Grammar'
+import { Conversations } from '../conversation/Conversations'
+import { Listening } from '../listening/Listening'
+import { Exercises } from '../exercises/Exercises'
+import { getLevels, getTopic, getTopics } from './catalog'
+
+import { contentSections, type ContentSection } from './sections'
+
+export function Topics({
+  settings,
+  initialTopicId,
+  onBackToList,
+  section,
+  onOpenSection,
+}: {
+  settings: Settings
+  initialTopicId?: string | null
+  onBackToList?: () => void
+  section?: ContentSection
+  onOpenSection?: (section: ContentSection, topicId: string) => void
+}) {
+  const language = settings.learningLanguage
+  const interfaceLanguage = settings.interfaceLanguage
+  const { t } = useTranslation()
+  const [filters, setFilters] = useState<Record<LearningLanguage, string>>({
+    en: '',
+    zh: '',
+  })
+  const [selected, setSelected] = useState<
+    Record<LearningLanguage, string | null>
+  >(() => ({
+    en: settings.learningLanguage === 'en' ? (initialTopicId ?? null) : null,
+    zh: settings.learningLanguage === 'zh' ? (initialTopicId ?? null) : null,
+  }))
+  const level = filters[language]
+  let topics
+  let topic
+  try {
+    topics = getTopics(language, level)
+    topic = selected[language]
+      ? getTopic(language, selected[language])
+      : undefined
+  } catch {
+    return (
+      <p role="alert" className="notice error">
+        {t('topicsError')}
+      </p>
+    )
+  }
+  if (topic) {
+    return (
+      <section
+        key="detail"
+        className="topic-detail"
+        aria-labelledby="topic-detail-heading"
+      >
+        <button
+          className="topic-back"
+          onClick={() => {
+            setSelected((current) => ({ ...current, [language]: null }))
+            onBackToList?.()
+            window.scrollTo({ top: 0 })
+          }}
+        >
+          {t('backToTopics')}
+        </button>
+        <div className="topic-card">
+          <span className="topic-level">{topic.level}</span>
+          <h1 id="topic-detail-heading">{topic.title[interfaceLanguage]}</h1>
+          <p>{topic.description[interfaceLanguage]}</p>
+          {!section && (
+            <>
+              <h2>{t('topicGoals')}</h2>
+              <ul>
+                {topic.goals[interfaceLanguage].map((goal) => (
+                  <li key={goal}>{goal}</li>
+                ))}
+              </ul>
+              <div className="topic-sections">
+                {contentSections.map((item) => (
+                  <button
+                    type="button"
+                    className="topic-open"
+                    key={item}
+                    onClick={() => onOpenSection?.(item, topic.id)}
+                  >
+                    {t(item)}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+          {section === 'vocabulary' && (
+            <Vocabulary
+              key={`${language}:${topic.id}`}
+              topicId={topic.id}
+              settings={settings}
+            />
+          )}
+          {(section === 'chunks' || section === 'sentencePatterns') && (
+            <Phrases
+              key={`${language}:${topic.id}:${section}`}
+              topicId={topic.id}
+              settings={settings}
+              type={section === 'chunks' ? 'CHUNK' : 'SENTENCE_PATTERN'}
+            />
+          )}
+          {section === 'grammar' && (
+            <Grammar
+              key={`${language}:${topic.id}`}
+              topicId={topic.id}
+              settings={settings}
+            />
+          )}
+          {section === 'conversations' && (
+            <Conversations
+              key={`${language}:${topic.id}`}
+              topicId={topic.id}
+              settings={settings}
+            />
+          )}
+          {section === 'listening' && (
+            <Listening
+              key={`${language}:${topic.id}`}
+              topicId={topic.id}
+              settings={settings}
+            />
+          )}
+          {section === 'exercises' && (
+            <Exercises
+              key={`${language}:${topic.id}`}
+              topicId={topic.id}
+              settings={settings}
+            />
+          )}
+        </div>
+      </section>
+    )
+  }
+  return (
+    <section key="list" aria-labelledby="topics-heading">
+      <div className="topics-header">
+        <div>
+          <h1 id="topics-heading">{t(section ?? 'topics')}</h1>
+          <p>{t('topicsIntro')}</p>
+        </div>
+        <label>
+          {t('filterLevel')}
+          <select
+            value={level}
+            onChange={(event) =>
+              setFilters({ ...filters, [language]: event.target.value })
+            }
+          >
+            <option value="">{t('allLevels')}</option>
+            {getLevels(language).map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+      {topics.length === 0 ? (
+        <p className="notice">{t('noTopics')}</p>
+      ) : (
+        <div className="topic-grid">
+          {topics.map((topic) => (
+            <article className="topic-card" key={topic.id}>
+              <span className="topic-level">{topic.level}</span>
+              <h2>{topic.title[interfaceLanguage]}</h2>
+              <p>{topic.description[interfaceLanguage]}</p>
+              <button
+                className="topic-open"
+                onClick={() =>
+                  setSelected({ ...selected, [language]: topic.id })
+                }
+                aria-label={`${t('viewTopic')}: ${topic.title[interfaceLanguage]}`}
+              >
+                {t('viewTopic')}
+              </button>
+            </article>
+          ))}
+        </div>
+      )}
+    </section>
+  )
+}

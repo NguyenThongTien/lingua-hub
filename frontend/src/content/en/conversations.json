@@ -1,0 +1,122 @@
+[
+  {
+    "id": "en-greetings-conversation01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "title": {
+      "vi": "Làm quen",
+      "en": "Meeting someone",
+      "zh": "结识新朋友"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Hello! My name is Linh.",
+        "translation": {
+          "vi": "Xin chào! Tôi tên là Linh.",
+          "en": "Hello! My name is Linh.",
+          "zh": "你好！我叫玲。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Hello! Nice to meet you.",
+        "translation": {
+          "vi": "Xin chào! Rất vui được gặp bạn.",
+          "en": "Hello! Nice to meet you.",
+          "zh": "你好！很高兴见到你。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-family-conversation01",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Giới thiệu gia đình",
+      "en": "Introducing family",
+      "zh": "介绍家人"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "This is my sister.",
+        "translation": {
+          "vi": "Đây là chị gái tôi.",
+          "en": "This is my sister.",
+          "zh": "这是我的姐姐。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Nice to meet you!",
+        "translation": {
+          "vi": "Rất vui được gặp bạn!",
+          "en": "Nice to meet you!",
+          "zh": "很高兴见到你！"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-food-conversation01",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Gọi đồ ăn",
+      "en": "Ordering food",
+      "zh": "点餐"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I would like rice, please.",
+        "translation": {
+          "vi": "Cho tôi cơm nhé.",
+          "en": "I would like rice, please.",
+          "zh": "请给我米饭。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Would you like some water?",
+        "translation": {
+          "vi": "Bạn có muốn uống nước không?",
+          "en": "Would you like some water?",
+          "zh": "你想喝点水吗？"
+        }
+      }
+    ]
+  },
+  {
+    "id": "en-travel-conversation01",
+    "language": "en",
+    "topicId": "en-travel",
+    "title": {
+      "vi": "Hỏi đường",
+      "en": "Asking directions",
+      "zh": "问路"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Where is the station?",
+        "translation": {
+          "vi": "Nhà ga ở đâu?",
+          "en": "Where is the station?",
+          "zh": "车站在哪里？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "It is near the park.",
+        "translation": {
+          "vi": "Nó ở gần công viên.",
+          "en": "It is near the park.",
+          "zh": "它在公园附近。"
+        }
+      }
+    ]
+  }
+]

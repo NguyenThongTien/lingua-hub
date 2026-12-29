@@ -1,0 +1,146 @@
+[
+  {
+    "id": "en-greetings-v01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "word": "hello",
+    "phonetic": "/həˈloʊ/",
+    "meaning": {
+      "vi": "xin chào",
+      "en": "a greeting",
+      "zh": "你好"
+    }
+  },
+  {
+    "id": "en-greetings-v02",
+    "language": "en",
+    "topicId": "en-greetings",
+    "word": "goodbye",
+    "phonetic": "/ˌɡʊdˈbaɪ/",
+    "meaning": {
+      "vi": "tạm biệt",
+      "en": "a farewell",
+      "zh": "再见"
+    }
+  },
+  {
+    "id": "en-greetings-v03",
+    "language": "en",
+    "topicId": "en-greetings",
+    "word": "name",
+    "phonetic": "/neɪm/",
+    "meaning": {
+      "vi": "tên",
+      "en": "a person’s name",
+      "zh": "名字"
+    }
+  },
+  {
+    "id": "en-family-v01",
+    "language": "en",
+    "topicId": "en-family",
+    "word": "mother",
+    "phonetic": "/ˈmʌðər/",
+    "meaning": {
+      "vi": "mẹ",
+      "en": "female parent",
+      "zh": "母亲"
+    }
+  },
+  {
+    "id": "en-family-v02",
+    "language": "en",
+    "topicId": "en-family",
+    "word": "father",
+    "phonetic": "/ˈfɑːðər/",
+    "meaning": {
+      "vi": "bố",
+      "en": "male parent",
+      "zh": "父亲"
+    }
+  },
+  {
+    "id": "en-family-v03",
+    "language": "en",
+    "topicId": "en-family",
+    "word": "sister",
+    "phonetic": "/ˈsɪstər/",
+    "meaning": {
+      "vi": "chị hoặc em gái",
+      "en": "female sibling",
+      "zh": "姐妹"
+    }
+  },
+  {
+    "id": "en-food-v01",
+    "language": "en",
+    "topicId": "en-food",
+    "word": "water",
+    "phonetic": "/ˈwɔːtər/",
+    "meaning": {
+      "vi": "nước",
+      "en": "water",
+      "zh": "水"
+    }
+  },
+  {
+    "id": "en-food-v02",
+    "language": "en",
+    "topicId": "en-food",
+    "word": "bread",
+    "phonetic": "/bred/",
+    "meaning": {
+      "vi": "bánh mì",
+      "en": "bread",
+      "zh": "面包"
+    }
+  },
+  {
+    "id": "en-food-v03",
+    "language": "en",
+    "topicId": "en-food",
+    "word": "rice",
+    "phonetic": "/raɪs/",
+    "meaning": {
+      "vi": "cơm; gạo",
+      "en": "rice",
+      "zh": "米饭；大米"
+    }
+  },
+  {
+    "id": "en-travel-v01",
+    "language": "en",
+    "topicId": "en-travel",
+    "word": "station",
+    "phonetic": "/ˈsteɪʃən/",
+    "meaning": {
+      "vi": "nhà ga",
+      "en": "a station",
+      "zh": "车站"
+    }
+  },
+  {
+    "id": "en-travel-v02",
+    "language": "en",
+    "topicId": "en-travel",
+    "word": "ticket",
+    "phonetic": "/ˈtɪkɪt/",
+    "meaning": {
+      "vi": "vé",
+      "en": "a ticket",
+      "zh": "票"
+    }
+  },
+  {
+    "id": "en-travel-v03",
+    "language": "en",
+    "topicId": "en-travel",
+    "word": "map",
+    "phonetic": "/mæp/",
+    "meaning": {
+      "vi": "bản đồ",
+      "en": "a map",
+      "zh": "地图"
+    }
+  }
+]

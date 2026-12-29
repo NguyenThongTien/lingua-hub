@@ -1,0 +1,118 @@
+[
+  {
+    "id": "en-greetings-c01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "type": "CHUNK",
+    "text": "Nice to meet you",
+    "phonetic": "/naɪs tə miːt juː/",
+    "meaning": {
+      "vi": "Rất vui được gặp bạn",
+      "en": "A friendly greeting when meeting someone",
+      "zh": "很高兴见到你"
+    },
+    "vocabularyIds": ["en-greetings-v03"]
+  },
+  {
+    "id": "en-greetings-p02",
+    "language": "en",
+    "topicId": "en-greetings",
+    "type": "SENTENCE_PATTERN",
+    "text": "My name is …",
+    "phonetic": "/maɪ neɪm ɪz/",
+    "meaning": {
+      "vi": "Tên tôi là …",
+      "en": "Use this to introduce your name",
+      "zh": "我叫……"
+    },
+    "vocabularyIds": ["en-greetings-v03"],
+    "example": "My name is Linh."
+  },
+  {
+    "id": "en-family-c01",
+    "language": "en",
+    "topicId": "en-family",
+    "type": "CHUNK",
+    "text": "my mother",
+    "phonetic": "/maɪ ˈmʌðər/",
+    "meaning": {
+      "vi": "mẹ của tôi",
+      "en": "referring to your mother",
+      "zh": "我的母亲"
+    },
+    "vocabularyIds": ["en-family-v01"]
+  },
+  {
+    "id": "en-family-p02",
+    "language": "en",
+    "topicId": "en-family",
+    "type": "SENTENCE_PATTERN",
+    "text": "This is my …",
+    "phonetic": "/ðɪs ɪz maɪ/",
+    "meaning": {
+      "vi": "Đây là … của tôi",
+      "en": "Use this to introduce someone",
+      "zh": "这是我的……"
+    },
+    "vocabularyIds": ["en-family-v03"],
+    "example": "This is my sister."
+  },
+  {
+    "id": "en-food-c01",
+    "language": "en",
+    "topicId": "en-food",
+    "type": "CHUNK",
+    "text": "a glass of water",
+    "phonetic": "/ə ɡlæs əv ˈwɔːtər/",
+    "meaning": {
+      "vi": "một ly nước",
+      "en": "a serving of water",
+      "zh": "一杯水"
+    },
+    "vocabularyIds": ["en-food-v01"]
+  },
+  {
+    "id": "en-food-p02",
+    "language": "en",
+    "topicId": "en-food",
+    "type": "SENTENCE_PATTERN",
+    "text": "I would like …",
+    "phonetic": "/aɪ wʊd laɪk/",
+    "meaning": {
+      "vi": "Tôi muốn …",
+      "en": "Use this to politely ask for food or drink",
+      "zh": "我想要……"
+    },
+    "vocabularyIds": ["en-food-v03"],
+    "example": "I would like rice."
+  },
+  {
+    "id": "en-travel-c01",
+    "language": "en",
+    "topicId": "en-travel",
+    "type": "CHUNK",
+    "text": "train station",
+    "phonetic": "/treɪn ˈsteɪʃən/",
+    "meaning": {
+      "vi": "nhà ga xe lửa",
+      "en": "a station for trains",
+      "zh": "火车站"
+    },
+    "vocabularyIds": ["en-travel-v01"]
+  },
+  {
+    "id": "en-travel-p02",
+    "language": "en",
+    "topicId": "en-travel",
+    "type": "SENTENCE_PATTERN",
+    "text": "Where is the …?",
+    "phonetic": "/wer ɪz ðə/",
+    "meaning": {
+      "vi": "… ở đâu?",
+      "en": "Use this to ask where a place is",
+      "zh": "……在哪里？"
+    },
+    "vocabularyIds": ["en-travel-v01"],
+    "example": "Where is the station?"
+  }
+]

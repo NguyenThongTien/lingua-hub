@@ -1,0 +1,94 @@
+[
+  {
+    "id": "en-greetings",
+    "language": "en",
+    "level": "A1",
+    "title": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    },
+    "description": {
+      "vi": "Lời chào và giới thiệu bản thân",
+      "en": "Greetings and introductions",
+      "zh": "问候与自我介绍"
+    },
+    "goals": {
+      "vi": ["Chào hỏi theo tình huống", "Giới thiệu tên và làm quen"],
+      "en": [
+        "Greet people in common situations",
+        "Introduce yourself and meet others"
+      ],
+      "zh": ["在常见场合问候他人", "介绍自己并结识他人"]
+    }
+  },
+  {
+    "id": "en-family",
+    "language": "en",
+    "level": "A1",
+    "title": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    },
+    "description": {
+      "vi": "Những người thân trong gia đình",
+      "en": "People in your family",
+      "zh": "家人"
+    },
+    "goals": {
+      "vi": ["Gọi tên các thành viên trong gia đình", "Giới thiệu người thân"],
+      "en": ["Name family members", "Introduce your family"],
+      "zh": ["称呼家庭成员", "介绍家人"]
+    }
+  },
+  {
+    "id": "en-food",
+    "language": "en",
+    "level": "A2",
+    "title": {
+      "vi": "Ăn uống",
+      "en": "Food and drink",
+      "zh": "饮食"
+    },
+    "description": {
+      "vi": "Món ăn và đồ uống thường ngày",
+      "en": "Everyday food and drinks",
+      "zh": "日常食物和饮品"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết món ăn và đồ uống",
+        "Gọi món trong tình huống thường ngày"
+      ],
+      "en": ["Identify food and drinks", "Order food in everyday situations"],
+      "zh": ["认识食物和饮品", "在日常场合点餐"]
+    }
+  },
+  {
+    "id": "en-travel",
+    "language": "en",
+    "level": "B1",
+    "title": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    },
+    "description": {
+      "vi": "Di chuyển và khám phá địa điểm",
+      "en": "Getting around and exploring places",
+      "zh": "出行和探索地方"
+    },
+    "goals": {
+      "vi": [
+        "Hỏi đường và phương tiện di chuyển",
+        "Trao đổi thông tin khi đi du lịch"
+      ],
+      "en": [
+        "Ask for directions and transport",
+        "Exchange information while travelling"
+      ],
+      "zh": ["询问路线和交通方式", "旅行时交流信息"]
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "en-greetings-listening01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "title": {
+      "vi": "Gặp bạn mới",
+      "en": "Meeting someone",
+      "zh": "认识新朋友"
+    },
+    "transcript": "Hello! My name is Linh. Nice to meet you.",
+    "translation": {
+      "vi": "Xin chào! Tôi tên là Linh. Rất vui được gặp bạn.",
+      "en": "Hello! My name is Linh. Nice to meet you.",
+      "zh": "你好！我叫玲。很高兴见到你。"
+    }
+  },
+  {
+    "id": "en-family-listening01",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Giới thiệu gia đình",
+      "en": "Introducing family",
+      "zh": "介绍家人"
+    },
+    "transcript": "This is my sister. We live with our mother.",
+    "translation": {
+      "vi": "Đây là chị gái tôi. Chúng tôi sống cùng mẹ.",
+      "en": "This is my sister. We live with our mother.",
+      "zh": "这是我的姐姐。我们和妈妈一起住。"
+    }
+  },
+  {
+    "id": "en-food-listening01",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Bữa trưa",
+      "en": "Lunch",
+      "zh": "午餐"
+    },
+    "transcript": "I would like rice and a glass of water, please.",
+    "translation": {
+      "vi": "Cho tôi cơm và một ly nước nhé.",
+      "en": "I would like rice and a glass of water, please.",
+      "zh": "请给我米饭和一杯水。"
+    }
+  },
+  {
+    "id": "en-travel-listening01",
+    "language": "en",
+    "topicId": "en-travel",
+    "title": {
+      "vi": "Tìm nhà ga",
+      "en": "Finding the station",
+      "zh": "寻找车站"
+    },
+    "transcript": "Where is the station? It is near the park.",
+    "translation": {
+      "vi": "Nhà ga ở đâu? Nó ở gần công viên.",
+      "en": "Where is the station? It is near the park.",
+      "zh": "车站在哪里？它在公园附近。"
+    }
+  }
+]

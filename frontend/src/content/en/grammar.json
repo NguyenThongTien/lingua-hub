@@ -1,0 +1,106 @@
+[
+  {
+    "id": "en-greetings-g01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "title": {
+      "vi": "Giới thiệu tên với “be”",
+      "en": "Introducing a name with “be”",
+      "zh": "用 be 介绍名字"
+    },
+    "explanation": {
+      "vi": "My name + is + tên. Dùng is vì name là danh từ số ít.",
+      "en": "Use “is” after the singular noun “name”.",
+      "zh": "name 是单数名词，因此后面用 is。"
+    },
+    "examples": [
+      {
+        "text": "My name is Linh.",
+        "translation": {
+          "vi": "Tên tôi là Linh.",
+          "en": "My name is Linh.",
+          "zh": "我叫玲。"
+        }
+      }
+    ],
+    "phraseIds": ["en-greetings-p02"]
+  },
+  {
+    "id": "en-family-g01",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Giới thiệu người với “This is”",
+      "en": "Introducing someone with “This is”",
+      "zh": "用 This is 介绍某人"
+    },
+    "explanation": {
+      "vi": "Dùng “This is” để giới thiệu một người; đặt danh từ hoặc cụm danh từ sau is.",
+      "en": "Use “This is” to introduce someone, followed by a noun phrase.",
+      "zh": "用 This is 介绍某人，is 后接名词短语。"
+    },
+    "examples": [
+      {
+        "text": "This is my sister.",
+        "translation": {
+          "vi": "Đây là chị gái tôi.",
+          "en": "This is my sister.",
+          "zh": "这是我的姐姐。"
+        }
+      }
+    ],
+    "phraseIds": ["en-family-p02"]
+  },
+  {
+    "id": "en-food-g01",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Đề nghị lịch sự với “would like”",
+      "en": "Polite requests with “would like”",
+      "zh": "用 would like 礼貌表达需求"
+    },
+    "explanation": {
+      "vi": "Dùng “I would like” trước danh từ để lịch sự bày tỏ điều muốn gọi.",
+      "en": "Use “I would like” before a noun to make a polite request.",
+      "zh": "用 I would like 加名词礼貌地表达需求。"
+    },
+    "examples": [
+      {
+        "text": "I would like rice.",
+        "translation": {
+          "vi": "Tôi muốn gọi cơm.",
+          "en": "I would like rice.",
+          "zh": "我想要米饭。"
+        }
+      }
+    ],
+    "phraseIds": ["en-food-p02"]
+  },
+  {
+    "id": "en-travel-g01",
+    "language": "en",
+    "topicId": "en-travel",
+    "title": {
+      "vi": "Hỏi vị trí với “Where is”",
+      "en": "Asking locations with “Where is”",
+      "zh": "用 Where is 询问位置"
+    },
+    "explanation": {
+      "vi": "Đặt “Where is” trước danh từ số ít để hỏi vị trí.",
+      "en": "Put “Where is” before a singular noun to ask about its location.",
+      "zh": "用 Where is 加单数名词询问位置。"
+    },
+    "examples": [
+      {
+        "text": "Where is the station?",
+        "translation": {
+          "vi": "Nhà ga ở đâu?",
+          "en": "Where is the station?",
+          "zh": "车站在哪里？"
+        }
+      }
+    ],
+    "phraseIds": ["en-travel-p02"]
+  }
+]

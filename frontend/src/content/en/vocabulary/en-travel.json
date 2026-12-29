@@ -1,0 +1,38 @@
+[
+  {
+    "id": "en-travel-v01",
+    "language": "en",
+    "topicId": "en-travel",
+    "word": "station",
+    "phonetic": "/ˈsteɪʃən/",
+    "meaning": {
+      "vi": "nhà ga",
+      "en": "a station",
+      "zh": "车站"
+    }
+  },
+  {
+    "id": "en-travel-v02",
+    "language": "en",
+    "topicId": "en-travel",
+    "word": "ticket",
+    "phonetic": "/ˈtɪkɪt/",
+    "meaning": {
+      "vi": "vé",
+      "en": "a ticket",
+      "zh": "票"
+    }
+  },
+  {
+    "id": "en-travel-v03",
+    "language": "en",
+    "topicId": "en-travel",
+    "word": "map",
+    "phonetic": "/mæp/",
+    "meaning": {
+      "vi": "bản đồ",
+      "en": "a map",
+      "zh": "地图"
+    }
+  }
+]

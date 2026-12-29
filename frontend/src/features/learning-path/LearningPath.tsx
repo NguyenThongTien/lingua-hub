@@ -96,7 +96,11 @@ export function LearningPath({
                 <li key={item.topic.id}>
                   <article className="path-card">
                     <div>
-                      <span className="topic-level">{item.topic.level}</span>
+                      <span className="topic-level">
+                        {item.topic.level === 'UNCLASSIFIED'
+                          ? t('unclassifiedLevel')
+                          : item.topic.level}
+                      </span>
                       {item.topic.level === level && (
                         <span className="path-recommended">
                           {t('yourLevel')}

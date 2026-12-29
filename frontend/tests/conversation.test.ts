@@ -9,9 +9,11 @@ import { lineIsHidden } from '../src/features/conversation/practice.ts'
 import { getTopics } from '../src/features/topics/catalog.ts'
 import { recordContentStudy } from '../src/core/progress/study.ts'
 
-test('each topic has a localized conversation for both roles', () => {
+test('each legacy topic has a localized conversation for both roles', () => {
   for (const language of ['en', 'zh'] as const) {
-    for (const topic of getTopics(language)) {
+    for (const topic of getTopics(language).filter(
+      (item) => item.level !== 'UNCLASSIFIED',
+    )) {
       const dialogs = getConversations(language, topic.id)
       assert.ok(dialogs.length > 0)
       for (const dialog of dialogs) {

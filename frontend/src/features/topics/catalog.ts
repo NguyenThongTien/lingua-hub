@@ -1,5 +1,4 @@
-import englishTopics from '../../content/en/topics.json' with { type: 'json' }
-import chineseTopics from '../../content/zh/topics.json' with { type: 'json' }
+import { getCatalogData } from '../../core/content/repository.ts'
 import type { LearningLanguage } from '../../core/database/database.ts'
 import type { InterfaceLanguage } from '../../core/storage/settings.ts'
 
@@ -13,7 +12,7 @@ export interface Topic {
 }
 
 const levels: Record<LearningLanguage, readonly string[]> = {
-  en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+  en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'UNCLASSIFIED'],
   zh: ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6'],
 }
 
@@ -70,12 +69,15 @@ export function parseTopics(
   })
 }
 
+const topicsByLanguage = new Map<LearningLanguage, Topic[]>()
+
 export function getTopics(language: LearningLanguage, level?: string): Topic[] {
-  const topics = parseTopics(
-    language === 'en' ? englishTopics : chineseTopics,
-    language,
-  )
-  return level ? topics.filter((topic) => topic.level === level) : topics
+  let topics = topicsByLanguage.get(language)
+  if (!topics) {
+    topics = parseTopics(getCatalogData(language, 'topics'), language)
+    topicsByLanguage.set(language, topics)
+  }
+  return level ? topics.filter((topic) => topic.level === level) : [...topics]
 }
 
 export function getTopic(

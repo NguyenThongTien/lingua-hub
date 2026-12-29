@@ -1,21 +1,61 @@
-import { useEffect, useState } from 'react'
+import {
+  Component,
+  lazy,
+  Suspense,
+  useEffect,
+  useState,
+  type ReactNode,
+} from 'react'
 import { useTranslation } from 'react-i18next'
-import { Topics } from './features/topics/Topics'
 import {
   contentSections,
   type ContentSection,
 } from './features/topics/sections'
 import { Sidebar, type Page } from './features/navigation/Sidebar'
-import { Review } from './features/review/Review'
-import { LearningPath } from './features/learning-path/LearningPath'
 import { isDue } from './features/review/model'
 import { database, type LearningProgress } from './core/database/database'
 import { availableVoices, speechSupported } from './core/speech/speech'
+import { ContentGate } from './core/content/ContentGate'
 import {
   readSettings,
   writeSettings,
   type Settings,
 } from './core/storage/settings'
+
+const Topics = lazy(() =>
+  import('./features/topics/Topics').then((module) => ({
+    default: module.Topics,
+  })),
+)
+const Review = lazy(() =>
+  import('./features/review/Review').then((module) => ({
+    default: module.Review,
+  })),
+)
+const LearningPath = lazy(() =>
+  import('./features/learning-path/LearningPath').then((module) => ({
+    default: module.LearningPath,
+  })),
+)
+
+class ContentErrorBoundary extends Component<
+  { children: ReactNode; message: string },
+  { failed: boolean }
+> {
+  state = { failed: false }
+  static getDerivedStateFromError() {
+    return { failed: true }
+  }
+  render() {
+    return this.state.failed ? (
+      <p role="alert" className="notice error">
+        {this.props.message}
+      </p>
+    ) : (
+      this.props.children
+    )
+  }
+}
 
 function App() {
   const { t, i18n } = useTranslation()
@@ -140,232 +180,263 @@ function App() {
           </label>
         </header>
         <main className="content">
-          {saveError && (
-            <p role="alert" className="notice error">
-              {t('saveError')}
-            </p>
-          )}
-          {page === 'dashboard' ? (
-            <>
-              <section className="hero">
-                <p className="eyebrow">
-                  {t('title')} ·{' '}
-                  {settings.learningLanguage === 'en'
-                    ? t('english')
-                    : t('chinese')}
+          <ContentErrorBoundary
+            key={`${page}:${settings.learningLanguage}`}
+            message={t('contentLoadError')}
+          >
+            <Suspense
+              fallback={<p className="notice">{t('contentLoading')}</p>}
+            >
+              {saveError && (
+                <p role="alert" className="notice error">
+                  {t('saveError')}
                 </p>
-                <h1>{t('welcome')}</h1>
-                <p>{t('intro')}</p>
-                <div className="goal-pill">
-                  {t('dailyGoal')} · {settings.dailyGoalMinutes} {t('minutes')}
-                </div>
-              </section>
-              <section aria-labelledby="progress-heading">
-                <div className="section-title">
-                  <h2 id="progress-heading">{t('progress')}</h2>
-                </div>
-                {progressError ? (
-                  <p role="alert" className="notice error">
-                    {t('error')}
-                  </p>
-                ) : progress === null ? (
-                  <p className="notice">{t('load')}</p>
-                ) : (
-                  <>
-                    <div className="stats">
-                      <article className="card">
-                        <span>{t('learned')}</span>
-                        <strong>{studied}</strong>
-                      </article>
-                      <article className="card">
-                        <span>{t('inProgress')}</span>
-                        <strong>{learning}</strong>
-                      </article>
-                      <article className="card">
-                        <span>{t('review')}</span>
-                        <strong>{due}</strong>
-                      </article>
+              )}
+              {page === 'dashboard' ? (
+                <>
+                  <section className="hero">
+                    <p className="eyebrow">
+                      {t('title')} ·{' '}
+                      {settings.learningLanguage === 'en'
+                        ? t('english')
+                        : t('chinese')}
+                    </p>
+                    <h1>{t('welcome')}</h1>
+                    <p>{t('intro')}</p>
+                    <div className="goal-pill">
+                      {t('dailyGoal')} · {settings.dailyGoalMinutes}{' '}
+                      {t('minutes')}
                     </div>
-                    {progress.length === 0 && (
-                      <p className="notice">{t('empty')}</p>
+                  </section>
+                  <section aria-labelledby="progress-heading">
+                    <div className="section-title">
+                      <h2 id="progress-heading">{t('progress')}</h2>
+                    </div>
+                    {progressError ? (
+                      <p role="alert" className="notice error">
+                        {t('error')}
+                      </p>
+                    ) : progress === null ? (
+                      <p className="notice">{t('load')}</p>
+                    ) : (
+                      <>
+                        <div className="stats">
+                          <article className="card">
+                            <span>{t('learned')}</span>
+                            <strong>{studied}</strong>
+                          </article>
+                          <article className="card">
+                            <span>{t('inProgress')}</span>
+                            <strong>{learning}</strong>
+                          </article>
+                          <article className="card">
+                            <span>{t('review')}</span>
+                            <strong>{due}</strong>
+                          </article>
+                        </div>
+                        {progress.length === 0 && (
+                          <p className="notice">{t('empty')}</p>
+                        )}
+                      </>
                     )}
-                  </>
-                )}
-              </section>
-              <p className="footnote">{t('coming')}</p>
-            </>
-          ) : page === 'topics' ||
-            contentSections.includes(page as ContentSection) ? (
-            <Topics
-              key={topicsViewVersion}
-              settings={settings}
-              section={page === 'topics' ? undefined : (page as ContentSection)}
-              initialTopicId={initialTopicId}
-              onBackToList={() => setInitialTopicId(null)}
-              onOpenSection={(section, id) => {
-                setInitialTopicId(id)
-                setPage(section)
-                window.scrollTo({ top: 0 })
-              }}
-            />
-          ) : page === 'learningPath' || page === 'progressPage' ? (
-            <LearningPath
-              key={settings.learningLanguage}
-              settings={settings}
-              onOpenTopic={(id) => {
-                setInitialTopicId(id)
-                setPage('topics')
-              }}
-            />
-          ) : page === 'reviewPage' || page === 'bookmarks' ? (
-            <Review
-              key={`${settings.learningLanguage}:${page}`}
-              settings={settings}
-              initialView={page === 'bookmarks' ? 'bookmarks' : 'due'}
-            />
-          ) : (
-            <section className="settings-panel">
-              <h1>{t('settings')}</h1>
-              <div className="settings-grid">
-                <label>
-                  {t('interface')}
-                  <select
-                    value={settings.interfaceLanguage}
-                    onChange={(e) =>
-                      updateSettings({
-                        interfaceLanguage: e.target
-                          .value as Settings['interfaceLanguage'],
-                      })
+                  </section>
+                  <p className="footnote">{t('coming')}</p>
+                </>
+              ) : page === 'topics' ||
+                contentSections.includes(page as ContentSection) ? (
+                <ContentGate
+                  language={settings.learningLanguage}
+                  scope="topics"
+                >
+                  <Topics
+                    key={topicsViewVersion}
+                    settings={settings}
+                    section={
+                      page === 'topics' ? undefined : (page as ContentSection)
                     }
-                  >
-                    <option value="vi">{t('vietnamese')}</option>
-                    <option value="en">{t('english')}</option>
-                    <option value="zh">{t('chinese')}</option>
-                  </select>
-                </label>
-                <label>
-                  {t('language')}
-                  <select
-                    value={settings.learningLanguage}
-                    onChange={(e) =>
-                      updateSettings({
-                        learningLanguage: e.target
-                          .value as Settings['learningLanguage'],
-                        voiceURI: null,
-                      })
-                    }
-                  >
-                    <option value="en">{t('english')}</option>
-                    <option value="zh">{t('chinese')}</option>
-                  </select>
-                </label>
-                <label>
-                  {t('theme')}
-                  <select
-                    value={settings.theme}
-                    onChange={(e) =>
-                      updateSettings({
-                        theme: e.target.value as Settings['theme'],
-                      })
-                    }
-                  >
-                    <option value="light">{t('light')}</option>
-                    <option value="dark">{t('dark')}</option>
-                    <option value="system">{t('system')}</option>
-                  </select>
-                </label>
-                <label>
-                  {t('goal')}
-                  <input
-                    type="number"
-                    min="1"
-                    max="1440"
-                    value={settings.dailyGoalMinutes}
-                    onChange={(e) => {
-                      const value = e.currentTarget.valueAsNumber
-                      if (Number.isFinite(value) && value >= 1 && value <= 1440)
-                        updateSettings({ dailyGoalMinutes: value })
+                    initialTopicId={initialTopicId}
+                    onBackToList={() => setInitialTopicId(null)}
+                    onOpenSection={(section, id) => {
+                      setInitialTopicId(id)
+                      setPage(section)
+                      window.scrollTo({ top: 0 })
                     }}
                   />
-                </label>
-                <label>
-                  {t('rate')}
-                  <input
-                    type="range"
-                    min="0.5"
-                    max="2"
-                    step="0.1"
-                    value={settings.speechRate}
-                    onChange={(e) =>
-                      updateSettings({ speechRate: Number(e.target.value) })
-                    }
+                </ContentGate>
+              ) : page === 'learningPath' || page === 'progressPage' ? (
+                <ContentGate language={settings.learningLanguage} scope="path">
+                  <LearningPath
+                    key={settings.learningLanguage}
+                    settings={settings}
+                    onOpenTopic={(id) => {
+                      setInitialTopicId(id)
+                      setPage('topics')
+                    }}
                   />
-                  <span>{settings.speechRate.toFixed(1)}×</span>
-                </label>
-                <label>
-                  {t('voice')}
-                  <select
-                    value={settings.voiceURI ?? ''}
-                    onChange={(e) =>
-                      updateSettings({ voiceURI: e.target.value || null })
-                    }
-                  >
-                    <option value="">{t('defaultVoice')}</option>
-                    {filteredVoices.map((voice) => (
-                      <option key={voice.voiceURI} value={voice.voiceURI}>
-                        {voice.name} ({voice.lang})
-                      </option>
+                </ContentGate>
+              ) : page === 'reviewPage' || page === 'bookmarks' ? (
+                <ContentGate language={settings.learningLanguage} scope="path">
+                  <Review
+                    key={`${settings.learningLanguage}:${page}`}
+                    settings={settings}
+                    initialView={page === 'bookmarks' ? 'bookmarks' : 'due'}
+                  />
+                </ContentGate>
+              ) : (
+                <section className="settings-panel">
+                  <h1>{t('settings')}</h1>
+                  <div className="settings-grid">
+                    <label>
+                      {t('interface')}
+                      <select
+                        value={settings.interfaceLanguage}
+                        onChange={(e) =>
+                          updateSettings({
+                            interfaceLanguage: e.target
+                              .value as Settings['interfaceLanguage'],
+                          })
+                        }
+                      >
+                        <option value="vi">{t('vietnamese')}</option>
+                        <option value="en">{t('english')}</option>
+                        <option value="zh">{t('chinese')}</option>
+                      </select>
+                    </label>
+                    <label>
+                      {t('language')}
+                      <select
+                        value={settings.learningLanguage}
+                        onChange={(e) =>
+                          updateSettings({
+                            learningLanguage: e.target
+                              .value as Settings['learningLanguage'],
+                            voiceURI: null,
+                          })
+                        }
+                      >
+                        <option value="en">{t('english')}</option>
+                        <option value="zh">{t('chinese')}</option>
+                      </select>
+                    </label>
+                    <label>
+                      {t('theme')}
+                      <select
+                        value={settings.theme}
+                        onChange={(e) =>
+                          updateSettings({
+                            theme: e.target.value as Settings['theme'],
+                          })
+                        }
+                      >
+                        <option value="light">{t('light')}</option>
+                        <option value="dark">{t('dark')}</option>
+                        <option value="system">{t('system')}</option>
+                      </select>
+                    </label>
+                    <label>
+                      {t('goal')}
+                      <input
+                        type="number"
+                        min="1"
+                        max="1440"
+                        value={settings.dailyGoalMinutes}
+                        onChange={(e) => {
+                          const value = e.currentTarget.valueAsNumber
+                          if (
+                            Number.isFinite(value) &&
+                            value >= 1 &&
+                            value <= 1440
+                          )
+                            updateSettings({ dailyGoalMinutes: value })
+                        }}
+                      />
+                    </label>
+                    <label>
+                      {t('rate')}
+                      <input
+                        type="range"
+                        min="0.5"
+                        max="2"
+                        step="0.1"
+                        value={settings.speechRate}
+                        onChange={(e) =>
+                          updateSettings({ speechRate: Number(e.target.value) })
+                        }
+                      />
+                      <span>{settings.speechRate.toFixed(1)}×</span>
+                    </label>
+                    <label>
+                      {t('voice')}
+                      <select
+                        value={settings.voiceURI ?? ''}
+                        onChange={(e) =>
+                          updateSettings({ voiceURI: e.target.value || null })
+                        }
+                      >
+                        <option value="">{t('defaultVoice')}</option>
+                        {filteredVoices.map((voice) => (
+                          <option key={voice.voiceURI} value={voice.voiceURI}>
+                            {voice.name} ({voice.lang})
+                          </option>
+                        ))}
+                      </select>
+                      {filteredVoices.length === 0 && (
+                        <small>{t('noVoice')}</small>
+                      )}
+                    </label>
+                    <label>
+                      {t('englishLevel')}
+                      <select
+                        value={settings.englishLevel}
+                        onChange={(e) =>
+                          updateSettings({ englishLevel: e.target.value })
+                        }
+                      >
+                        {['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((level) => (
+                          <option key={level}>{level}</option>
+                        ))}
+                      </select>
+                    </label>
+                    <label>
+                      {t('chineseLevel')}
+                      <select
+                        value={settings.chineseLevel}
+                        onChange={(e) =>
+                          updateSettings({ chineseLevel: e.target.value })
+                        }
+                      >
+                        {['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6'].map(
+                          (level) => (
+                            <option key={level}>{level}</option>
+                          ),
+                        )}
+                      </select>
+                    </label>
+                  </div>
+                  <div className="toggles">
+                    {(
+                      [
+                        'showTranslation',
+                        'showPhonetic',
+                        'autoPlayAudio',
+                      ] as const
+                    ).map((key, index) => (
+                      <label key={key}>
+                        <input
+                          type="checkbox"
+                          checked={settings[key]}
+                          onChange={(e) =>
+                            updateSettings({ [key]: e.target.checked })
+                          }
+                        />
+                        {t(['translation', 'phonetic', 'autoplay'][index])}
+                      </label>
                     ))}
-                  </select>
-                  {filteredVoices.length === 0 && <small>{t('noVoice')}</small>}
-                </label>
-                <label>
-                  {t('englishLevel')}
-                  <select
-                    value={settings.englishLevel}
-                    onChange={(e) =>
-                      updateSettings({ englishLevel: e.target.value })
-                    }
-                  >
-                    {['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((level) => (
-                      <option key={level}>{level}</option>
-                    ))}
-                  </select>
-                </label>
-                <label>
-                  {t('chineseLevel')}
-                  <select
-                    value={settings.chineseLevel}
-                    onChange={(e) =>
-                      updateSettings({ chineseLevel: e.target.value })
-                    }
-                  >
-                    {['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6'].map(
-                      (level) => (
-                        <option key={level}>{level}</option>
-                      ),
-                    )}
-                  </select>
-                </label>
-              </div>
-              <div className="toggles">
-                {(
-                  ['showTranslation', 'showPhonetic', 'autoPlayAudio'] as const
-                ).map((key, index) => (
-                  <label key={key}>
-                    <input
-                      type="checkbox"
-                      checked={settings[key]}
-                      onChange={(e) =>
-                        updateSettings({ [key]: e.target.checked })
-                      }
-                    />
-                    {t(['translation', 'phonetic', 'autoplay'][index])}
-                  </label>
-                ))}
-              </div>
-            </section>
-          )}
+                  </div>
+                </section>
+              )}
+            </Suspense>
+          </ContentErrorBoundary>
         </main>
       </div>
     </div>

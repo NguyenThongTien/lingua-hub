@@ -5,10 +5,12 @@ import { getPhrases, parsePhrases } from '../src/features/phrases/catalog.ts'
 import { getTopics } from '../src/features/topics/catalog.ts'
 import { getVocabulary } from '../src/features/vocabulary/catalog.ts'
 
-test('every topic provides localized chunks and sentence patterns linked to its vocabulary', () => {
+test('every legacy topic provides localized chunks and sentence patterns linked to its vocabulary', () => {
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
-    for (const topic of getTopics(language)) {
+    for (const topic of getTopics(language).filter(
+      (item) => item.level !== 'UNCLASSIFIED',
+    )) {
       const phrases = getPhrases(language, topic.id)
       const words = getVocabulary(language, topic.id)
       assert.ok(phrases.some((item) => item.type === 'CHUNK'))

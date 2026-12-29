@@ -6,7 +6,11 @@ import type { Settings } from '../../core/storage/settings'
 import type { CustomConversation } from '../conversation/custom'
 import type { CustomListening } from '../listening/custom'
 import { getReviewCatalog, type ReviewContent } from './catalog'
+import { Pagination, PAGE_SIZE } from '../../shared/components/Pagination'
 import { contentKey, isDue, type Bookmark } from './model'
+import { getContentIndex } from '../../core/content/index'
+import { loadLearningContent } from '../../core/content/repository'
+import { selectReviewTopics } from './topic-selection'
 import { loadReviewData, saveReview, setBookmark } from './repository'
 
 type View = 'due' | 'bookmarks' | 'all'
@@ -27,11 +31,16 @@ export function Review({
   const language = settings.learningLanguage
   const [data, setData] = useState<Loaded | null>(null)
   const [view, setView] = useState<View>(initialView)
+  const [page, setPage] = useState(0)
   const [error, setError] = useState(false)
   const [speechError, setSpeechError] = useState(false)
   const [busy, setBusy] = useState(false)
   const [revealed, setRevealed] = useState<string[]>([])
   const [now, setNow] = useState(() => Date.now())
+  const [contentState, setContentState] = useState<{
+    key: string
+    failed: boolean
+  } | null>(null)
   useEffect(() => {
     let active = true
     void loadReviewData(language)
@@ -45,6 +54,62 @@ export function Review({
       active = false
     }
   }, [language])
+  const topicIds =
+    data && view !== 'all'
+      ? selectReviewTopics(view, getContentIndex(language), data, now)
+      : []
+  const topicKey = JSON.stringify(topicIds)
+  const scopeKey = JSON.stringify([language, view === 'all' ? 'all' : topicIds])
+  useEffect(() => {
+    if (!data) return
+    let active = true
+    const topics = JSON.parse(topicKey) as string[]
+    const request =
+      view === 'all'
+        ? loadLearningContent(language)
+        : Promise.all(
+            topics.map((topicId) => loadLearningContent(language, { topicId })),
+          )
+    void request.then(
+      () => {
+        if (active) setContentState({ key: scopeKey, failed: false })
+      },
+      () => {
+        if (active) setContentState({ key: scopeKey, failed: true })
+      },
+    )
+    return () => {
+      active = false
+    }
+  }, [language, data, view, scopeKey, topicKey])
+  if (!data)
+    return (
+      <section>
+        <h1>{t('reviewPage')}</h1>
+        <p
+          role={error ? 'alert' : undefined}
+          className={error ? 'notice error' : 'notice'}
+        >
+          {t(error ? 'reviewStorageError' : 'load')}
+        </p>
+      </section>
+    )
+  if (!contentState || contentState.key !== scopeKey)
+    return (
+      <section>
+        <h1>{t('reviewPage')}</h1>
+        <p className="notice">{t('contentLoading')}</p>
+      </section>
+    )
+  if (contentState.failed)
+    return (
+      <section>
+        <h1>{t('reviewPage')}</h1>
+        <p role="alert" className="notice error">
+          {t('reviewDataError')}
+        </p>
+      </section>
+    )
   let items: ReviewContent[]
   try {
     items = getReviewCatalog(
@@ -52,6 +117,15 @@ export function Review({
       settings.interfaceLanguage,
       data?.conversations,
       data?.listening,
+      view === 'all' ? undefined : new Set(topicIds),
+      view === 'all'
+        ? undefined
+        : new Set(
+            (view === 'due'
+              ? data.progress.filter((item) => isDue(item, now))
+              : data.bookmarks
+            ).map((item) => JSON.stringify([item.contentType, item.contentId])),
+          ),
     )
   } catch {
     return (
@@ -62,16 +136,27 @@ export function Review({
   }
   const keyOf = (item: ReviewContent) =>
     contentKey(language, item.type, item.id)
-  const progressFor = (item: ReviewContent) =>
-    data?.progress.find(
-      (entry) => entry.contentType === item.type && entry.contentId === item.id,
-    )
-  const bookmarked = (item: ReviewContent) =>
-    data?.bookmarks.some((entry) => entry.id === keyOf(item)) ?? false
+  const progressByKey = new Map(
+    data?.progress.map((entry) => [
+      contentKey(language, entry.contentType, entry.contentId),
+      entry,
+    ]) ?? [],
+  )
+  const bookmarkKeys = new Set(data?.bookmarks.map((entry) => entry.id) ?? [])
+  const progressFor = (item: ReviewContent) => progressByKey.get(keyOf(item))
+  const bookmarked = (item: ReviewContent) => bookmarkKeys.has(keyOf(item))
   const visible = items.filter(
     (item) =>
       view === 'all' ||
       (view === 'bookmarks' ? bookmarked(item) : isDue(progressFor(item), now)),
+  )
+  const currentPage = Math.min(
+    page,
+    Math.max(0, Math.ceil(visible.length / PAGE_SIZE) - 1),
+  )
+  const pageItems = visible.slice(
+    currentPage * PAGE_SIZE,
+    (currentPage + 1) * PAGE_SIZE,
   )
   async function refresh() {
     const [bookmarks, progress, conversations, listening] =
@@ -128,6 +213,7 @@ export function Review({
             aria-pressed={view === item}
             onClick={() => {
               setView(item)
+              setPage(0)
               setRevealed([])
             }}
           >
@@ -165,7 +251,7 @@ export function Review({
       )}
       {data && (
         <div className="vocabulary-list">
-          {visible.map((item) => {
+          {pageItems.map((item) => {
             const id = keyOf(item)
             const shown = revealed.includes(id)
             const progress = progressFor(item)
@@ -176,7 +262,34 @@ export function Review({
                     {item.topic} · {t(`reviewType_${item.type}`)}
                   </small>
                   <h2>{item.title}</h2>
-                  {shown && <p className="review-answer">{item.answer}</p>}
+                  {item.reviewStatus === 'pending' && (
+                    <small>{t('contentPendingReview')}</small>
+                  )}
+                  {shown && (
+                    <div className="review-answer">
+                      {item.referenceUrl && (
+                        <small>
+                          {t('dictionaryReferenceNote')}{' '}
+                          <a
+                            href={item.referenceUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            {t('dictionaryOriginalEntry')}
+                          </a>{' '}
+                          ·{' '}
+                          <a
+                            href="https://creativecommons.org/licenses/by-sa/4.0/"
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            CC BY-SA 4.0
+                          </a>
+                        </small>
+                      )}
+                      <p>{item.answer || t('meaningUnavailable')}</p>
+                    </div>
+                  )}
                   {progress?.nextReviewAt && (
                     <small>
                       {t('reviewNext')}:{' '}
@@ -237,6 +350,13 @@ export function Review({
             )
           })}
         </div>
+      )}
+      {data && (
+        <Pagination
+          page={currentPage}
+          total={visible.length}
+          onChange={setPage}
+        />
       )}
     </section>
   )

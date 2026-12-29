@@ -90,5 +90,54 @@
       ],
       "zh": ["询问路线和交通方式", "旅行时交流信息"]
     }
+  },
+  {
+    "id": "en-ngsl-common",
+    "language": "en",
+    "level": "UNCLASSIFIED",
+    "title": {
+      "vi": "Từ tiếng Anh thông dụng (NGSL)",
+      "en": "Common English words (NGSL)",
+      "zh": "常用英语词汇（NGSL）"
+    },
+    "description": {
+      "vi": "Từ thông dụng với giải thích tiếng Anh; trình độ và bản dịch tiếng Việt chưa được xác định.",
+      "en": "Common words with English definitions; level and Vietnamese translations are not classified.",
+      "zh": "常用词及英语释义；级别和越南语翻译尚未确定。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ tiếng Anh thường gặp",
+        "Đọc giải thích tiếng Anh và nghe phát âm"
+      ],
+      "en": [
+        "Recognize common English words",
+        "Read English definitions and listen to pronunciation"
+      ],
+      "zh": ["认识常用英语词汇", "阅读英语释义并听取发音"]
+    }
+  },
+  {
+    "id": "en-ngsl-gr",
+    "language": "en",
+    "level": "UNCLASSIFIED",
+    "title": {
+      "vi": "Từ vựng mở rộng theo NGSL-GR",
+      "en": "Extended vocabulary (NGSL-GR)",
+      "zh": "扩展词汇（NGSL-GR）"
+    },
+    "description": {
+      "vi": "Từ vựng mở rộng cho đọc hiểu; trình độ CEFR chưa được xác định.",
+      "en": "Extended vocabulary for reading; CEFR levels are not assigned.",
+      "zh": "阅读扩展词汇；尚未分配 CEFR 等级。"
+    },
+    "goals": {
+      "vi": ["Nhận biết từ vựng khi đọc", "Tham khảo nghĩa và cách phát âm"],
+      "en": [
+        "Recognize vocabulary while reading",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": ["认识阅读中的词汇", "参考释义和发音"]
+    }
   }
 ]

@@ -1,5 +1,8 @@
-import english from '../../content/en/grammar.json' with { type: 'json' }
-import chinese from '../../content/zh/grammar.json' with { type: 'json' }
+import { getCatalogData } from '../../core/content/repository.ts'
+import {
+  validateContentMetadata,
+  type ContentMetadata,
+} from '../../core/content/metadata.ts'
 import type { LearningLanguage } from '../../core/database/database.ts'
 import type { InterfaceLanguage } from '../../core/storage/settings.ts'
 import { getPhrases, type Phrase } from '../phrases/catalog.ts'
@@ -7,6 +10,7 @@ import { getTopics } from '../topics/catalog.ts'
 
 type Localized = Record<InterfaceLanguage, string>
 export interface GrammarLesson {
+  metadata?: ContentMetadata
   id: string
   language: LearningLanguage
   topicId: string
@@ -72,21 +76,31 @@ export function parseGrammar(
       )
     )
       throw new Error('Invalid grammar lesson')
+    validateContentMetadata(
+      item.metadata,
+      language,
+      getTopics(language).map((topic) => topic.id),
+    )
     ids.add(item.id)
     return item as unknown as GrammarLesson
   })
 }
 
+const catalogCache = new Map<string, GrammarLesson[]>()
+
 export function getGrammar(
   language: LearningLanguage,
   topicId: string,
 ): GrammarLesson[] {
-  const phrases = getTopics(language).flatMap((topic) =>
-    getPhrases(language, topic.id),
-  )
-  return parseGrammar(
-    language === 'en' ? english : chinese,
+  const cacheKey = JSON.stringify([language, topicId])
+  const cached = catalogCache.get(cacheKey)
+  if (cached) return cached.filter((item) => item.topicId === topicId)
+  const phrases = getPhrases(language, topicId)
+  const items = parseGrammar(
+    getCatalogData(language, 'grammar', topicId),
     language,
     phrases,
-  ).filter((item) => item.topicId === topicId)
+  )
+  catalogCache.set(cacheKey, items)
+  return items.filter((item) => item.topicId === topicId)
 }

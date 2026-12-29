@@ -1,5 +1,8 @@
-import english from '../../content/en/phrases.json' with { type: 'json' }
-import chinese from '../../content/zh/phrases.json' with { type: 'json' }
+import { getCatalogData } from '../../core/content/repository.ts'
+import {
+  validateContentMetadata,
+  type ContentMetadata,
+} from '../../core/content/metadata.ts'
 import type { LearningLanguage } from '../../core/database/database.ts'
 import type { InterfaceLanguage } from '../../core/storage/settings.ts'
 import { getTopics } from '../topics/catalog.ts'
@@ -7,6 +10,7 @@ import { getVocabulary, type VocabularyItem } from '../vocabulary/catalog.ts'
 
 export type PhraseType = 'CHUNK' | 'SENTENCE_PATTERN'
 export interface Phrase {
+  metadata?: ContentMetadata
   id: string
   language: LearningLanguage
   topicId: string
@@ -69,21 +73,31 @@ export function parsePhrases(
         (typeof item.example !== 'string' || !item.example.trim()))
     )
       throw new Error('Invalid phrase')
+    validateContentMetadata(
+      item.metadata,
+      language,
+      getTopics(language).map((topic) => topic.id),
+    )
     ids.add(item.id)
     return item as unknown as Phrase
   })
 }
 
+const catalogCache = new Map<string, Phrase[]>()
+
 export function getPhrases(
   language: LearningLanguage,
   topicId: string,
 ): Phrase[] {
-  const vocabulary = getTopics(language).flatMap((topic) =>
-    getVocabulary(language, topic.id),
-  )
-  return parsePhrases(
-    language === 'en' ? english : chinese,
+  const cacheKey = JSON.stringify([language, topicId])
+  const cached = catalogCache.get(cacheKey)
+  if (cached) return cached.filter((item) => item.topicId === topicId)
+  const vocabulary = getVocabulary(language, topicId)
+  const items = parsePhrases(
+    getCatalogData(language, 'phrases', topicId),
     language,
     vocabulary,
-  ).filter((item) => item.topicId === topicId)
+  )
+  catalogCache.set(cacheKey, items)
+  return items.filter((item) => item.topicId === topicId)
 }

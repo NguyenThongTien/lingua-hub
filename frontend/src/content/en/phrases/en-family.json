@@ -1,0 +1,35 @@
+[
+  {
+    "id": "en-family-c01",
+    "language": "en",
+    "topicId": "en-family",
+    "type": "CHUNK",
+    "text": "my mother",
+    "phonetic": "/maɪ ˈmʌðər/",
+    "meaning": {
+      "vi": "mẹ của tôi",
+      "en": "referring to your mother",
+      "zh": "我的母亲"
+    },
+    "vocabularyIds": [
+      "en-family-v01"
+    ]
+  },
+  {
+    "id": "en-family-p02",
+    "language": "en",
+    "topicId": "en-family",
+    "type": "SENTENCE_PATTERN",
+    "text": "This is my …",
+    "phonetic": "/ðɪs ɪz maɪ/",
+    "meaning": {
+      "vi": "Đây là … của tôi",
+      "en": "Use this to introduce someone",
+      "zh": "这是我的……"
+    },
+    "vocabularyIds": [
+      "en-family-v03"
+    ],
+    "example": "This is my sister."
+  }
+]

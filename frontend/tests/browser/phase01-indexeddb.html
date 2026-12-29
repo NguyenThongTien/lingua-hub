@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Phase 01 IndexedDB migration check</title>
+  </head>
+  <body>
+    <p id="result">PENDING</p>
+    <script type="module">
+      import { LinguaDatabase } from '/src/core/database/database.ts'
+      const out = document.querySelector('#result')
+      const name = `lingua-phase01-test-${crypto.randomUUID()}`
+      try {
+        const old = await new Promise((resolve, reject) => {
+          const request = indexedDB.open(name, 10)
+          request.onupgradeneeded = () => {
+            const store = request.result.createObjectStore('learningProgress', {
+              keyPath: 'id',
+            })
+            store.createIndex(
+              '[language+contentType+contentId]',
+              ['language', 'contentType', 'contentId'],
+              { unique: true },
+            )
+            store.createIndex('language', 'language')
+            store.createIndex('status', 'status')
+            store.createIndex('nextReviewAt', 'nextReviewAt')
+          }
+          request.onsuccess = () => resolve(request.result)
+          request.onerror = () => reject(request.error)
+        })
+        await new Promise((resolve, reject) => {
+          const tx = old.transaction('learningProgress', 'readwrite')
+          for (const language of ['en', 'zh']) {
+            tx.objectStore('learningProgress').add({
+              id: language,
+              language,
+              contentType: 'VOCABULARY',
+              contentId: `${language}-greetings-v01`,
+              status: 'COMPLETED',
+              studyCount: 2,
+              correctCount: 1,
+              incorrectCount: 0,
+            })
+          }
+          tx.oncomplete = resolve
+          tx.onerror = () => reject(tx.error)
+        })
+        old.close()
+        const db = new LinguaDatabase(name)
+        await db.open()
+        const progress = await db.learningProgress.toArray()
+        if (
+          db.verno !== 6 ||
+          progress.length !== 2 ||
+          progress.some((item) => item.studyCount !== 2)
+        )
+          throw new Error('Progress did not survive upgrade')
+        await db.studyEvents.add({
+          id: 'event',
+          language: 'en',
+          kind: 'study',
+          occurredAt: new Date().toISOString(),
+        })
+        if ((await db.studyEvents.count()) !== 1)
+          throw new Error('Cannot write version 6 table')
+        await db.delete()
+        out.textContent =
+          'PASS: version 1 to 6; en/zh progress retained; version 6 writes work'
+      } catch (error) {
+        out.textContent = `FAIL: ${String(error)}`
+      }
+    </script>
+  </body>
+</html>

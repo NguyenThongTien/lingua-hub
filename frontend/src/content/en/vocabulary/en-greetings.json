@@ -1,0 +1,38 @@
+[
+  {
+    "id": "en-greetings-v01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "word": "hello",
+    "phonetic": "/həˈloʊ/",
+    "meaning": {
+      "vi": "xin chào",
+      "en": "a greeting",
+      "zh": "你好"
+    }
+  },
+  {
+    "id": "en-greetings-v02",
+    "language": "en",
+    "topicId": "en-greetings",
+    "word": "goodbye",
+    "phonetic": "/ˌɡʊdˈbaɪ/",
+    "meaning": {
+      "vi": "tạm biệt",
+      "en": "a farewell",
+      "zh": "再见"
+    }
+  },
+  {
+    "id": "en-greetings-v03",
+    "language": "en",
+    "topicId": "en-greetings",
+    "word": "name",
+    "phonetic": "/neɪm/",
+    "meaning": {
+      "vi": "tên",
+      "en": "a person’s name",
+      "zh": "名字"
+    }
+  }
+]

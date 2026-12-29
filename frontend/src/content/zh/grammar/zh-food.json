@@ -1,0 +1,30 @@
+[
+  {
+    "id": "zh-food-g01",
+    "language": "zh",
+    "topicId": "zh-food",
+    "title": {
+      "vi": "Diễn đạt mong muốn với 想要",
+      "en": "Expressing a wish with 想要",
+      "zh": "用“想要”表达需求"
+    },
+    "explanation": {
+      "vi": "Dùng chủ ngữ + 想要 + danh từ để nói điều muốn có.",
+      "en": "Use subject + 想要 + noun to say what you want.",
+      "zh": "用“主语 + 想要 + 名词”表达想要某物。"
+    },
+    "examples": [
+      {
+        "text": "我想要米饭。",
+        "translation": {
+          "vi": "Tôi muốn cơm.",
+          "en": "I would like rice.",
+          "zh": "我想要米饭。"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-food-p02"
+    ]
+  }
+]

@@ -1,11 +1,15 @@
-import english from '../../content/en/listening.json' with { type: 'json' }
-import chinese from '../../content/zh/listening.json' with { type: 'json' }
+import { getCatalogData } from '../../core/content/repository.ts'
+import {
+  validateContentMetadata,
+  type ContentMetadata,
+} from '../../core/content/metadata.ts'
 import type { LearningLanguage } from '../../core/database/database.ts'
 import type { InterfaceLanguage } from '../../core/storage/settings.ts'
 import { getTopics } from '../topics/catalog.ts'
 
 type Localized = Record<InterfaceLanguage, string>
 export interface ListeningItem {
+  metadata?: ContentMetadata
   id: string
   language: LearningLanguage
   topicId: string
@@ -45,17 +49,25 @@ export function parseListening(
       !localized(item.translation)
     )
       throw new Error('Invalid listening item')
+    validateContentMetadata(item.metadata, language, topicIds)
     ids.add(item.id)
     return item as unknown as ListeningItem
   })
 }
+const catalogCache = new Map<string, ListeningItem[]>()
+
 export function getListening(
   language: LearningLanguage,
   topicId: string,
 ): ListeningItem[] {
-  return parseListening(
-    language === 'en' ? english : chinese,
+  const cacheKey = JSON.stringify([language, topicId])
+  const cached = catalogCache.get(cacheKey)
+  if (cached) return cached.filter((item) => item.topicId === topicId)
+  const items = parseListening(
+    getCatalogData(language, 'listening', topicId),
     language,
     getTopics(language).map((topic) => topic.id),
-  ).filter((item) => item.topicId === topicId)
+  )
+  catalogCache.set(cacheKey, items)
+  return items.filter((item) => item.topicId === topicId)
 }

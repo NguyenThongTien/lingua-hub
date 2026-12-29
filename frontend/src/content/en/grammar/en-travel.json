@@ -1,0 +1,30 @@
+[
+  {
+    "id": "en-travel-g01",
+    "language": "en",
+    "topicId": "en-travel",
+    "title": {
+      "vi": "Hỏi vị trí với “Where is”",
+      "en": "Asking locations with “Where is”",
+      "zh": "用 Where is 询问位置"
+    },
+    "explanation": {
+      "vi": "Đặt “Where is” trước danh từ số ít để hỏi vị trí.",
+      "en": "Put “Where is” before a singular noun to ask about its location.",
+      "zh": "用 Where is 加单数名词询问位置。"
+    },
+    "examples": [
+      {
+        "text": "Where is the station?",
+        "translation": {
+          "vi": "Nhà ga ở đâu?",
+          "en": "Where is the station?",
+          "zh": "车站在哪里？"
+        }
+      }
+    ],
+    "phraseIds": [
+      "en-travel-p02"
+    ]
+  }
+]

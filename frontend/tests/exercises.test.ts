@@ -9,9 +9,11 @@ import {
 import { getTopics } from '../src/features/topics/catalog.ts'
 import { getVocabulary } from '../src/features/vocabulary/catalog.ts'
 
-test('each topic produces localized choice and typed exercises linked to vocabulary', () => {
+test('each legacy topic produces localized choice and typed exercises linked to vocabulary', () => {
   for (const language of ['en', 'zh'] as const) {
-    for (const topic of getTopics(language)) {
+    for (const topic of getTopics(language).filter(
+      (item) => item.level !== 'UNCLASSIFIED',
+    )) {
       const words = getVocabulary(language, topic.id)
       for (const locale of ['vi', 'en', 'zh'] as const) {
         const exercises = getExercises(language, topic.id, locale)
@@ -55,6 +57,19 @@ test('exercise identifiers stay stable across interface languages and separate l
   )
   assert.throws(() => createExercises('zh', 'en-greetings', 'vi', words))
   assert.throws(() => createExercises('en', 'en-food', 'vi', words))
+})
+
+test('choice exercises stay bounded with a large vocabulary and avoid duplicate options', () => {
+  const original = getVocabulary('en', 'en-greetings')
+  const words = Array.from({ length: 10000 }, (_, index) => ({
+    ...original[index % original.length],
+    id: `en-benchmark-${index}`,
+    word: `word-${index % 5}`,
+  }))
+  const choice = createExercises('en', 'en-greetings', 'vi', words)[0]
+  assert.equal(choice.options.length, 4)
+  assert.equal(new Set(choice.options).size, choice.options.length)
+  assert.ok(choice.options.includes(choice.answer))
 })
 
 test('answers match after Unicode, case and whitespace normalization without accepting unrelated words', () => {

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "en-family-conversation01",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Giới thiệu gia đình",
+      "en": "Introducing family",
+      "zh": "介绍家人"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "This is my sister.",
+        "translation": {
+          "vi": "Đây là chị gái tôi.",
+          "en": "This is my sister.",
+          "zh": "这是我的姐姐。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Nice to meet you!",
+        "translation": {
+          "vi": "Rất vui được gặp bạn!",
+          "en": "Nice to meet you!",
+          "zh": "很高兴见到你！"
+        }
+      }
+    ]
+  }
+]

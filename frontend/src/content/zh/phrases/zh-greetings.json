@@ -1,0 +1,35 @@
+[
+  {
+    "id": "zh-greetings-c01",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "type": "CHUNK",
+    "text": "很高兴认识你",
+    "phonetic": "hěn gāo xìng rèn shi nǐ",
+    "meaning": {
+      "vi": "Rất vui được làm quen với bạn",
+      "en": "Nice to meet you",
+      "zh": "见面时表达高兴"
+    },
+    "vocabularyIds": [
+      "zh-greetings-v01"
+    ]
+  },
+  {
+    "id": "zh-greetings-p02",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "type": "SENTENCE_PATTERN",
+    "text": "我叫……",
+    "phonetic": "wǒ jiào …",
+    "meaning": {
+      "vi": "Tôi tên là …",
+      "en": "Use this to introduce your name",
+      "zh": "用于介绍自己的名字"
+    },
+    "vocabularyIds": [
+      "zh-greetings-v03"
+    ],
+    "example": "我叫小林。"
+  }
+]

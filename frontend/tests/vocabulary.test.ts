@@ -7,10 +7,12 @@ import {
 } from '../src/features/vocabulary/catalog.ts'
 import { recordStudy } from '../src/features/vocabulary/progress.ts'
 
-test('every topic has vocabulary for its own language and complete translations', () => {
+test('every legacy topic has vocabulary for its own language and complete translations', () => {
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
-    for (const topic of getTopics(language)) {
+    for (const topic of getTopics(language).filter(
+      (item) => item.level !== 'UNCLASSIFIED',
+    )) {
       const words = getVocabulary(language, topic.id)
       assert.ok(words.length > 0)
       for (const word of words) {

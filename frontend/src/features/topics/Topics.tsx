@@ -9,6 +9,7 @@ import { Conversations } from '../conversation/Conversations'
 import { Listening } from '../listening/Listening'
 import { Exercises } from '../exercises/Exercises'
 import { getLevels, getTopic, getTopics } from './catalog'
+import { ContentGate } from '../../core/content/ContentGate'
 
 import { contentSections, type ContentSection } from './sections'
 
@@ -71,7 +72,11 @@ export function Topics({
           {t('backToTopics')}
         </button>
         <div className="topic-card">
-          <span className="topic-level">{topic.level}</span>
+          <span className="topic-level">
+            {topic.level === 'UNCLASSIFIED'
+              ? t('unclassifiedLevel')
+              : topic.level}
+          </span>
           <h1 id="topic-detail-heading">{topic.title[interfaceLanguage]}</h1>
           <p>{topic.description[interfaceLanguage]}</p>
           {!section && (
@@ -96,48 +101,52 @@ export function Topics({
               </div>
             </>
           )}
-          {section === 'vocabulary' && (
-            <Vocabulary
-              key={`${language}:${topic.id}`}
-              topicId={topic.id}
-              settings={settings}
-            />
-          )}
-          {(section === 'chunks' || section === 'sentencePatterns') && (
-            <Phrases
-              key={`${language}:${topic.id}:${section}`}
-              topicId={topic.id}
-              settings={settings}
-              type={section === 'chunks' ? 'CHUNK' : 'SENTENCE_PATTERN'}
-            />
-          )}
-          {section === 'grammar' && (
-            <Grammar
-              key={`${language}:${topic.id}`}
-              topicId={topic.id}
-              settings={settings}
-            />
-          )}
-          {section === 'conversations' && (
-            <Conversations
-              key={`${language}:${topic.id}`}
-              topicId={topic.id}
-              settings={settings}
-            />
-          )}
-          {section === 'listening' && (
-            <Listening
-              key={`${language}:${topic.id}`}
-              topicId={topic.id}
-              settings={settings}
-            />
-          )}
-          {section === 'exercises' && (
-            <Exercises
-              key={`${language}:${topic.id}`}
-              topicId={topic.id}
-              settings={settings}
-            />
+          {section && (
+            <ContentGate language={language} topicId={topic.id}>
+              {section === 'vocabulary' && (
+                <Vocabulary
+                  key={`${language}:${topic.id}`}
+                  topicId={topic.id}
+                  settings={settings}
+                />
+              )}
+              {(section === 'chunks' || section === 'sentencePatterns') && (
+                <Phrases
+                  key={`${language}:${topic.id}:${section}`}
+                  topicId={topic.id}
+                  settings={settings}
+                  type={section === 'chunks' ? 'CHUNK' : 'SENTENCE_PATTERN'}
+                />
+              )}
+              {section === 'grammar' && (
+                <Grammar
+                  key={`${language}:${topic.id}`}
+                  topicId={topic.id}
+                  settings={settings}
+                />
+              )}
+              {section === 'conversations' && (
+                <Conversations
+                  key={`${language}:${topic.id}`}
+                  topicId={topic.id}
+                  settings={settings}
+                />
+              )}
+              {section === 'listening' && (
+                <Listening
+                  key={`${language}:${topic.id}`}
+                  topicId={topic.id}
+                  settings={settings}
+                />
+              )}
+              {section === 'exercises' && (
+                <Exercises
+                  key={`${language}:${topic.id}`}
+                  topicId={topic.id}
+                  settings={settings}
+                />
+              )}
+            </ContentGate>
           )}
         </div>
       </section>
@@ -161,7 +170,7 @@ export function Topics({
             <option value="">{t('allLevels')}</option>
             {getLevels(language).map((item) => (
               <option key={item} value={item}>
-                {item}
+                {item === 'UNCLASSIFIED' ? t('unclassifiedLevel') : item}
               </option>
             ))}
           </select>
@@ -173,7 +182,11 @@ export function Topics({
         <div className="topic-grid">
           {topics.map((topic) => (
             <article className="topic-card" key={topic.id}>
-              <span className="topic-level">{topic.level}</span>
+              <span className="topic-level">
+                {topic.level === 'UNCLASSIFIED'
+                  ? t('unclassifiedLevel')
+                  : topic.level}
+              </span>
               <h2>{topic.title[interfaceLanguage]}</h2>
               <p>{topic.description[interfaceLanguage]}</p>
               <button

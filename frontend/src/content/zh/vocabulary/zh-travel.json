@@ -1,0 +1,38 @@
+[
+  {
+    "id": "zh-travel-v01",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "word": "车站",
+    "phonetic": "chē zhàn",
+    "meaning": {
+      "vi": "nhà ga; bến xe",
+      "en": "station",
+      "zh": "乘车的地方"
+    }
+  },
+  {
+    "id": "zh-travel-v02",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "word": "票",
+    "phonetic": "piào",
+    "meaning": {
+      "vi": "vé",
+      "en": "ticket",
+      "zh": "乘车凭证"
+    }
+  },
+  {
+    "id": "zh-travel-v03",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "word": "地图",
+    "phonetic": "dì tú",
+    "meaning": {
+      "vi": "bản đồ",
+      "en": "map",
+      "zh": "表示地理的图"
+    }
+  }
+]

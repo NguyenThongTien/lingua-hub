@@ -31,7 +31,7 @@ test('path is ordered by level and progress counts only completed items for the 
   const items = getLearningPath('en', [first, learning, foreign])
   assert.deepEqual(
     items.map((item) => item.topic.level),
-    ['A1', 'A1', 'A2', 'B1'],
+    ['A1', 'A1', 'A2', 'B1', 'UNCLASSIFIED', 'UNCLASSIFIED'],
   )
   const topic = items.find((item) => item.topic.id === 'en-greetings')!
   assert.equal(topic.total, 8)

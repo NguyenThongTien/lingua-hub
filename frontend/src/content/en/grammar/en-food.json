@@ -1,0 +1,30 @@
+[
+  {
+    "id": "en-food-g01",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Đề nghị lịch sự với “would like”",
+      "en": "Polite requests with “would like”",
+      "zh": "用 would like 礼貌表达需求"
+    },
+    "explanation": {
+      "vi": "Dùng “I would like” trước danh từ để lịch sự bày tỏ điều muốn gọi.",
+      "en": "Use “I would like” before a noun to make a polite request.",
+      "zh": "用 I would like 加名词礼貌地表达需求。"
+    },
+    "examples": [
+      {
+        "text": "I would like rice.",
+        "translation": {
+          "vi": "Tôi muốn gọi cơm.",
+          "en": "I would like rice.",
+          "zh": "我想要米饭。"
+        }
+      }
+    ],
+    "phraseIds": [
+      "en-food-p02"
+    ]
+  }
+]

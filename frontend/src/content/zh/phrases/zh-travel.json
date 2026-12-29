@@ -1,0 +1,35 @@
+[
+  {
+    "id": "zh-travel-c01",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "type": "CHUNK",
+    "text": "火车站",
+    "phonetic": "huǒ chē zhàn",
+    "meaning": {
+      "vi": "ga tàu hỏa",
+      "en": "train station",
+      "zh": "乘火车的车站"
+    },
+    "vocabularyIds": [
+      "zh-travel-v01"
+    ]
+  },
+  {
+    "id": "zh-travel-p02",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "type": "SENTENCE_PATTERN",
+    "text": "……在哪里？",
+    "phonetic": "… zài nǎ lǐ",
+    "meaning": {
+      "vi": "… ở đâu?",
+      "en": "Use this to ask where something is",
+      "zh": "用于询问位置"
+    },
+    "vocabularyIds": [
+      "zh-travel-v01"
+    ],
+    "example": "车站在哪里？"
+  }
+]

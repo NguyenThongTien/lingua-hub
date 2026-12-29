@@ -1,0 +1,32 @@
+[
+  {
+    "id": "en-food-conversation01",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Gọi đồ ăn",
+      "en": "Ordering food",
+      "zh": "点餐"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I would like rice, please.",
+        "translation": {
+          "vi": "Cho tôi cơm nhé.",
+          "en": "I would like rice, please.",
+          "zh": "请给我米饭。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Would you like some water?",
+        "translation": {
+          "vi": "Bạn có muốn uống nước không?",
+          "en": "Would you like some water?",
+          "zh": "你想喝点水吗？"
+        }
+      }
+    ]
+  }
+]

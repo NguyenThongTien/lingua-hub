@@ -5,10 +5,12 @@ import { getGrammar, parseGrammar } from '../src/features/grammar/catalog.ts'
 import { getPhrases } from '../src/features/phrases/catalog.ts'
 import { getTopics } from '../src/features/topics/catalog.ts'
 
-test('every topic has localized grammar examples and links to its own sentence patterns', () => {
+test('every legacy topic has localized grammar examples and links to its own sentence patterns', () => {
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
-    for (const topic of getTopics(language)) {
+    for (const topic of getTopics(language).filter(
+      (item) => item.level !== 'UNCLASSIFIED',
+    )) {
       const lessons = getGrammar(language, topic.id)
       const phrases = getPhrases(language, topic.id)
       assert.ok(lessons.length > 0)

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "zh-family-c01",
+    "language": "zh",
+    "topicId": "zh-family",
+    "type": "CHUNK",
+    "text": "我的妈妈",
+    "phonetic": "wǒ de mā ma",
+    "meaning": {
+      "vi": "mẹ của tôi",
+      "en": "my mother",
+      "zh": "自己的母亲"
+    },
+    "vocabularyIds": [
+      "zh-family-v01"
+    ]
+  },
+  {
+    "id": "zh-family-p02",
+    "language": "zh",
+    "topicId": "zh-family",
+    "type": "SENTENCE_PATTERN",
+    "text": "这是我的……",
+    "phonetic": "zhè shì wǒ de …",
+    "meaning": {
+      "vi": "Đây là … của tôi",
+      "en": "Use this to introduce someone",
+      "zh": "用于介绍某人"
+    },
+    "vocabularyIds": [
+      "zh-family-v03"
+    ],
+    "example": "这是我的姐姐。"
+  }
+]

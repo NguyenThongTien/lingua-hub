@@ -1,0 +1,950 @@
+{
+  "version": 1,
+  "datasets": [
+    {
+      "language": "en",
+      "type": "conversations",
+      "path": "src/content/en/conversations/en-family.json",
+      "count": 1,
+      "topicIds": [
+        "en-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "conversations",
+      "path": "src/content/en/conversations/en-food.json",
+      "count": 1,
+      "topicIds": [
+        "en-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "conversations",
+      "path": "src/content/en/conversations/en-greetings.json",
+      "count": 1,
+      "topicIds": [
+        "en-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "conversations",
+      "path": "src/content/en/conversations/en-travel.json",
+      "count": 1,
+      "topicIds": [
+        "en-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/en-family.json",
+      "count": 1,
+      "topicIds": [
+        "en-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/en-food.json",
+      "count": 1,
+      "topicIds": [
+        "en-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/en-greetings.json",
+      "count": 1,
+      "topicIds": [
+        "en-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/en-travel.json",
+      "count": 1,
+      "topicIds": [
+        "en-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "listening",
+      "path": "src/content/en/listening/en-family.json",
+      "count": 1,
+      "topicIds": [
+        "en-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "listening",
+      "path": "src/content/en/listening/en-food.json",
+      "count": 1,
+      "topicIds": [
+        "en-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "listening",
+      "path": "src/content/en/listening/en-greetings.json",
+      "count": 1,
+      "topicIds": [
+        "en-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "listening",
+      "path": "src/content/en/listening/en-travel.json",
+      "count": 1,
+      "topicIds": [
+        "en-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/en-family.json",
+      "count": 2,
+      "topicIds": [
+        "en-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/en-food.json",
+      "count": 2,
+      "topicIds": [
+        "en-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/en-greetings.json",
+      "count": 2,
+      "topicIds": [
+        "en-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/en-travel.json",
+      "count": 2,
+      "topicIds": [
+        "en-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "topics",
+      "path": "src/content/en/topics.json",
+      "count": 6,
+      "topicIds": [],
+      "global": false,
+      "topicLevels": [
+        "A1",
+        "A2",
+        "B1",
+        "UNCLASSIFIED"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/en-family.json",
+      "count": 3,
+      "topicIds": [
+        "en-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/en-food.json",
+      "count": 3,
+      "topicIds": [
+        "en-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/en-greetings.json",
+      "count": 3,
+      "topicIds": [
+        "en-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/en-travel.json",
+      "count": 3,
+      "topicIds": [
+        "en-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0008.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0009.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0010.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0011.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0012.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0013.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0014.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0015.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0016.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0017.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0018.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-12-part-0019.json",
+      "count": 98,
+      "topicIds": [
+        "en-ngsl-common"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0008.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0009.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0010.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0011.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0012.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0013.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0014.json",
+      "count": 150,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "en",
+      "type": "vocabulary",
+      "path": "src/content/en/vocabulary/ngsl-gr-10-part-0015.json",
+      "count": 142,
+      "topicIds": [
+        "en-ngsl-gr"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
+      "path": "src/content/zh/conversations/zh-family.json",
+      "count": 1,
+      "topicIds": [
+        "zh-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
+      "path": "src/content/zh/conversations/zh-food.json",
+      "count": 1,
+      "topicIds": [
+        "zh-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
+      "path": "src/content/zh/conversations/zh-greetings.json",
+      "count": 1,
+      "topicIds": [
+        "zh-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
+      "path": "src/content/zh/conversations/zh-travel.json",
+      "count": 1,
+      "topicIds": [
+        "zh-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/zh-family.json",
+      "count": 1,
+      "topicIds": [
+        "zh-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/zh-food.json",
+      "count": 1,
+      "topicIds": [
+        "zh-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/zh-greetings.json",
+      "count": 1,
+      "topicIds": [
+        "zh-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/zh-travel.json",
+      "count": 1,
+      "topicIds": [
+        "zh-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
+      "path": "src/content/zh/listening/zh-family.json",
+      "count": 1,
+      "topicIds": [
+        "zh-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
+      "path": "src/content/zh/listening/zh-food.json",
+      "count": 1,
+      "topicIds": [
+        "zh-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
+      "path": "src/content/zh/listening/zh-greetings.json",
+      "count": 1,
+      "topicIds": [
+        "zh-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
+      "path": "src/content/zh/listening/zh-travel.json",
+      "count": 1,
+      "topicIds": [
+        "zh-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/zh-family.json",
+      "count": 2,
+      "topicIds": [
+        "zh-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/zh-food.json",
+      "count": 2,
+      "topicIds": [
+        "zh-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/zh-greetings.json",
+      "count": 2,
+      "topicIds": [
+        "zh-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/zh-travel.json",
+      "count": 2,
+      "topicIds": [
+        "zh-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "topics",
+      "path": "src/content/zh/topics.json",
+      "count": 4,
+      "topicIds": [],
+      "global": false,
+      "topicLevels": [
+        "HSK1",
+        "HSK2",
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/zh-family.json",
+      "count": 3,
+      "topicIds": [
+        "zh-family"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/zh-food.json",
+      "count": 3,
+      "topicIds": [
+        "zh-food"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/zh-greetings.json",
+      "count": 3,
+      "topicIds": [
+        "zh-greetings"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/zh-travel.json",
+      "count": 3,
+      "topicIds": [
+        "zh-travel"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "NGSL 1.2",
+      "url": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "version": "1.2 (2023)",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; definitions and SFI rank: https://www.newgeneralservicelist.com/new-general-service-list; adapted without endorsement under CC BY-SA 4.0"
+    },
+    {
+      "name": "NGSL-GR 1.0",
+      "url": "https://www.newgeneralservicelist.com/ngsl-graded-reader",
+      "version": "1.0 (2024)",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "NGSL-GR 1.0 by Charles Browne and Brent Culligan, https://www.newgeneralservicelist.com/ngsl-graded-reader; adapted without endorsement under CC BY-SA 4.0"
+    },
+    {
+      "name": "Wiktionary tiếng Việt qua Kaikki",
+      "url": "https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20Anh/",
+      "version": "viwiktionary dump 2026-12-02; extraction 2026-12-19",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Wiktionary tiếng Việt contributors; extracted via Kaikki/Wiktextract; grouped by exact headword; see entry URL for contributor history."
+    }
+  ],
+  "sourceNote": "Legacy sample content: provenance and license not documented."
+}

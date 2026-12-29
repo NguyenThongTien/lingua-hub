@@ -1,0 +1,35 @@
+[
+  {
+    "id": "zh-food-c01",
+    "language": "zh",
+    "topicId": "zh-food",
+    "type": "CHUNK",
+    "text": "一杯水",
+    "phonetic": "yì bēi shuǐ",
+    "meaning": {
+      "vi": "một cốc nước",
+      "en": "a glass of water",
+      "zh": "一杯饮用水"
+    },
+    "vocabularyIds": [
+      "zh-food-v01"
+    ]
+  },
+  {
+    "id": "zh-food-p02",
+    "language": "zh",
+    "topicId": "zh-food",
+    "type": "SENTENCE_PATTERN",
+    "text": "我想要……",
+    "phonetic": "wǒ xiǎng yào …",
+    "meaning": {
+      "vi": "Tôi muốn …",
+      "en": "Use this to ask for something",
+      "zh": "用于表达想要某物"
+    },
+    "vocabularyIds": [
+      "zh-food-v03"
+    ],
+    "example": "我想要米饭。"
+  }
+]

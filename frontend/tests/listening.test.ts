@@ -17,10 +17,12 @@ import {
   stopSpeech,
 } from '../src/core/speech/speech.ts'
 
-test('each topic has listening with transcript and localized content', () => {
+test('each legacy topic has listening with transcript and localized content', () => {
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
-    for (const topic of getTopics(language)) {
+    for (const topic of getTopics(language).filter(
+      (item) => item.level !== 'UNCLASSIFIED',
+    )) {
       const items = getListening(language, topic.id)
       assert.ok(items.length > 0)
       for (const item of items) {

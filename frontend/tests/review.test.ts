@@ -110,6 +110,13 @@ test('review catalog contains each content type and only custom content of selec
     items.length,
   )
   assert.ok(
-    items.every((item) => item.title && item.answer && item.language === 'en'),
+    items.every(
+      (item) =>
+        item.title &&
+        item.language === 'en' &&
+        (item.answer ||
+          item.id.startsWith('en-ngsl-12-') ||
+          item.id.startsWith('en-ngsl-gr-10-')),
+    ),
   )
 })

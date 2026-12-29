@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zh-greetings-conversation01",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "title": {
+      "vi": "Làm quen",
+      "en": "Meeting someone",
+      "zh": "结识新朋友"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "你好！我叫小林。",
+        "translation": {
+          "vi": "Xin chào! Tôi tên là Tiểu Lâm.",
+          "en": "Hello! My name is Xiaolin.",
+          "zh": "你好！我叫小林。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "你好！很高兴认识你。",
+        "translation": {
+          "vi": "Xin chào! Rất vui được làm quen.",
+          "en": "Hello! Nice to meet you.",
+          "zh": "你好！很高兴认识你。"
+        }
+      }
+    ]
+  }
+]

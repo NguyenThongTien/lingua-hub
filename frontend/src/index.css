@@ -761,3 +761,11 @@ input[type='range'] {
     font-size: 20px;
   }
 }
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}

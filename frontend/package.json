@@ -5,12 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/content-manifest.mjs && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test:core": "node --test tests/*.test.ts"
+    "test:core": "node --import ./tests/setup.ts --test tests/*.test.ts",
+    "content:manifest": "node scripts/content-manifest.mjs --write",
+    "content:check": "node scripts/content-manifest.mjs",
+    "data:import": "node scripts/content/cli.ts",
+    "data:validate": "node scripts/content/validate.ts",
+    "data:build": "node scripts/content-manifest.mjs --write",
+    "data:stats": "node scripts/content/stats.mjs",
+    "data:typecheck": "tsc --noEmit --target es2023 --module esnext --moduleResolution bundler --allowImportingTsExtensions --resolveJsonModule --skipLibCheck --types node,vite/client scripts/content/cli.ts scripts/content/importer.ts scripts/content/validate.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

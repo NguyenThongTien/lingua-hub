@@ -1,14 +1,9 @@
 import type {
-  ContentType,
   LearningLanguage,
   LearningProgress,
 } from '../../core/database/database.ts'
-import { getConversations } from '../conversation/catalog.ts'
-import { getGrammar } from '../grammar/catalog.ts'
-import { getListening } from '../listening/catalog.ts'
-import { getPhrases } from '../phrases/catalog.ts'
 import { getLevels, getTopics, type Topic } from '../topics/catalog.ts'
-import { getVocabulary } from '../vocabulary/catalog.ts'
+import { getContentIndex } from '../../core/content/index.ts'
 
 export interface StudyEvent {
   id: string
@@ -27,38 +22,22 @@ export function getLearningPath(
   progress: readonly LearningProgress[],
 ): PathTopic[] {
   const levels = getLevels(language)
+  const index = getContentIndex(language)
+  const completedKeys = new Set(
+    progress
+      .filter(
+        (entry) =>
+          entry.language === language &&
+          (entry.status === 'COMPLETED' || entry.status === 'MASTERED'),
+      )
+      .map((entry) => JSON.stringify([entry.contentType, entry.contentId])),
+  )
   return getTopics(language)
     .map((topic) => {
-      const contents: { id: string; type: ContentType }[] = [
-        ...getVocabulary(language, topic.id).map((item) => ({
-          id: item.id,
-          type: 'VOCABULARY' as const,
-        })),
-        ...getPhrases(language, topic.id).map((item) => ({
-          id: item.id,
-          type: item.type,
-        })),
-        ...getGrammar(language, topic.id).map((item) => ({
-          id: item.id,
-          type: 'GRAMMAR' as const,
-        })),
-        ...getConversations(language, topic.id).map((item) => ({
-          id: item.id,
-          type: 'CONVERSATION' as const,
-        })),
-        ...getListening(language, topic.id).map((item) => ({
-          id: item.id,
-          type: 'LISTENING' as const,
-        })),
-      ]
-      const completed = contents.filter((item) =>
-        progress.some(
-          (entry) =>
-            entry.language === language &&
-            entry.contentType === item.type &&
-            entry.contentId === item.id &&
-            (entry.status === 'COMPLETED' || entry.status === 'MASTERED'),
-        ),
+      const contents = index[topic.id]
+      if (!contents) throw new Error('Missing topic index')
+      const completed = contents.filter(([type, id]) =>
+        completedKeys.has(JSON.stringify([type, id])),
       ).length
       return {
         topic,

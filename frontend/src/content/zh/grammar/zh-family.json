@@ -1,0 +1,30 @@
+[
+  {
+    "id": "zh-family-g01",
+    "language": "zh",
+    "topicId": "zh-family",
+    "title": {
+      "vi": "Sở hữu với 的",
+      "en": "Possession with 的",
+      "zh": "用“的”表示所属"
+    },
+    "explanation": {
+      "vi": "Dùng người sở hữu + 的 + danh từ để nói về sự sở hữu; 的 đôi khi được lược bỏ với người thân.",
+      "en": "Use a possessor + 的 + noun to show possession; 的 is sometimes omitted with close family.",
+      "zh": "用“所属者 + 的 + 名词”表示所属；称呼亲人时有时可省略“的”。"
+    },
+    "examples": [
+      {
+        "text": "这是我的姐姐。",
+        "translation": {
+          "vi": "Đây là chị gái tôi.",
+          "en": "This is my older sister.",
+          "zh": "这是我的姐姐。"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-family-p02"
+    ]
+  }
+]

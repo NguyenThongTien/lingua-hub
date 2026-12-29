@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zh-family-conversation01",
+    "language": "zh",
+    "topicId": "zh-family",
+    "title": {
+      "vi": "Giới thiệu gia đình",
+      "en": "Introducing family",
+      "zh": "介绍家人"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "这是我的姐姐。",
+        "translation": {
+          "vi": "Đây là chị gái tôi.",
+          "en": "This is my older sister.",
+          "zh": "这是我的姐姐。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "你好！很高兴认识你。",
+        "translation": {
+          "vi": "Xin chào! Rất vui được làm quen.",
+          "en": "Hello! Nice to meet you.",
+          "zh": "你好！很高兴认识你。"
+        }
+      }
+    ]
+  }
+]

@@ -23,25 +23,30 @@ export function createExercises(
     words.some((word) => word.language !== language || word.topicId !== topicId)
   )
     throw new Error('Mismatched vocabulary')
-  if (words.length < 2) return []
-  const choice = words[0]
-  const typed = words[1]
+  const eligible = words.filter((word) => word.meaning[locale])
+  if (eligible.length < 2) return []
+  const choice = eligible[0]
+  const typed = eligible[1]
+  const distractors = [...new Set(eligible.slice(1).map((word) => word.word))]
+    .filter((word) => word !== choice.word)
+    .slice(0, 3)
+  if (distractors.length === 0) return []
   return [
     {
       id: `${language}:${topicId}:choice:${choice.id}`,
       language,
       topicId,
       kind: 'choice',
-      clue: choice.meaning[locale],
+      clue: choice.meaning[locale]!,
       answer: choice.word,
-      options: [...words.slice(1), words[0]].map((word) => word.word),
+      options: [...distractors, choice.word],
     },
     {
       id: `${language}:${topicId}:text:${typed.id}`,
       language,
       topicId,
       kind: 'text',
-      clue: typed.meaning[locale],
+      clue: typed.meaning[locale]!,
       answer: typed.word,
       options: [],
     },

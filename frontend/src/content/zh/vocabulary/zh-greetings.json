@@ -1,0 +1,38 @@
+[
+  {
+    "id": "zh-greetings-v01",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "word": "你好",
+    "phonetic": "nǐ hǎo",
+    "meaning": {
+      "vi": "xin chào",
+      "en": "hello",
+      "zh": "问候语"
+    }
+  },
+  {
+    "id": "zh-greetings-v02",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "word": "再见",
+    "phonetic": "zài jiàn",
+    "meaning": {
+      "vi": "tạm biệt",
+      "en": "goodbye",
+      "zh": "告别语"
+    }
+  },
+  {
+    "id": "zh-greetings-v03",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "word": "名字",
+    "phonetic": "míng zi",
+    "meaning": {
+      "vi": "tên",
+      "en": "name",
+      "zh": "人的名称"
+    }
+  }
+]

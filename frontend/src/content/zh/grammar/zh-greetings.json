@@ -1,0 +1,30 @@
+[
+  {
+    "id": "zh-greetings-g01",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "title": {
+      "vi": "Giới thiệu tên với 叫",
+      "en": "Introducing your name with 叫",
+      "zh": "用“叫”介绍名字"
+    },
+    "explanation": {
+      "vi": "Dùng 我叫 + tên để tự giới thiệu tên.",
+      "en": "Use 我叫 followed by your name to introduce yourself.",
+      "zh": "用“我叫”加名字介绍自己。"
+    },
+    "examples": [
+      {
+        "text": "我叫小林。",
+        "translation": {
+          "vi": "Tôi tên là Tiểu Lâm.",
+          "en": "My name is Xiaolin.",
+          "zh": "我叫小林。"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-greetings-p02"
+    ]
+  }
+]

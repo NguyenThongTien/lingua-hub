@@ -1,0 +1,30 @@
+[
+  {
+    "id": "en-family-g01",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Giới thiệu người với “This is”",
+      "en": "Introducing someone with “This is”",
+      "zh": "用 This is 介绍某人"
+    },
+    "explanation": {
+      "vi": "Dùng “This is” để giới thiệu một người; đặt danh từ hoặc cụm danh từ sau is.",
+      "en": "Use “This is” to introduce someone, followed by a noun phrase.",
+      "zh": "用 This is 介绍某人，is 后接名词短语。"
+    },
+    "examples": [
+      {
+        "text": "This is my sister.",
+        "translation": {
+          "vi": "Đây là chị gái tôi.",
+          "en": "This is my sister.",
+          "zh": "这是我的姐姐。"
+        }
+      }
+    ],
+    "phraseIds": [
+      "en-family-p02"
+    ]
+  }
+]

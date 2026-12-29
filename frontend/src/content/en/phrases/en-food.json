@@ -1,0 +1,35 @@
+[
+  {
+    "id": "en-food-c01",
+    "language": "en",
+    "topicId": "en-food",
+    "type": "CHUNK",
+    "text": "a glass of water",
+    "phonetic": "/ə ɡlæs əv ˈwɔːtər/",
+    "meaning": {
+      "vi": "một ly nước",
+      "en": "a serving of water",
+      "zh": "一杯水"
+    },
+    "vocabularyIds": [
+      "en-food-v01"
+    ]
+  },
+  {
+    "id": "en-food-p02",
+    "language": "en",
+    "topicId": "en-food",
+    "type": "SENTENCE_PATTERN",
+    "text": "I would like …",
+    "phonetic": "/aɪ wʊd laɪk/",
+    "meaning": {
+      "vi": "Tôi muốn …",
+      "en": "Use this to politely ask for food or drink",
+      "zh": "我想要……"
+    },
+    "vocabularyIds": [
+      "en-food-v03"
+    ],
+    "example": "I would like rice."
+  }
+]

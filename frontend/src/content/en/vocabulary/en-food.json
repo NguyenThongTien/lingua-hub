@@ -1,0 +1,38 @@
+[
+  {
+    "id": "en-food-v01",
+    "language": "en",
+    "topicId": "en-food",
+    "word": "water",
+    "phonetic": "/ˈwɔːtər/",
+    "meaning": {
+      "vi": "nước",
+      "en": "water",
+      "zh": "水"
+    }
+  },
+  {
+    "id": "en-food-v02",
+    "language": "en",
+    "topicId": "en-food",
+    "word": "bread",
+    "phonetic": "/bred/",
+    "meaning": {
+      "vi": "bánh mì",
+      "en": "bread",
+      "zh": "面包"
+    }
+  },
+  {
+    "id": "en-food-v03",
+    "language": "en",
+    "topicId": "en-food",
+    "word": "rice",
+    "phonetic": "/raɪs/",
+    "meaning": {
+      "vi": "cơm; gạo",
+      "en": "rice",
+      "zh": "米饭；大米"
+    }
+  }
+]

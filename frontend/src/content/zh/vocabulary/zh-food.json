@@ -1,0 +1,38 @@
+[
+  {
+    "id": "zh-food-v01",
+    "language": "zh",
+    "topicId": "zh-food",
+    "word": "水",
+    "phonetic": "shuǐ",
+    "meaning": {
+      "vi": "nước",
+      "en": "water",
+      "zh": "饮用的水"
+    }
+  },
+  {
+    "id": "zh-food-v02",
+    "language": "zh",
+    "topicId": "zh-food",
+    "word": "面包",
+    "phonetic": "miàn bāo",
+    "meaning": {
+      "vi": "bánh mì",
+      "en": "bread",
+      "zh": "烘烤的食品"
+    }
+  },
+  {
+    "id": "zh-food-v03",
+    "language": "zh",
+    "topicId": "zh-food",
+    "word": "米饭",
+    "phonetic": "mǐ fàn",
+    "meaning": {
+      "vi": "cơm",
+      "en": "cooked rice",
+      "zh": "煮熟的米"
+    }
+  }
+]

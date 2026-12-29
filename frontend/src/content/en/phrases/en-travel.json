@@ -1,0 +1,35 @@
+[
+  {
+    "id": "en-travel-c01",
+    "language": "en",
+    "topicId": "en-travel",
+    "type": "CHUNK",
+    "text": "train station",
+    "phonetic": "/treɪn ˈsteɪʃən/",
+    "meaning": {
+      "vi": "nhà ga xe lửa",
+      "en": "a station for trains",
+      "zh": "火车站"
+    },
+    "vocabularyIds": [
+      "en-travel-v01"
+    ]
+  },
+  {
+    "id": "en-travel-p02",
+    "language": "en",
+    "topicId": "en-travel",
+    "type": "SENTENCE_PATTERN",
+    "text": "Where is the …?",
+    "phonetic": "/wer ɪz ðə/",
+    "meaning": {
+      "vi": "… ở đâu?",
+      "en": "Use this to ask where a place is",
+      "zh": "……在哪里？"
+    },
+    "vocabularyIds": [
+      "en-travel-v01"
+    ],
+    "example": "Where is the station?"
+  }
+]

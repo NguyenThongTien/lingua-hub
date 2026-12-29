@@ -1,0 +1,30 @@
+[
+  {
+    "id": "en-greetings-g01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "title": {
+      "vi": "Giới thiệu tên với “be”",
+      "en": "Introducing a name with “be”",
+      "zh": "用 be 介绍名字"
+    },
+    "explanation": {
+      "vi": "My name + is + tên. Dùng is vì name là danh từ số ít.",
+      "en": "Use “is” after the singular noun “name”.",
+      "zh": "name 是单数名词，因此后面用 is。"
+    },
+    "examples": [
+      {
+        "text": "My name is Linh.",
+        "translation": {
+          "vi": "Tên tôi là Linh.",
+          "en": "My name is Linh.",
+          "zh": "我叫玲。"
+        }
+      }
+    ],
+    "phraseIds": [
+      "en-greetings-p02"
+    ]
+  }
+]

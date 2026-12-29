@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zh-travel-conversation01",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "title": {
+      "vi": "Hỏi đường",
+      "en": "Asking directions",
+      "zh": "问路"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "车站在哪里？",
+        "translation": {
+          "vi": "Nhà ga ở đâu?",
+          "en": "Where is the station?",
+          "zh": "车站在哪里？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "车站在公园附近。",
+        "translation": {
+          "vi": "Nhà ga ở gần công viên.",
+          "en": "The station is near the park.",
+          "zh": "车站在公园附近。"
+        }
+      }
+    ]
+  }
+]

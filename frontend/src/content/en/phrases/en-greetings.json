@@ -1,0 +1,35 @@
+[
+  {
+    "id": "en-greetings-c01",
+    "language": "en",
+    "topicId": "en-greetings",
+    "type": "CHUNK",
+    "text": "Nice to meet you",
+    "phonetic": "/naɪs tə miːt juː/",
+    "meaning": {
+      "vi": "Rất vui được gặp bạn",
+      "en": "A friendly greeting when meeting someone",
+      "zh": "很高兴见到你"
+    },
+    "vocabularyIds": [
+      "en-greetings-v03"
+    ]
+  },
+  {
+    "id": "en-greetings-p02",
+    "language": "en",
+    "topicId": "en-greetings",
+    "type": "SENTENCE_PATTERN",
+    "text": "My name is …",
+    "phonetic": "/maɪ neɪm ɪz/",
+    "meaning": {
+      "vi": "Tên tôi là …",
+      "en": "Use this to introduce your name",
+      "zh": "我叫……"
+    },
+    "vocabularyIds": [
+      "en-greetings-v03"
+    ],
+    "example": "My name is Linh."
+  }
+]

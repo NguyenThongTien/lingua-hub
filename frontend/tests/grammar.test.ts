@@ -1,3 +1,4 @@
+import { changedWords, guideFor } from '../src/features/grammar/guides.ts'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { recordContentStudy } from '../src/core/progress/study.ts'
@@ -115,4 +116,23 @@ test('grammar progress remains independent and preserves prior progress', () => 
   assert.throws(() =>
     recordContentStudy(existing, 'zh', 'GRAMMAR', 'same', now),
   )
+})
+
+test('supplementary explanations match the learning language and construction', () => {
+  assert.match(guideFor('en', 'I would like …', 'sentence')![2], /would like/)
+  assert.match(guideFor('zh', '车站在哪里？', 'sentence')![2], /哪里/)
+  assert.match(
+    guideFor('en', 'A, an and the: first uses', 'title')![2],
+    /a \/ an/,
+  )
+  assert.equal(guideFor('zh', 'I would like …', 'sentence'), undefined)
+  assert.equal(guideFor('en', 'She likes tea.', 'sentence'), undefined)
+})
+test('contrast keeps inserted words and complete inflections visible', () => {
+  assert.equal(changedWords('She goes.', 'She go.')[1], 'goes')
+  assert.equal(
+    changedWords('She is a teacher.', 'She is teacher.')[1].trim(),
+    'a',
+  )
+  assert.deepEqual(changedWords('我在家。', '我到家。'), ['我', '在', '家。'])
 })

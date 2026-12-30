@@ -1272,3 +1272,45 @@ input[type='range'] {
 :root[data-theme='dark'] .source-token-list li {
   border-color: #475569;
 }
+
+.study-guide {
+  margin-block: 1rem;
+  padding: 1rem 1.15rem;
+  border-radius: 0.75rem;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  background: color-mix(in srgb, #22b8a5 7%, transparent);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.study-guide h4 {
+  margin: 0;
+  font-size: 1.08rem;
+}
+.study-guide p {
+  margin: 0.6rem 0;
+}
+.guide-example {
+  padding-inline-start: 0.85rem;
+  border-inline-start: 3px solid #12a594;
+}
+.study-guide summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.study-guide small {
+  display: block;
+  margin-top: 0.65rem;
+}
+.guide-error,
+.guide-fix {
+  border-radius: 0.2rem;
+  font-weight: 700;
+}
+.guide-error {
+  background: #ffe1df;
+  color: #94271f;
+}
+.guide-fix {
+  background: #c8f6df;
+  color: #095939;
+}

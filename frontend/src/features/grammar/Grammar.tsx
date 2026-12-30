@@ -1,3 +1,4 @@
+import { Explanation, ComparedText } from './Explanation'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { LearningProgress } from '../../core/database/database'
@@ -353,6 +354,7 @@ export function Grammar({
                   </a>
                 </p>
               )}
+              <Explanation language={language} lesson={selected} />
               {selected.examples.some((example) => example.explanation) && (
                 <section className="grammar-rule-list">
                   <h4>{t('grammarRulePoints')}</h4>
@@ -412,7 +414,11 @@ export function Grammar({
                         <>
                           <span>
                             {t('grammarIncorrect')}:{' '}
-                            <del>{example.incorrect}</del>
+                            <ComparedText
+                              text={example.incorrect}
+                              other={example.text}
+                              wrong
+                            />
                           </span>
                           <br />
                           {settings.showTranslation &&
@@ -432,7 +438,12 @@ export function Grammar({
                             )}
                         </>
                       )}
-                      <span lang={language}>{example.text}</span>
+                      <span lang={language}>
+                        <ComparedText
+                          text={example.text}
+                          other={example.incorrect}
+                        />
+                      </span>
                       {settings.showTranslation && (
                         <>
                           {vi ? (

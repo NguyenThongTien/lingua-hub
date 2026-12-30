@@ -145,13 +145,13 @@ test('speech uses selected language and speed and exposes playback controls', ()
   class MockUtterance {
     lang = ''
     rate = 1
-    voice = null
+    voice: { name: string } | null = null
     text: string
     onstart?: () => void
     onpause?: () => void
     onresume?: () => void
     onend?: () => void
-    onerror?: () => void
+    onerror?: (event: { error: string }) => void
     onboundary?: (event: { charIndex: number }) => void
     constructor(text: string) {
       this.text = text
@@ -161,7 +161,22 @@ test('speech uses selected language and speed and exposes playback controls', ()
   const originalWindow = root.window
   const originalUtterance = root.SpeechSynthesisUtterance
   const speech = {
-    getVoices: () => [],
+    paused: false,
+    getVoices: () =>
+      [
+        ['Google UK English Female', 'en-GB'],
+        ['Google US English', 'en-US'],
+        ['Google 普通话', 'zh-CN'],
+        ['Boing', 'en-US'],
+        ['Samantha', 'en_US'],
+        ['Tingting', 'zh-CN'],
+        ['Daniel', 'en-GB'],
+      ].map(([name, lang]) => ({
+        name,
+        lang,
+        voiceURI: name,
+        localService: true,
+      })),
     cancel: () => events.push('cancel'),
     speak: (utterance: MockUtterance) => {
       spoken = utterance
@@ -184,6 +199,7 @@ test('speech uses selected language and speed and exposes playback controls', ()
     })
     if (spoken) {
       const utterance = spoken as unknown as MockUtterance
+      assert.equal(utterance.voice?.name, 'Google 普通话')
       utterance.onstart?.()
       utterance.onboundary?.({ charIndex: 1 })
       utterance.onpause?.()
@@ -206,7 +222,25 @@ test('speech uses selected language and speed and exposes playback controls', ()
     })
     const canceled = spoken as unknown as MockUtterance
     stopSpeech()
-    canceled.onerror?.()
+    canceled.onerror?.({ error: 'canceled' })
+    speech.paused = true
+    speak('hello', { language: 'en', voiceURI: 'Tingting' })
+    assert.deepEqual(events.slice(-3), ['cancel', 'resume', 'speak'])
+    const current = () => spoken as unknown as MockUtterance
+    assert.equal(current().voice, null)
+    speech.paused = false
+    speak('hello', { language: 'en' })
+    assert.equal(current().voice?.name, 'Google US English')
+    current().onerror?.({ error: 'network' })
+    assert.equal(current().voice, null)
+    speak('hello', { language: 'en', voiceURI: 'Daniel' })
+    assert.equal(current().voice?.name, 'Daniel')
+    assert.equal(current().lang, 'en-GB')
+    current().onerror?.({ error: 'voice-unavailable' })
+    assert.equal(current().voice, null)
+    assert.equal(current().lang, 'en-US')
+    assert.equal(current().text, 'hello')
+    stopSpeech()
     assert.deepEqual(playbackStates, ['playing', 'paused', 'playing', 'ended'])
   } finally {
     if (originalWindow === undefined) delete root.window

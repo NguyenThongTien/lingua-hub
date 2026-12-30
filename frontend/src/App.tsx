@@ -14,7 +14,11 @@ import {
 import { Sidebar, type Page } from './features/navigation/Sidebar'
 import { isDue } from './features/review/model'
 import { database, type LearningProgress } from './core/database/database'
-import { availableVoices, speechSupported } from './core/speech/speech'
+import {
+  availableVoices,
+  deviceVoice,
+  speechSupported,
+} from './core/speech/speech'
 import { ContentGate } from './core/content/ContentGate'
 import { SearchLibrary } from './features/search/SearchLibrary'
 import {
@@ -406,7 +410,8 @@ function App() {
                           updateSettings({ voiceURI: e.target.value || null })
                         }
                       >
-                        <option value="">{t('defaultVoice')}</option>
+                        <option value="">{t('autoVoice')}</option>
+                        <option value={deviceVoice}>{t('defaultVoice')}</option>
                         {filteredVoices.map((voice) => (
                           <option key={voice.voiceURI} value={voice.voiceURI}>
                             {voice.name} ({voice.lang})

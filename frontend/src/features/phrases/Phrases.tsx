@@ -1,3 +1,4 @@
+import { Explanation, ComparedText } from '../grammar/Explanation'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { LearningProgress } from '../../core/database/database'
@@ -398,6 +399,13 @@ export function Phrases({
       </section>
     )
   }
+  const linkedLessons = selected
+    ? relatedGrammar(
+        selected,
+        getGrammar(language, topicId),
+        grammarLinks[selected.id] ?? [],
+      )
+    : []
   const ref = selected ? vietnameseSentence(selected.text) : undefined
   const examples = selected?.examples?.length
     ? selected.examples
@@ -582,6 +590,11 @@ export function Phrases({
                   )}
                 {selected.type === 'SENTENCE_PATTERN' && (
                   <section className="sentence-context-section">
+                    <Explanation
+                      language={language}
+                      sentence={selected.text}
+                      lesson={linkedLessons[0]}
+                    />
                     <h3 className="detail-section-heading">
                       {t('sentencePatternContextHeading')}
                     </h3>
@@ -700,18 +713,10 @@ export function Phrases({
                       {t('classificationError')}
                     </p>
                   )}
-                  {relatedGrammar(
-                    selected,
-                    getGrammar(language, topicId),
-                    grammarLinks[selected.id] ?? [],
-                  ).length === 0 ? (
+                  {linkedLessons.length === 0 ? (
                     <p>{t('phraseAnalysisUnavailable')}</p>
                   ) : (
-                    relatedGrammar(
-                      selected,
-                      getGrammar(language, topicId),
-                      grammarLinks[selected.id] ?? [],
-                    ).map((lesson) => {
+                    linkedLessons.map((lesson) => {
                       const translated = vietnameseGrammar(lesson.id)
                       const auto = generated.data?.grammar[lesson.id]
                       const exampleIndex = lesson.examples.findIndex(
@@ -756,7 +761,11 @@ export function Phrases({
                           {example?.incorrect && (
                             <p>
                               {t('grammarIncorrect')}:{' '}
-                              <del>{example.incorrect}</del>
+                              <ComparedText
+                                text={example.incorrect}
+                                other={selected.text}
+                                wrong
+                              />
                             </p>
                           )}
                           {example?.explanation && (

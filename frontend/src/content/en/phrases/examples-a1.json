@@ -1,0 +1,4430 @@
+[
+  {
+    "id": "en-englishcue-example-23c67a01260089a49bb7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I am from Canada.",
+    "meaning": {
+      "en": "With I, always am."
+    },
+    "vocabularyIds": [],
+    "example": "I am from Canada.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-8afc0d46d5e5dd07cc55",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She is a designer.",
+    "meaning": {
+      "en": "The sentence needs a subject: she."
+    },
+    "vocabularyIds": [],
+    "example": "She is a designer.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-67711d88e11ae0c27bbe",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They are in the kitchen.",
+    "meaning": {
+      "en": "They takes are."
+    },
+    "vocabularyIds": [],
+    "example": "They are in the kitchen.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-8b17392844f92be3dc58",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I am 29.",
+    "meaning": {
+      "en": "English uses be for age."
+    },
+    "vocabularyIds": [],
+    "example": "I am 29.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a9e6bf5c3e6f5af113ec",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He is an engineer.",
+    "meaning": {
+      "en": "One job takes a or an."
+    },
+    "vocabularyIds": [],
+    "example": "He is an engineer.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-682a54b53472a24a7b72",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Are you Daniel?",
+    "meaning": {
+      "en": "In a question, be comes before the subject."
+    },
+    "vocabularyIds": [],
+    "example": "Are you Daniel?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a3b84f0a3b37d807d8c9",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Where are you from?",
+    "meaning": {
+      "en": "After the question word: be, then the subject."
+    },
+    "vocabularyIds": [],
+    "example": "Where are you from?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-04fd59ff73d18782910b",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Yes, I am.",
+    "meaning": {
+      "en": "No short form at the end of a yes answer."
+    },
+    "vocabularyIds": [],
+    "example": "Yes, I am.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-fb8c759b15f90600fa6f",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She isn’t the teacher.",
+    "meaning": {
+      "en": "The negative is be + not: is not, isn’t."
+    },
+    "vocabularyIds": [],
+    "example": "She isn’t the teacher.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-3e6546c584d03ebfc391",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m not late.",
+    "meaning": {
+      "en": "With I, the short form is I’m not."
+    },
+    "vocabularyIds": [],
+    "example": "I’m not late.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-9a89480c1ef555317af5",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She is with her brother.",
+    "meaning": {
+      "en": "The owner is she: her."
+    },
+    "vocabularyIds": [],
+    "example": "She is with her brother.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-5c05e363a0eb80618a22",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "This is my room.",
+    "meaning": {
+      "en": "No article before a possessive."
+    },
+    "vocabularyIds": [],
+    "example": "This is my room.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-269500c4efb7179f8e85",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They love their city.",
+    "meaning": {
+      "en": "Before a noun: their."
+    },
+    "vocabularyIds": [],
+    "example": "They love their city.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-4d3b043204c6ca72c17a",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "My name is Lena.",
+    "meaning": {
+      "en": "Before a noun: my."
+    },
+    "vocabularyIds": [],
+    "example": "My name is Lena.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-bf0f9ffcaf489f9f3a83",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They’re from Poland.",
+    "meaning": {
+      "en": "They are from Poland: they’re."
+    },
+    "vocabularyIds": [],
+    "example": "They’re from Poland.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-4a9086b228d14cafde8c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "My sisters are with their friends.",
+    "meaning": {
+      "en": "The possessive has no plural form."
+    },
+    "vocabularyIds": [],
+    "example": "My sisters are with their friends.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0ea5d07950364c6d033b",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It is an old flat.",
+    "meaning": {
+      "en": "Old starts with a vowel sound: an."
+    },
+    "vocabularyIds": [],
+    "example": "It is an old flat.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-78b12da0e6b88b0f42b5",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She is a teacher.",
+    "meaning": {
+      "en": "One job takes a or an."
+    },
+    "vocabularyIds": [],
+    "example": "She is a teacher.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-adbd820d8f46a2856245",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It has two bedrooms.",
+    "meaning": {
+      "en": "A means one. With a number or a plural: no a."
+    },
+    "vocabularyIds": [],
+    "example": "It has two bedrooms.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-33bc2e94c3bf305aeaf6",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I have a cat. The cat is black.",
+    "meaning": {
+      "en": "Second mention: the cat."
+    },
+    "vocabularyIds": [],
+    "example": "I have a cat. The cat is black.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-e00c59310b591b2f7a4c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The flat is an hour from here.",
+    "meaning": {
+      "en": "Silent h: an hour."
+    },
+    "vocabularyIds": [],
+    "example": "The flat is an hour from here.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-5dace3c84aecfc561ea9",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They have two children.",
+    "meaning": {
+      "en": "Irregular: children."
+    },
+    "vocabularyIds": [],
+    "example": "They have two children.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-f18cac34e756eef199d4",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There are five people in my family.",
+    "meaning": {
+      "en": "The everyday plural of person is people."
+    },
+    "vocabularyIds": [],
+    "example": "There are five people in my family.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7b4c40711f8882754748",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I have three new boxes.",
+    "meaning": {
+      "en": "The adjective never takes -s."
+    },
+    "vocabularyIds": [],
+    "example": "I have three new boxes.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-fe103cb43d185aa5c0b8",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "My jeans are in the box.",
+    "meaning": {
+      "en": "Jeans is plural: are."
+    },
+    "vocabularyIds": [],
+    "example": "My jeans are in the box.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a022eea9fd6bb36bf087",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "two knives",
+    "meaning": {
+      "en": "fe → ves."
+    },
+    "vocabularyIds": [],
+    "example": "two knives",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-e413863902bbebb3eca2",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "These shoes are nice.",
+    "meaning": {
+      "en": "Plural noun: these."
+    },
+    "vocabularyIds": [],
+    "example": "These shoes are nice.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-2f62b4c3ff5ff9d6dde1",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How much are those boots?",
+    "meaning": {
+      "en": "Those is plural: are."
+    },
+    "vocabularyIds": [],
+    "example": "How much are those boots?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0e0b0aa05f290fa52c03",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Those are my keys.",
+    "meaning": {
+      "en": "More than one: those are."
+    },
+    "vocabularyIds": [],
+    "example": "Those are my keys.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-003137fdad60a589099d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "“Is that your car?” “Yes, it is.”",
+    "meaning": {
+      "en": "Short answers use it or they."
+    },
+    "vocabularyIds": [],
+    "example": "“Is that your car?” “Yes, it is.”",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-9c01c9aeb24f7cdafc2c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I like this jacket.",
+    "meaning": {
+      "en": "One jacket: this."
+    },
+    "vocabularyIds": [],
+    "example": "I like this jacket.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-acbcd38e53a058dc79af",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There is a bank near here.",
+    "meaning": {
+      "en": "One bank: there is."
+    },
+    "vocabularyIds": [],
+    "example": "There is a bank near here.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0aa61c5058377c6b3e1d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There are two cafés in this street.",
+    "meaning": {
+      "en": "To say what exists in a place: there are."
+    },
+    "vocabularyIds": [],
+    "example": "There are two cafés in this street.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a66880f87e98eb8c50e3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There aren’t any shops.",
+    "meaning": {
+      "en": "Shops is plural: there aren’t."
+    },
+    "vocabularyIds": [],
+    "example": "There aren’t any shops.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-4d7948ba82ac6deca614",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "“Is there a lift?” “Yes, there is.”",
+    "meaning": {
+      "en": "Answer with there."
+    },
+    "vocabularyIds": [],
+    "example": "“Is there a lift?” “Yes, there is.”",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-3a9911dc5a241b730295",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How many rooms are there?",
+    "meaning": {
+      "en": "In a question: are there."
+    },
+    "vocabularyIds": [],
+    "example": "How many rooms are there?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-3310027c5156d493469d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She has a tent.",
+    "meaning": {
+      "en": "He, she, it: has."
+    },
+    "vocabularyIds": [],
+    "example": "She has a tent.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-b65f7626bfc04a08b533",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Do you have a map? / Have you got a map?",
+    "meaning": {
+      "en": "Do not mix the two systems."
+    },
+    "vocabularyIds": [],
+    "example": "Do you have a map? / Have you got a map?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-53bf9c315e9169019f5c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He doesn’t have a car.",
+    "meaning": {
+      "en": "After doesn’t: have."
+    },
+    "vocabularyIds": [],
+    "example": "He doesn’t have a car.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-442d4372ad1289472356",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I haven’t got a torch. / I don’t have a torch.",
+    "meaning": {
+      "en": "In modern English the negative needs got or do."
+    },
+    "vocabularyIds": [],
+    "example": "I haven’t got a torch. / I don’t have a torch.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a61956ef1ca3a71e54f3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I am 25.",
+    "meaning": {
+      "en": "Age uses be."
+    },
+    "vocabularyIds": [],
+    "example": "I am 25.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-9fc02c9a33792b209fd4",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "“Have you got a pen?” “Yes, I have.”",
+    "meaning": {
+      "en": "Answer in the same system as the question."
+    },
+    "vocabularyIds": [],
+    "example": "“Have you got a pen?” “Yes, I have.”",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-5b5a7342babe8e95a47b",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "This is my father’s car.",
+    "meaning": {
+      "en": "A person is the owner: owner + ’s."
+    },
+    "vocabularyIds": [],
+    "example": "This is my father’s car.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7efe9e847d92c98b6728",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Whose phone is this?",
+    "meaning": {
+      "en": "Possession: whose."
+    },
+    "vocabularyIds": [],
+    "example": "Whose phone is this?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a1f4b9f64ad8eea24a63",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "These are my parents’ bikes.",
+    "meaning": {
+      "en": "Regular plural owners: s’."
+    },
+    "vocabularyIds": [],
+    "example": "These are my parents’ bikes.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-49ac8e64c6fdd11e4fc6",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It’s Anna’s bag.",
+    "meaning": {
+      "en": "The possessive needs an apostrophe."
+    },
+    "vocabularyIds": [],
+    "example": "It’s Anna’s bag.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-eca45b25ca1c96cc6b27",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The children’s room is upstairs.",
+    "meaning": {
+      "en": "Children is an irregular plural: ’s."
+    },
+    "vocabularyIds": [],
+    "example": "The children’s room is upstairs.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-d465c0dcf69d38736fd0",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Sam works in a bakery.",
+    "meaning": {
+      "en": "Sam = he: works."
+    },
+    "vocabularyIds": [],
+    "example": "Sam works in a bakery.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-3895607459dc4dec1b9a",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I get up at seven.",
+    "meaning": {
+      "en": "With I: no -s."
+    },
+    "vocabularyIds": [],
+    "example": "I get up at seven.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-445ea4e8649197b2dc7b",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She has lunch at one.",
+    "meaning": {
+      "en": "Have → has."
+    },
+    "vocabularyIds": [],
+    "example": "She has lunch at one.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7c714edf5689ef8e6799",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "My brothers live in Canada.",
+    "meaning": {
+      "en": "My brothers = they: live."
+    },
+    "vocabularyIds": [],
+    "example": "My brothers live in Canada.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-84024539167b54777f03",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He works on Saturdays.",
+    "meaning": {
+      "en": "No be before the verb in the present simple."
+    },
+    "vocabularyIds": [],
+    "example": "He works on Saturdays.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-d714b40147b55d25eafa",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She goes to bed early.",
+    "meaning": {
+      "en": "go → goes."
+    },
+    "vocabularyIds": [],
+    "example": "She goes to bed early.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-440fccbf9f0e17b61435",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She doesn’t work at night.",
+    "meaning": {
+      "en": "No -s after doesn’t."
+    },
+    "vocabularyIds": [],
+    "example": "She doesn’t work at night.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-c68348506868949394f2",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Does he like his job?",
+    "meaning": {
+      "en": "He: does."
+    },
+    "vocabularyIds": [],
+    "example": "Does he like his job?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-65edd7a56accca2bb481",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Where do you live?",
+    "meaning": {
+      "en": "The question needs do."
+    },
+    "vocabularyIds": [],
+    "example": "Where do you live?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-5055a3d45a5efc3f8f1a",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m not a nurse.",
+    "meaning": {
+      "en": "Be never takes do."
+    },
+    "vocabularyIds": [],
+    "example": "I’m not a nurse.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0e49f009c436939b6249",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "“Do you like tea?” “Yes, I do.”",
+    "meaning": {
+      "en": "Short answers use do."
+    },
+    "vocabularyIds": [],
+    "example": "“Do you like tea?” “Yes, I do.”",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-9814699c6572255c7c3c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I always go to work by bus.",
+    "meaning": {
+      "en": "Before the main verb."
+    },
+    "vocabularyIds": [],
+    "example": "I always go to work by bus.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-07a91f7775833c650e7a",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She is always happy.",
+    "meaning": {
+      "en": "After be."
+    },
+    "vocabularyIds": [],
+    "example": "She is always happy.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-07782d3ef6a88d06fb7d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I never eat meat.",
+    "meaning": {
+      "en": "One negative: never + affirmative verb."
+    },
+    "vocabularyIds": [],
+    "example": "I never eat meat.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-fe8a36b5fdbd46fdcb86",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He usually walks to school.",
+    "meaning": {
+      "en": "The verb keeps its -s."
+    },
+    "vocabularyIds": [],
+    "example": "He usually walks to school.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-11b6310b372629c65656",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I have coffee every day.",
+    "meaning": {
+      "en": "Every day goes at the end."
+    },
+    "vocabularyIds": [],
+    "example": "I have coffee every day.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-8154355bb9c2aedc1634",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I go to the gym twice a week.",
+    "meaning": {
+      "en": "Twice, not two times."
+    },
+    "vocabularyIds": [],
+    "example": "I go to the gym twice a week.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-86b64bccd2986caf02c7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "What time does the bus leave?",
+    "meaning": {
+      "en": "does + subject + base form."
+    },
+    "vocabularyIds": [],
+    "example": "What time does the bus leave?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-d3c76669d84df1136586",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How much is the rent?",
+    "meaning": {
+      "en": "A price: how much."
+    },
+    "vocabularyIds": [],
+    "example": "How much is the rent?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-66ce04fd084c6be2919d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How many rooms are there?",
+    "meaning": {
+      "en": "Rooms can be counted: how many."
+    },
+    "vocabularyIds": [],
+    "example": "How many rooms are there?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-1c5032e77efba438cd46",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "What is the street called? / What’s the name of the street?",
+    "meaning": {
+      "en": "To ask for a name, use what."
+    },
+    "vocabularyIds": [],
+    "example": "What is the street called? / What’s the name of the street?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-1367cd98e18f37e41cd6",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Why are you late?",
+    "meaning": {
+      "en": "With be: be before the subject."
+    },
+    "vocabularyIds": [],
+    "example": "Why are you late?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-728fe493f80b49da8bbf",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "See you on Monday.",
+    "meaning": {
+      "en": "Days: on."
+    },
+    "vocabularyIds": [],
+    "example": "See you on Monday.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-80d57b6fe321890c1934",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The film starts at 8 o’clock.",
+    "meaning": {
+      "en": "Clock times: at."
+    },
+    "vocabularyIds": [],
+    "example": "The film starts at 8 o’clock.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-fad95cb749f02ed09848",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "My birthday is in July.",
+    "meaning": {
+      "en": "Months: in."
+    },
+    "vocabularyIds": [],
+    "example": "My birthday is in July.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-30ab64ef9edd53e8999d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I work in the morning.",
+    "meaning": {
+      "en": "Parts of the day: in the morning."
+    },
+    "vocabularyIds": [],
+    "example": "I work in the morning.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7c77c8dadd3f9b956384",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "We go to Spain next month.",
+    "meaning": {
+      "en": "No preposition before next."
+    },
+    "vocabularyIds": [],
+    "example": "We go to Spain next month.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-36a869339c62d22f88a7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I sleep at night.",
+    "meaning": {
+      "en": "Night: at night."
+    },
+    "vocabularyIds": [],
+    "example": "I sleep at night.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-86e044501bcd4712f593",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The printer is next to the window.",
+    "meaning": {
+      "en": "Next to: two words."
+    },
+    "vocabularyIds": [],
+    "example": "The printer is next to the window.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-10926402dec65d0af484",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The phone is on the table.",
+    "meaning": {
+      "en": "On a surface: on."
+    },
+    "vocabularyIds": [],
+    "example": "The phone is on the table.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-b588fc2038ec7a3e38fe",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m at home.",
+    "meaning": {
+      "en": "At home."
+    },
+    "vocabularyIds": [],
+    "example": "I’m at home.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ca5f6cdd769165dda0f3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There’s a car in front of the house.",
+    "meaning": {
+      "en": "In front of: three words."
+    },
+    "vocabularyIds": [],
+    "example": "There’s a car in front of the house.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-85e00a2f24acc3da3324",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The office is on the second floor.",
+    "meaning": {
+      "en": "Floors: on."
+    },
+    "vocabularyIds": [],
+    "example": "The office is on the second floor.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-f925ffb644381ac2360e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The picture is on the wall.",
+    "meaning": {
+      "en": "On a surface: on the wall."
+    },
+    "vocabularyIds": [],
+    "example": "The picture is on the wall.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-2ecffcb1560d913e967d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Call me tonight.",
+    "meaning": {
+      "en": "After the verb: me."
+    },
+    "vocabularyIds": [],
+    "example": "Call me tonight.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-5ae59eafee63ef382524",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I go to the cinema with her.",
+    "meaning": {
+      "en": "After a preposition: her."
+    },
+    "vocabularyIds": [],
+    "example": "I go to the cinema with her.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-38f3664540f3b2704132",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Sam and I buy the food.",
+    "meaning": {
+      "en": "Before the verb: I."
+    },
+    "vocabularyIds": [],
+    "example": "Sam and I buy the food.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-24f7ad486f50cc16209f",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I love the cake. / I love it.",
+    "meaning": {
+      "en": "The pronoun replaces the noun."
+    },
+    "vocabularyIds": [],
+    "example": "I love the cake. / I love it.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-47c220cdda5f853a0755",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Leo? I don’t see him today.",
+    "meaning": {
+      "en": "After the verb: him."
+    },
+    "vocabularyIds": [],
+    "example": "Leo? I don’t see him today.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ae270e5094a105024977",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The flowers are nice. I like them.",
+    "meaning": {
+      "en": "Plural: them."
+    },
+    "vocabularyIds": [],
+    "example": "The flowers are nice. I like them.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-b38c6cc79744f03971e6",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She can play the piano.",
+    "meaning": {
+      "en": "Can never takes -s."
+    },
+    "vocabularyIds": [],
+    "example": "She can play the piano.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-58194b9820c34598ec75",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I can speak English.",
+    "meaning": {
+      "en": "No to after can."
+    },
+    "vocabularyIds": [],
+    "example": "I can speak English.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ff947fe2a2c558f35aff",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Can you help me?",
+    "meaning": {
+      "en": "No do with can."
+    },
+    "vocabularyIds": [],
+    "example": "Can you help me?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-17cf934f28bc7079e4ce",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He can drive.",
+    "meaning": {
+      "en": "After can: the base form."
+    },
+    "vocabularyIds": [],
+    "example": "He can drive.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-209e28437c2875e13134",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I can’t swim.",
+    "meaning": {
+      "en": "The negative is can’t."
+    },
+    "vocabularyIds": [],
+    "example": "I can’t swim.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a31b095614c98012e5e8",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "“Can you cook?” “Yes, I can.”",
+    "meaning": {
+      "en": "Short answer: Yes, I can."
+    },
+    "vocabularyIds": [],
+    "example": "“Can you cook?” “Yes, I can.”",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ee573bdf11bed75e6893",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I like cooking.",
+    "meaning": {
+      "en": "After like: -ing."
+    },
+    "vocabularyIds": [],
+    "example": "I like cooking.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-6548f1bdbd8ff97fedb2",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I enjoy reading.",
+    "meaning": {
+      "en": "Enjoy takes -ing, never to."
+    },
+    "vocabularyIds": [],
+    "example": "I enjoy reading.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-948f70bc333f620ef77d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She loves dancing.",
+    "meaning": {
+      "en": "She: loves."
+    },
+    "vocabularyIds": [],
+    "example": "She loves dancing.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ebbbd3cee80d1cbd63ad",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I hate getting up early.",
+    "meaning": {
+      "en": "get → getting."
+    },
+    "vocabularyIds": [],
+    "example": "I hate getting up early.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-56845bc3b2fb83e0e25e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Do you like playing tennis?",
+    "meaning": {
+      "en": "After like: -ing."
+    },
+    "vocabularyIds": [],
+    "example": "Do you like playing tennis?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-751328facedca3f1b046",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I don’t mind washing the dishes.",
+    "meaning": {
+      "en": "Don’t mind + -ing."
+    },
+    "vocabularyIds": [],
+    "example": "I don’t mind washing the dishes.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-539cb5fa90a9c1f2f699",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Wash your hands.",
+    "meaning": {
+      "en": "No subject in an instruction."
+    },
+    "vocabularyIds": [],
+    "example": "Wash your hands.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-92c16d5134fcf62857b7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Don’t open the door.",
+    "meaning": {
+      "en": "Negative: don’t + verb."
+    },
+    "vocabularyIds": [],
+    "example": "Don’t open the door.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-2e65ffe61d3eb97037a3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Let’s go to the market.",
+    "meaning": {
+      "en": "After let’s: base form."
+    },
+    "vocabularyIds": [],
+    "example": "Let’s go to the market.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-8cfe2c1a4796f4d4f4d3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Don’t be late!",
+    "meaning": {
+      "en": "Negative of be: don’t be."
+    },
+    "vocabularyIds": [],
+    "example": "Don’t be late!",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-372798a3d45f7c164270",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Turn left.",
+    "meaning": {
+      "en": "No at: turn left / turn right."
+    },
+    "vocabularyIds": [],
+    "example": "Turn left.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-879ffcccd5798d2fe4f0",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It’s on your right.",
+    "meaning": {
+      "en": "On your right / left."
+    },
+    "vocabularyIds": [],
+    "example": "It’s on your right.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-f8cb0debb1703e44daae",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m cooking dinner now.",
+    "meaning": {
+      "en": "You need be."
+    },
+    "vocabularyIds": [],
+    "example": "I’m cooking dinner now.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-e6f90bc5dacc529117d3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She is cooking dinner.",
+    "meaning": {
+      "en": "After be: -ing."
+    },
+    "vocabularyIds": [],
+    "example": "She is cooking dinner.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-4ba528d34a088dfe99e0",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Are you watching TV?",
+    "meaning": {
+      "en": "Questions use be."
+    },
+    "vocabularyIds": [],
+    "example": "Are you watching TV?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-dc13363c373eb34d594c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They are playing football.",
+    "meaning": {
+      "en": "They: are."
+    },
+    "vocabularyIds": [],
+    "example": "They are playing football.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7f490eeb9dc254125001",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He’s sitting in the garden.",
+    "meaning": {
+      "en": "sit → sitting."
+    },
+    "vocabularyIds": [],
+    "example": "He’s sitting in the garden.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0b3ecfe331492b99acc7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It’s raining now.",
+    "meaning": {
+      "en": "Now, in progress: present continuous."
+    },
+    "vocabularyIds": [],
+    "example": "It’s raining now.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-48ca9fe43c34cc97711a",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Can I have some water? / Can I have a glass of water?",
+    "meaning": {
+      "en": "Water is uncountable."
+    },
+    "vocabularyIds": [],
+    "example": "Can I have some water? / Can I have a glass of water?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-16bc2eb8aab3d085877d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "We need some apples.",
+    "meaning": {
+      "en": "With some, countable nouns are plural."
+    },
+    "vocabularyIds": [],
+    "example": "We need some apples.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ab73d1990c9081a7d532",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There isn’t any cheese.",
+    "meaning": {
+      "en": "Negative: any."
+    },
+    "vocabularyIds": [],
+    "example": "There isn’t any cheese.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-b9062de27f276c4464d8",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I want two loaves of bread.",
+    "meaning": {
+      "en": "Bread is uncountable."
+    },
+    "vocabularyIds": [],
+    "example": "I want two loaves of bread.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-492987ae53cdb8f2a8b3",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Is there any milk?",
+    "meaning": {
+      "en": "Uncountable: is there."
+    },
+    "vocabularyIds": [],
+    "example": "Is there any milk?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7c30340544df40eaf544",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The information is on the website.",
+    "meaning": {
+      "en": "Information: no plural, singular verb."
+    },
+    "vocabularyIds": [],
+    "example": "The information is on the website.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-15f9607c5436e09c18fb",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How many apples do you want?",
+    "meaning": {
+      "en": "Apples: countable."
+    },
+    "vocabularyIds": [],
+    "example": "How many apples do you want?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-f08f476584e293fc7f59",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How much money do you have?",
+    "meaning": {
+      "en": "Money: uncountable."
+    },
+    "vocabularyIds": [],
+    "example": "How much money do you have?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-970d71fa3d4628b0af38",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There are a lot of people here.",
+    "meaning": {
+      "en": "A lot of + noun."
+    },
+    "vocabularyIds": [],
+    "example": "There are a lot of people here.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-daa5ef64787f5e687778",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "How much are the strawberries?",
+    "meaning": {
+      "en": "Plural: are."
+    },
+    "vocabularyIds": [],
+    "example": "How much are the strawberries?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-df4e57cc394940d3bb0a",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I don’t have much time.",
+    "meaning": {
+      "en": "Time: uncountable."
+    },
+    "vocabularyIds": [],
+    "example": "I don’t have much time.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-210ee690e890da7c33f9",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I like it a lot.",
+    "meaning": {
+      "en": "At the end: a lot."
+    },
+    "vocabularyIds": [],
+    "example": "I like it a lot.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-db3a0bff3032b665f104",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I was at home last night.",
+    "meaning": {
+      "en": "I: was."
+    },
+    "vocabularyIds": [],
+    "example": "I was at home last night.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a44f94acf7b0f804fd8e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "My parents were in Italy.",
+    "meaning": {
+      "en": "They: were."
+    },
+    "vocabularyIds": [],
+    "example": "My parents were in Italy.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-f8f9bc9e9d2be3525685",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Were you tired?",
+    "meaning": {
+      "en": "No did with be."
+    },
+    "vocabularyIds": [],
+    "example": "Were you tired?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-49415ed65074901e0f6e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I was in London last week.",
+    "meaning": {
+      "en": "No preposition before last."
+    },
+    "vocabularyIds": [],
+    "example": "I was in London last week.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-69b2c92319c246f1dac8",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "There were a lot of people.",
+    "meaning": {
+      "en": "Plural: there were."
+    },
+    "vocabularyIds": [],
+    "example": "There were a lot of people.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0c92b0a24f32c1f500f5",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It wasn’t cold.",
+    "meaning": {
+      "en": "Negative: wasn’t."
+    },
+    "vocabularyIds": [],
+    "example": "It wasn’t cold.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-1e9289107f6da74323c7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She worked in a bank.",
+    "meaning": {
+      "en": "No -s in the past."
+    },
+    "vocabularyIds": [],
+    "example": "She worked in a bank.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-dabffc18c6ca70f96cce",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I didn’t like it.",
+    "meaning": {
+      "en": "After didn’t: base form."
+    },
+    "vocabularyIds": [],
+    "example": "I didn’t like it.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ef2ecb131b3706c11a36",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Did you visit London?",
+    "meaning": {
+      "en": "After did: base form."
+    },
+    "vocabularyIds": [],
+    "example": "Did you visit London?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-89b5afe94872f1f003c4",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "We studied English.",
+    "meaning": {
+      "en": "y → ied."
+    },
+    "vocabularyIds": [],
+    "example": "We studied English.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-d63f5649ba22caab6c93",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They stopped at the station.",
+    "meaning": {
+      "en": "Double the p."
+    },
+    "vocabularyIds": [],
+    "example": "They stopped at the station.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-480667a3abdd05b7932f",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I didn’t watch the match.",
+    "meaning": {
+      "en": "Negative: didn’t + base form."
+    },
+    "vocabularyIds": [],
+    "example": "I didn’t watch the match.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ecd948789fdfa4d15c3b",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I went to the cinema.",
+    "meaning": {
+      "en": "go → went."
+    },
+    "vocabularyIds": [],
+    "example": "I went to the cinema.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ed0adcea643d846cc750",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She didn’t go to school.",
+    "meaning": {
+      "en": "After didn’t: base form."
+    },
+    "vocabularyIds": [],
+    "example": "She didn’t go to school.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-962b14db9c8947b8cff9",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Did you see my message?",
+    "meaning": {
+      "en": "After did: base form."
+    },
+    "vocabularyIds": [],
+    "example": "Did you see my message?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-61fdb40764a210643597",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "We bought some bread.",
+    "meaning": {
+      "en": "buy → bought."
+    },
+    "vocabularyIds": [],
+    "example": "We bought some bread.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-e3c25f4917f8309d2701",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He thought it was easy.",
+    "meaning": {
+      "en": "think → thought."
+    },
+    "vocabularyIds": [],
+    "example": "He thought it was easy.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-768419065d63c546ee2f",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I ate a pizza.",
+    "meaning": {
+      "en": "eat → ate."
+    },
+    "vocabularyIds": [],
+    "example": "I ate a pizza.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-adfd76bc6cebdd0ecc1d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I would like to book a room.",
+    "meaning": {
+      "en": "Before a verb: to."
+    },
+    "vocabularyIds": [],
+    "example": "I would like to book a room.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-70c8b9c9bbc8c45fa9a1",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Would you like a drink?",
+    "meaning": {
+      "en": "Would goes first."
+    },
+    "vocabularyIds": [],
+    "example": "Would you like a drink?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a1c44d313ed45fed2cd2",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She would like some tea.",
+    "meaning": {
+      "en": "No -s after would."
+    },
+    "vocabularyIds": [],
+    "example": "She would like some tea.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-1e850d92d9ae07728f14",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "“Would you like coffee?” “Yes, please.”",
+    "meaning": {
+      "en": "Natural short answer."
+    },
+    "vocabularyIds": [],
+    "example": "“Would you like coffee?” “Yes, please.”",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-f3167f7d91971ebede0e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’d like a coffee, please.",
+    "meaning": {
+      "en": "Ordering now: would like."
+    },
+    "vocabularyIds": [],
+    "example": "I’d like a coffee, please.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-dcbd3da28c09e65241ab",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "He wants to go home.",
+    "meaning": {
+      "en": "He wants."
+    },
+    "vocabularyIds": [],
+    "example": "He wants to go home.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0e9f7fa9c2c111f7abb9",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m going to study tonight.",
+    "meaning": {
+      "en": "You need be."
+    },
+    "vocabularyIds": [],
+    "example": "I’m going to study tonight.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-3c87e8de1087153fa816",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She is going to buy a bike.",
+    "meaning": {
+      "en": "After going to: base form."
+    },
+    "vocabularyIds": [],
+    "example": "She is going to buy a bike.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0878f7ebe981a6f48618",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "Are you going to come?",
+    "meaning": {
+      "en": "Questions with be."
+    },
+    "vocabularyIds": [],
+    "example": "Are you going to come?",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a878e0b7e58ffcc9f359",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They are going to travel.",
+    "meaning": {
+      "en": "They: are."
+    },
+    "vocabularyIds": [],
+    "example": "They are going to travel.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-c86fc694c81b09f7b085",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m going to visit my aunt next week.",
+    "meaning": {
+      "en": "No preposition before next."
+    },
+    "vocabularyIds": [],
+    "example": "I’m going to visit my aunt next week.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-693237d7213f5cc2fc58",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "We aren’t going to stay.",
+    "meaning": {
+      "en": "Negative: aren’t going to."
+    },
+    "vocabularyIds": [],
+    "example": "We aren’t going to stay.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-4ea5d38b9f456f59635d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I was tired, so I went to bed. / Because I was tired, I went to bed.",
+    "meaning": {
+      "en": "One connector only."
+    },
+    "vocabularyIds": [],
+    "example": "I was tired, so I went to bed. / Because I was tired, I went to bed.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-ec86d1131979d347fce7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I don’t like tea or coffee.",
+    "meaning": {
+      "en": "Negative: or."
+    },
+    "vocabularyIds": [],
+    "example": "I don’t like tea or coffee.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-1350a2bd08b2e549e975",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I like the city, but it’s expensive.",
+    "meaning": {
+      "en": "The comma goes before but."
+    },
+    "vocabularyIds": [],
+    "example": "I like the city, but it’s expensive.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-a1d07970fc138a13b6ef",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I’m learning English because I want a new job.",
+    "meaning": {
+      "en": "The second part is the reason: because."
+    },
+    "vocabularyIds": [],
+    "example": "I’m learning English because I want a new job.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-92430e974bcabc37d212",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "She’s nice but shy.",
+    "meaning": {
+      "en": "Choose one: but."
+    },
+    "vocabularyIds": [],
+    "example": "She’s nice but shy.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-7fb335a22ff3485c7ec5",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "I have a red car.",
+    "meaning": {
+      "en": "Adjective before the noun."
+    },
+    "vocabularyIds": [],
+    "example": "I have a red car.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-088bbebb88459b40fb70",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "They are very nice people.",
+    "meaning": {
+      "en": "Adjectives don’t change."
+    },
+    "vocabularyIds": [],
+    "example": "They are very nice people.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-3c2536559fc150b8fb6c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It’s a small black bag.",
+    "meaning": {
+      "en": "Size before colour."
+    },
+    "vocabularyIds": [],
+    "example": "It’s a small black bag.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-fb36db761808cc9f5478",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "It’s an old bag.",
+    "meaning": {
+      "en": "Old: vowel sound, an."
+    },
+    "vocabularyIds": [],
+    "example": "It’s an old bag.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-0db0aa02f2771866bc9c",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "The hotel is very beautiful.",
+    "meaning": {
+      "en": "Very before the adjective."
+    },
+    "vocabularyIds": [],
+    "example": "The hotel is very beautiful.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-example-b57d2da483a9bc7678eb",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "type": "SENTENCE_PATTERN",
+    "text": "You look tired.",
+    "meaning": {
+      "en": "After look: an adjective."
+    },
+    "vocabularyIds": [],
+    "example": "You look tired.",
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  }
+]

@@ -1,0 +1,1668 @@
+[
+  {
+    "id": "en-englishcue-grammar-d69580bb146f13235e3e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "A, an and the: first uses"
+    },
+    "explanation": {
+      "en": "Articles and determiners"
+    },
+    "examples": [
+      {
+        "text": "It is an old flat.",
+        "incorrect": "It is a old flat.",
+        "explanation": "Old starts with a vowel sound: an."
+      },
+      {
+        "text": "She is a teacher.",
+        "incorrect": "She is teacher.",
+        "explanation": "One job takes a or an."
+      },
+      {
+        "text": "It has two bedrooms.",
+        "incorrect": "It has a two bedrooms.",
+        "explanation": "A means one. With a number or a plural: no a."
+      },
+      {
+        "text": "I have a cat. The cat is black.",
+        "incorrect": "I have a cat. A cat is black.",
+        "explanation": "Second mention: the cat."
+      },
+      {
+        "text": "The flat is an hour from here.",
+        "incorrect": "The flat is a hour from here.",
+        "explanation": "Silent h: an hour."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/a-an-the-first-uses",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-73816a470ec200298a97",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Adjectives: position and order basics"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "I have a red car.",
+        "incorrect": "I have a car red.",
+        "explanation": "Adjective before the noun."
+      },
+      {
+        "text": "They are very nice people.",
+        "incorrect": "They are very nices people.",
+        "explanation": "Adjectives don’t change."
+      },
+      {
+        "text": "It’s a small black bag.",
+        "incorrect": "It’s a black small bag.",
+        "explanation": "Size before colour."
+      },
+      {
+        "text": "It’s an old bag.",
+        "incorrect": "It’s a old bag.",
+        "explanation": "Old: vowel sound, an."
+      },
+      {
+        "text": "The hotel is very beautiful.",
+        "incorrect": "The hotel is beautiful very.",
+        "explanation": "Very before the adjective."
+      },
+      {
+        "text": "You look tired.",
+        "incorrect": "You look tiredly.",
+        "explanation": "After look: an adjective."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/adjectives-position",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-a9124b63c63e2195563d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Adverbs of frequency: always, usually, never"
+    },
+    "explanation": {
+      "en": "Adverbs of place, time and focus"
+    },
+    "examples": [
+      {
+        "text": "I always go to work by bus.",
+        "incorrect": "I go always to work by bus.",
+        "explanation": "Before the main verb."
+      },
+      {
+        "text": "She is always happy.",
+        "incorrect": "She always is happy.",
+        "explanation": "After be."
+      },
+      {
+        "text": "I never eat meat.",
+        "incorrect": "I don’t never eat meat.",
+        "explanation": "One negative: never + affirmative verb."
+      },
+      {
+        "text": "He usually walks to school.",
+        "incorrect": "He usually walk to school.",
+        "explanation": "The verb keeps its -s."
+      },
+      {
+        "text": "I have coffee every day.",
+        "incorrect": "I every day have coffee.",
+        "explanation": "Every day goes at the end."
+      },
+      {
+        "text": "I go to the gym twice a week.",
+        "incorrect": "I go to the gym two times a week.",
+        "explanation": "Twice, not two times."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/adverbs-of-frequency",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-fad3dbb3e3e2d0d76024",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "And, but, or, because, so"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "I was tired, so I went to bed. / Because I was tired, I went to bed.",
+        "incorrect": "Because I was tired, so I went to bed.",
+        "explanation": "One connector only."
+      },
+      {
+        "text": "I don’t like tea or coffee.",
+        "incorrect": "I don’t like tea and coffee.",
+        "explanation": "Negative: or."
+      },
+      {
+        "text": "I like the city, but it’s expensive.",
+        "incorrect": "I like the city but, it’s expensive.",
+        "explanation": "The comma goes before but."
+      },
+      {
+        "text": "I’m learning English because I want a new job.",
+        "incorrect": "I’m learning English so I want a new job.",
+        "explanation": "The second part is the reason: because."
+      },
+      {
+        "text": "She’s nice but shy.",
+        "incorrect": "She’s nice and but shy.",
+        "explanation": "Choose one: but."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/basic-connectors",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-5fcc6a83a3c7313075c0",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Be: I am, you are, she is"
+    },
+    "explanation": {
+      "en": "The verb be and there is"
+    },
+    "examples": [
+      {
+        "text": "I am from Canada.",
+        "incorrect": "I is from Canada.",
+        "explanation": "With I, always am."
+      },
+      {
+        "text": "She is a designer.",
+        "incorrect": "Is a designer.",
+        "explanation": "The sentence needs a subject: she."
+      },
+      {
+        "text": "They are in the kitchen.",
+        "incorrect": "They is in the kitchen.",
+        "explanation": "They takes are."
+      },
+      {
+        "text": "I am 29.",
+        "incorrect": "I have 29 years.",
+        "explanation": "English uses be for age."
+      },
+      {
+        "text": "He is an engineer.",
+        "incorrect": "He is engineer.",
+        "explanation": "One job takes a or an."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/be-present",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-3c333e6ad65ab8d6c808",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Be: questions and negatives"
+    },
+    "explanation": {
+      "en": "The verb be and there is"
+    },
+    "examples": [
+      {
+        "text": "Are you Daniel?",
+        "incorrect": "You are Daniel?",
+        "explanation": "In a question, be comes before the subject."
+      },
+      {
+        "text": "Where are you from?",
+        "incorrect": "Where you are from?",
+        "explanation": "After the question word: be, then the subject."
+      },
+      {
+        "text": "Yes, I am.",
+        "incorrect": "Yes, I’m.",
+        "explanation": "No short form at the end of a yes answer."
+      },
+      {
+        "text": "She isn’t the teacher.",
+        "incorrect": "She no is the teacher.",
+        "explanation": "The negative is be + not: is not, isn’t."
+      },
+      {
+        "text": "I’m not late.",
+        "incorrect": "I amn’t late.",
+        "explanation": "With I, the short form is I’m not."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/be-questions-negatives",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-6a9150517eceac2acc44",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Can and can’t: ability and requests"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "She can play the piano.",
+        "incorrect": "She cans play the piano.",
+        "explanation": "Can never takes -s."
+      },
+      {
+        "text": "I can speak English.",
+        "incorrect": "I can to speak English.",
+        "explanation": "No to after can."
+      },
+      {
+        "text": "Can you help me?",
+        "incorrect": "Do you can help me?",
+        "explanation": "No do with can."
+      },
+      {
+        "text": "He can drive.",
+        "incorrect": "He can drives.",
+        "explanation": "After can: the base form."
+      },
+      {
+        "text": "I can’t swim.",
+        "incorrect": "I don’t can swim.",
+        "explanation": "The negative is can’t."
+      },
+      {
+        "text": "“Can you cook?” “Yes, I can.”",
+        "incorrect": "“Can you cook?” “Yes, I can cook it.”",
+        "explanation": "Short answer: Yes, I can."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/can-cant",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-6efe2053b87610b4e749",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Going to: plans"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I’m going to study tonight.",
+        "incorrect": "I going to study tonight.",
+        "explanation": "You need be."
+      },
+      {
+        "text": "She is going to buy a bike.",
+        "incorrect": "She is going to buys a bike.",
+        "explanation": "After going to: base form."
+      },
+      {
+        "text": "Are you going to come?",
+        "incorrect": "Do you going to come?",
+        "explanation": "Questions with be."
+      },
+      {
+        "text": "They are going to travel.",
+        "incorrect": "They is going to travel.",
+        "explanation": "They: are."
+      },
+      {
+        "text": "I’m going to visit my aunt next week.",
+        "incorrect": "I’m going to visit my aunt in next week.",
+        "explanation": "No preposition before next."
+      },
+      {
+        "text": "We aren’t going to stay.",
+        "incorrect": "We not going to stay.",
+        "explanation": "Negative: aren’t going to."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/going-to-plans",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-3730171ff01f91e8b2b6",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Have got and have"
+    },
+    "explanation": {
+      "en": "The verb be and there is"
+    },
+    "examples": [
+      {
+        "text": "She has a tent.",
+        "incorrect": "She have a tent.",
+        "explanation": "He, she, it: has."
+      },
+      {
+        "text": "Do you have a map? / Have you got a map?",
+        "incorrect": "Do you have got a map?",
+        "explanation": "Do not mix the two systems."
+      },
+      {
+        "text": "He doesn’t have a car.",
+        "incorrect": "He doesn’t has a car.",
+        "explanation": "After doesn’t: have."
+      },
+      {
+        "text": "I haven’t got a torch. / I don’t have a torch.",
+        "incorrect": "I haven’t a torch.",
+        "explanation": "In modern English the negative needs got or do."
+      },
+      {
+        "text": "I am 25.",
+        "incorrect": "I have 25 years.",
+        "explanation": "Age uses be."
+      },
+      {
+        "text": "“Have you got a pen?” “Yes, I have.”",
+        "incorrect": "“Have you got a pen?” “Yes, I do.”",
+        "explanation": "Answer in the same system as the question."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/have-got-have",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-85b1da2b090b4f9f9a3d",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "How much and how many; a lot of"
+    },
+    "explanation": {
+      "en": "Comparison and quantity"
+    },
+    "examples": [
+      {
+        "text": "How many apples do you want?",
+        "incorrect": "How much apples do you want?",
+        "explanation": "Apples: countable."
+      },
+      {
+        "text": "How much money do you have?",
+        "incorrect": "How many money do you have?",
+        "explanation": "Money: uncountable."
+      },
+      {
+        "text": "There are a lot of people here.",
+        "incorrect": "There are a lot people here.",
+        "explanation": "A lot of + noun."
+      },
+      {
+        "text": "How much are the strawberries?",
+        "incorrect": "How much is the strawberries?",
+        "explanation": "Plural: are."
+      },
+      {
+        "text": "I don’t have much time.",
+        "incorrect": "I don’t have many time.",
+        "explanation": "Time: uncountable."
+      },
+      {
+        "text": "I like it a lot.",
+        "incorrect": "I like it a lot of.",
+        "explanation": "At the end: a lot."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/how-much-how-many",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-2f192be013144705f559",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Imperatives: instructions and directions"
+    },
+    "explanation": {
+      "en": "imperativo"
+    },
+    "examples": [
+      {
+        "text": "Wash your hands.",
+        "incorrect": "You wash your hands.",
+        "explanation": "No subject in an instruction."
+      },
+      {
+        "text": "Don’t open the door.",
+        "incorrect": "No open the door.",
+        "explanation": "Negative: don’t + verb."
+      },
+      {
+        "text": "Let’s go to the market.",
+        "incorrect": "Let’s to go to the market.",
+        "explanation": "After let’s: base form."
+      },
+      {
+        "text": "Don’t be late!",
+        "incorrect": "Not be late!",
+        "explanation": "Negative of be: don’t be."
+      },
+      {
+        "text": "Turn left.",
+        "incorrect": "Turn at left.",
+        "explanation": "No at: turn left / turn right."
+      },
+      {
+        "text": "It’s on your right.",
+        "incorrect": "It’s in your right.",
+        "explanation": "On your right / left."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/imperatives",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-f039f98788433007919e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Like, love, hate + -ing"
+    },
+    "explanation": {
+      "en": "Verb patterns and phrasal verbs"
+    },
+    "examples": [
+      {
+        "text": "I like cooking.",
+        "incorrect": "I like cook.",
+        "explanation": "After like: -ing."
+      },
+      {
+        "text": "I enjoy reading.",
+        "incorrect": "I enjoy to read.",
+        "explanation": "Enjoy takes -ing, never to."
+      },
+      {
+        "text": "She loves dancing.",
+        "incorrect": "She love dancing.",
+        "explanation": "She: loves."
+      },
+      {
+        "text": "I hate getting up early.",
+        "incorrect": "I hate geting up early.",
+        "explanation": "get → getting."
+      },
+      {
+        "text": "Do you like playing tennis?",
+        "incorrect": "Do you like play tennis?",
+        "explanation": "After like: -ing."
+      },
+      {
+        "text": "I don’t mind washing the dishes.",
+        "incorrect": "I don’t mind to wash the dishes.",
+        "explanation": "Don’t mind + -ing."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/like-love-hate-ing",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-c1d5d65a43cd08955860",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Object pronouns: me, him, her, us, them"
+    },
+    "explanation": {
+      "en": "Pronouns and relative clauses"
+    },
+    "examples": [
+      {
+        "text": "Call me tonight.",
+        "incorrect": "Call I tonight.",
+        "explanation": "After the verb: me."
+      },
+      {
+        "text": "I go to the cinema with her.",
+        "incorrect": "I go to the cinema with she.",
+        "explanation": "After a preposition: her."
+      },
+      {
+        "text": "Sam and I buy the food.",
+        "incorrect": "Me and Sam buy the food.",
+        "explanation": "Before the verb: I."
+      },
+      {
+        "text": "I love the cake. / I love it.",
+        "incorrect": "The cake, I love it the cake.",
+        "explanation": "The pronoun replaces the noun."
+      },
+      {
+        "text": "Leo? I don’t see him today.",
+        "incorrect": "Leo? I don’t see he today.",
+        "explanation": "After the verb: him."
+      },
+      {
+        "text": "The flowers are nice. I like them.",
+        "incorrect": "The flowers are nice. I like it.",
+        "explanation": "Plural: them."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/object-pronouns",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-ba97dd45333d8e78c480",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Past simple: common irregular verbs"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I went to the cinema.",
+        "incorrect": "I goed to the cinema.",
+        "explanation": "go → went."
+      },
+      {
+        "text": "She didn’t go to school.",
+        "incorrect": "She didn’t went to school.",
+        "explanation": "After didn’t: base form."
+      },
+      {
+        "text": "Did you see my message?",
+        "incorrect": "Did you saw my message?",
+        "explanation": "After did: base form."
+      },
+      {
+        "text": "We bought some bread.",
+        "incorrect": "We buyed some bread.",
+        "explanation": "buy → bought."
+      },
+      {
+        "text": "He thought it was easy.",
+        "incorrect": "He thinked it was easy.",
+        "explanation": "think → thought."
+      },
+      {
+        "text": "I ate a pizza.",
+        "incorrect": "I eated a pizza.",
+        "explanation": "eat → ate."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/past-simple-irregular",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-5146d13a57369d809105",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Past simple: regular verbs"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "She worked in a bank.",
+        "incorrect": "She workeds in a bank.",
+        "explanation": "No -s in the past."
+      },
+      {
+        "text": "I didn’t like it.",
+        "incorrect": "I didn’t liked it.",
+        "explanation": "After didn’t: base form."
+      },
+      {
+        "text": "Did you visit London?",
+        "incorrect": "Did you visited London?",
+        "explanation": "After did: base form."
+      },
+      {
+        "text": "We studied English.",
+        "incorrect": "We studyed English.",
+        "explanation": "y → ied."
+      },
+      {
+        "text": "They stopped at the station.",
+        "incorrect": "They stoped at the station.",
+        "explanation": "Double the p."
+      },
+      {
+        "text": "I didn’t watch the match.",
+        "incorrect": "I no watched the match.",
+        "explanation": "Negative: didn’t + base form."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/past-simple-regular",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-c5746fc351201058f0ef",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Plural nouns: regular and irregular"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "They have two children.",
+        "incorrect": "They have two childs.",
+        "explanation": "Irregular: children."
+      },
+      {
+        "text": "There are five people in my family.",
+        "incorrect": "There are five persons in my family.",
+        "explanation": "The everyday plural of person is people."
+      },
+      {
+        "text": "I have three new boxes.",
+        "incorrect": "I have three news boxes.",
+        "explanation": "The adjective never takes -s."
+      },
+      {
+        "text": "My jeans are in the box.",
+        "incorrect": "My jeans is in the box.",
+        "explanation": "Jeans is plural: are."
+      },
+      {
+        "text": "two knives",
+        "incorrect": "two knifes",
+        "explanation": "fe → ves."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/plural-nouns",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-7574a593ddf40c18f392",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Possessive ’s and whose"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "This is my father’s car.",
+        "incorrect": "This is the car of my father.",
+        "explanation": "A person is the owner: owner + ’s."
+      },
+      {
+        "text": "Whose phone is this?",
+        "incorrect": "Who’s phone is this?",
+        "explanation": "Possession: whose."
+      },
+      {
+        "text": "These are my parents’ bikes.",
+        "incorrect": "These are my parent’s bikes. (two parents)",
+        "explanation": "Regular plural owners: s’."
+      },
+      {
+        "text": "It’s Anna’s bag.",
+        "incorrect": "It’s Annas bag.",
+        "explanation": "The possessive needs an apostrophe."
+      },
+      {
+        "text": "The children’s room is upstairs.",
+        "incorrect": "The childrens’ room is upstairs.",
+        "explanation": "Children is an irregular plural: ’s."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/possessive-s-whose",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-d7aa7a8259cc223cfce2",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Prepositions of place: in, on, under, next to"
+    },
+    "explanation": {
+      "en": "Prepositions"
+    },
+    "examples": [
+      {
+        "text": "The printer is next to the window.",
+        "incorrect": "The printer is next the window.",
+        "explanation": "Next to: two words."
+      },
+      {
+        "text": "The phone is on the table.",
+        "incorrect": "The phone is in the table.",
+        "explanation": "On a surface: on."
+      },
+      {
+        "text": "I’m at home.",
+        "incorrect": "I’m in home.",
+        "explanation": "At home."
+      },
+      {
+        "text": "There’s a car in front of the house.",
+        "incorrect": "There’s a car in front the house.",
+        "explanation": "In front of: three words."
+      },
+      {
+        "text": "The office is on the second floor.",
+        "incorrect": "The office is in the second floor.",
+        "explanation": "Floors: on."
+      },
+      {
+        "text": "The picture is on the wall.",
+        "incorrect": "The picture is in the wall.",
+        "explanation": "On a surface: on the wall."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/prepositions-of-place",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-7af1b17f6033b66436ec",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Prepositions of time: in, on, at"
+    },
+    "explanation": {
+      "en": "Prepositions"
+    },
+    "examples": [
+      {
+        "text": "See you on Monday.",
+        "incorrect": "See you in Monday.",
+        "explanation": "Days: on."
+      },
+      {
+        "text": "The film starts at 8 o’clock.",
+        "incorrect": "The film starts in 8 o’clock.",
+        "explanation": "Clock times: at."
+      },
+      {
+        "text": "My birthday is in July.",
+        "incorrect": "My birthday is on July.",
+        "explanation": "Months: in."
+      },
+      {
+        "text": "I work in the morning.",
+        "incorrect": "I work at the morning.",
+        "explanation": "Parts of the day: in the morning."
+      },
+      {
+        "text": "We go to Spain next month.",
+        "incorrect": "We go to Spain on next month.",
+        "explanation": "No preposition before next."
+      },
+      {
+        "text": "I sleep at night.",
+        "incorrect": "I sleep in the night.",
+        "explanation": "Night: at night."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/prepositions-of-time",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-eaebce42a75dd13d1b0e",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Present continuous: what is happening now"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I’m cooking dinner now.",
+        "incorrect": "I cooking dinner now.",
+        "explanation": "You need be."
+      },
+      {
+        "text": "She is cooking dinner.",
+        "incorrect": "She is cook dinner.",
+        "explanation": "After be: -ing."
+      },
+      {
+        "text": "Are you watching TV?",
+        "incorrect": "Do you watching TV?",
+        "explanation": "Questions use be."
+      },
+      {
+        "text": "They are playing football.",
+        "incorrect": "They is playing football.",
+        "explanation": "They: are."
+      },
+      {
+        "text": "He’s sitting in the garden.",
+        "incorrect": "He’s siting in the garden.",
+        "explanation": "sit → sitting."
+      },
+      {
+        "text": "It’s raining now.",
+        "incorrect": "It rains now.",
+        "explanation": "Now, in progress: present continuous."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/present-continuous",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-11a9901fe6108239b976",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Present simple: I work, she works"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "Sam works in a bakery.",
+        "incorrect": "Sam work in a bakery.",
+        "explanation": "Sam = he: works."
+      },
+      {
+        "text": "I get up at seven.",
+        "incorrect": "I gets up at seven.",
+        "explanation": "With I: no -s."
+      },
+      {
+        "text": "She has lunch at one.",
+        "incorrect": "She haves lunch at one.",
+        "explanation": "Have → has."
+      },
+      {
+        "text": "My brothers live in Canada.",
+        "incorrect": "My brothers lives in Canada.",
+        "explanation": "My brothers = they: live."
+      },
+      {
+        "text": "He works on Saturdays.",
+        "incorrect": "He is work on Saturdays.",
+        "explanation": "No be before the verb in the present simple."
+      },
+      {
+        "text": "She goes to bed early.",
+        "incorrect": "She gos to bed early.",
+        "explanation": "go → goes."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/present-simple-affirmative",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-1e9d41d5dafe6b00c527",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Present simple: do and does in questions and negatives"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "She doesn’t work at night.",
+        "incorrect": "She doesn’t works at night.",
+        "explanation": "No -s after doesn’t."
+      },
+      {
+        "text": "Does he like his job?",
+        "incorrect": "Do he like his job?",
+        "explanation": "He: does."
+      },
+      {
+        "text": "Where do you live?",
+        "incorrect": "Where you live?",
+        "explanation": "The question needs do."
+      },
+      {
+        "text": "I’m not a nurse.",
+        "incorrect": "I don’t am a nurse.",
+        "explanation": "Be never takes do."
+      },
+      {
+        "text": "“Do you like tea?” “Yes, I do.”",
+        "incorrect": "“Do you like tea?” “Yes, I like.”",
+        "explanation": "Short answers use do."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/present-simple-questions-negatives",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-d6ac0398d096e4807d63",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Question words: what, where, when, who, how"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Where do you live?",
+        "incorrect": "Where you live?",
+        "explanation": "The question needs do."
+      },
+      {
+        "text": "What time does the bus leave?",
+        "incorrect": "What time the bus leaves?",
+        "explanation": "does + subject + base form."
+      },
+      {
+        "text": "How much is the rent?",
+        "incorrect": "How many is the rent?",
+        "explanation": "A price: how much."
+      },
+      {
+        "text": "How many rooms are there?",
+        "incorrect": "How much rooms are there?",
+        "explanation": "Rooms can be counted: how many."
+      },
+      {
+        "text": "What is the street called? / What’s the name of the street?",
+        "incorrect": "How is called the street?",
+        "explanation": "To ask for a name, use what."
+      },
+      {
+        "text": "Why are you late?",
+        "incorrect": "Why you are late?",
+        "explanation": "With be: be before the subject."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/question-words",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-7f46961e7d9badbc12e7",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Countable and uncountable: some and any"
+    },
+    "explanation": {
+      "en": "Comparison and quantity"
+    },
+    "examples": [
+      {
+        "text": "Can I have some water? / Can I have a glass of water?",
+        "incorrect": "Can I have a water?",
+        "explanation": "Water is uncountable."
+      },
+      {
+        "text": "We need some apples.",
+        "incorrect": "We need some apple.",
+        "explanation": "With some, countable nouns are plural."
+      },
+      {
+        "text": "There isn’t any cheese.",
+        "incorrect": "There isn’t some cheese.",
+        "explanation": "Negative: any."
+      },
+      {
+        "text": "I want two loaves of bread.",
+        "incorrect": "I want two breads.",
+        "explanation": "Bread is uncountable."
+      },
+      {
+        "text": "Is there any milk?",
+        "incorrect": "Are there any milk?",
+        "explanation": "Uncountable: is there."
+      },
+      {
+        "text": "The information is on the website.",
+        "incorrect": "The informations are on the website.",
+        "explanation": "Information: no plural, singular verb."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/some-any",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-0591e89cc56d8dfeb5d2",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Subject pronouns and possessive adjectives"
+    },
+    "explanation": {
+      "en": "Pronouns and relative clauses"
+    },
+    "examples": [
+      {
+        "text": "She is with her brother.",
+        "incorrect": "She is with his brother. (her own brother)",
+        "explanation": "The owner is she: her."
+      },
+      {
+        "text": "This is my room.",
+        "incorrect": "This is the my room.",
+        "explanation": "No article before a possessive."
+      },
+      {
+        "text": "They love their city.",
+        "incorrect": "They love they city.",
+        "explanation": "Before a noun: their."
+      },
+      {
+        "text": "My name is Lena.",
+        "incorrect": "Me name is Lena.",
+        "explanation": "Before a noun: my."
+      },
+      {
+        "text": "They’re from Poland.",
+        "incorrect": "Their from Poland.",
+        "explanation": "They are from Poland: they’re."
+      },
+      {
+        "text": "My sisters are with their friends.",
+        "incorrect": "My sisters are with theirs friends.",
+        "explanation": "The possessive has no plural form."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/subject-pronouns-possessive-adjectives",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-fae6f0c160f7d5e52180",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "There is and there are"
+    },
+    "explanation": {
+      "en": "The verb be and there is"
+    },
+    "examples": [
+      {
+        "text": "There is a bank near here.",
+        "incorrect": "There are a bank near here.",
+        "explanation": "One bank: there is."
+      },
+      {
+        "text": "There are two cafés in this street.",
+        "incorrect": "It has two cafés in this street.",
+        "explanation": "To say what exists in a place: there are."
+      },
+      {
+        "text": "There aren’t any shops.",
+        "incorrect": "There isn’t any shops.",
+        "explanation": "Shops is plural: there aren’t."
+      },
+      {
+        "text": "“Is there a lift?” “Yes, there is.”",
+        "incorrect": "“Is there a lift?” “Yes, it is.”",
+        "explanation": "Answer with there."
+      },
+      {
+        "text": "How many rooms are there?",
+        "incorrect": "How many rooms there are?",
+        "explanation": "In a question: are there."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/there-is-there-are",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-5d6dd70c6682d4298d38",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "This, that, these, those"
+    },
+    "explanation": {
+      "en": "Articles and determiners"
+    },
+    "examples": [
+      {
+        "text": "These shoes are nice.",
+        "incorrect": "This shoes are nice.",
+        "explanation": "Plural noun: these."
+      },
+      {
+        "text": "How much are those boots?",
+        "incorrect": "How much is those boots?",
+        "explanation": "Those is plural: are."
+      },
+      {
+        "text": "Those are my keys.",
+        "incorrect": "That are my keys.",
+        "explanation": "More than one: those are."
+      },
+      {
+        "text": "“Is that your car?” “Yes, it is.”",
+        "incorrect": "“Is that your car?” “Yes, that is.”",
+        "explanation": "Short answers use it or they."
+      },
+      {
+        "text": "I like this jacket.",
+        "incorrect": "I like these jacket.",
+        "explanation": "One jacket: this."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/this-that-these-those",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-a66298a2eec630a49732",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Was and were"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I was at home last night.",
+        "incorrect": "I were at home last night.",
+        "explanation": "I: was."
+      },
+      {
+        "text": "My parents were in Italy.",
+        "incorrect": "My parents was in Italy.",
+        "explanation": "They: were."
+      },
+      {
+        "text": "Were you tired?",
+        "incorrect": "Did you be tired?",
+        "explanation": "No did with be."
+      },
+      {
+        "text": "I was in London last week.",
+        "incorrect": "I was in London in last week.",
+        "explanation": "No preposition before last."
+      },
+      {
+        "text": "There were a lot of people.",
+        "incorrect": "There was many people.",
+        "explanation": "Plural: there were."
+      },
+      {
+        "text": "It wasn’t cold.",
+        "incorrect": "It no was cold.",
+        "explanation": "Negative: wasn’t."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/was-were",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-be6fdb1e0f98017af8fe",
+    "language": "en",
+    "topicId": "en-grammar-a1",
+    "title": {
+      "en": "Would like and want"
+    },
+    "explanation": {
+      "en": "Verb patterns and phrasal verbs"
+    },
+    "examples": [
+      {
+        "text": "I would like to book a room.",
+        "incorrect": "I would like book a room.",
+        "explanation": "Before a verb: to."
+      },
+      {
+        "text": "Would you like a drink?",
+        "incorrect": "Do you would like a drink?",
+        "explanation": "Would goes first."
+      },
+      {
+        "text": "She would like some tea.",
+        "incorrect": "She would likes some tea.",
+        "explanation": "No -s after would."
+      },
+      {
+        "text": "“Would you like coffee?” “Yes, please.”",
+        "incorrect": "“Would you like coffee?” “Yes, I would like.”",
+        "explanation": "Natural short answer."
+      },
+      {
+        "text": "I’d like a coffee, please.",
+        "incorrect": "I like a coffee, please. (ordering)",
+        "explanation": "Ordering now: would like."
+      },
+      {
+        "text": "He wants to go home.",
+        "incorrect": "He want to go home.",
+        "explanation": "He wants."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/would-like-want",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    }
+  }
+]

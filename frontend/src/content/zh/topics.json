@@ -14,12 +14,18 @@
       "zh": "问候与自我介绍"
     },
     "goals": {
-      "vi": ["Chào hỏi theo tình huống", "Giới thiệu tên và làm quen"],
+      "vi": [
+        "Chào hỏi theo tình huống",
+        "Giới thiệu tên và làm quen"
+      ],
       "en": [
         "Greet people in common situations",
         "Introduce yourself and meet others"
       ],
-      "zh": ["在常见场合问候他人", "介绍自己并结识他人"]
+      "zh": [
+        "在常见场合问候他人",
+        "介绍自己并结识他人"
+      ]
     }
   },
   {
@@ -37,9 +43,18 @@
       "zh": "家人"
     },
     "goals": {
-      "vi": ["Gọi tên các thành viên trong gia đình", "Giới thiệu người thân"],
-      "en": ["Name family members", "Introduce your family"],
-      "zh": ["称呼家庭成员", "介绍家人"]
+      "vi": [
+        "Gọi tên các thành viên trong gia đình",
+        "Giới thiệu người thân"
+      ],
+      "en": [
+        "Name family members",
+        "Introduce your family"
+      ],
+      "zh": [
+        "称呼家庭成员",
+        "介绍家人"
+      ]
     }
   },
   {
@@ -61,8 +76,14 @@
         "Nhận biết món ăn và đồ uống",
         "Gọi món trong tình huống thường ngày"
       ],
-      "en": ["Identify food and drinks", "Order food in everyday situations"],
-      "zh": ["认识食物和饮品", "在日常场合点餐"]
+      "en": [
+        "Identify food and drinks",
+        "Order food in everyday situations"
+      ],
+      "zh": [
+        "认识食物和饮品",
+        "在日常场合点餐"
+      ]
     }
   },
   {
@@ -88,7 +109,387 @@
         "Ask for directions and transport",
         "Exchange information while travelling"
       ],
-      "zh": ["询问路线和交通方式", "旅行时交流信息"]
+      "zh": [
+        "询问路线和交通方式",
+        "旅行时交流信息"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-1",
+    "language": "zh",
+    "level": "HSK1",
+    "title": {
+      "vi": "Từ vựng HSK 1",
+      "en": "HSK 1 vocabulary",
+      "zh": "HSK 1级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-2",
+    "language": "zh",
+    "level": "HSK2",
+    "title": {
+      "vi": "Từ vựng HSK 2",
+      "en": "HSK 2 vocabulary",
+      "zh": "HSK 2级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-3",
+    "language": "zh",
+    "level": "HSK3",
+    "title": {
+      "vi": "Từ vựng HSK 3",
+      "en": "HSK 3 vocabulary",
+      "zh": "HSK 3级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-4",
+    "language": "zh",
+    "level": "HSK4",
+    "title": {
+      "vi": "Từ vựng HSK 4",
+      "en": "HSK 4 vocabulary",
+      "zh": "HSK 4级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-5",
+    "language": "zh",
+    "level": "HSK5",
+    "title": {
+      "vi": "Từ vựng HSK 5",
+      "en": "HSK 5 vocabulary",
+      "zh": "HSK 5级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-6",
+    "language": "zh",
+    "level": "HSK6",
+    "title": {
+      "vi": "Từ vựng HSK 6",
+      "en": "HSK 6 vocabulary",
+      "zh": "HSK 6级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-7-9",
+    "language": "zh",
+    "level": "HSK7-9",
+    "title": {
+      "vi": "Từ vựng HSK 7-9",
+      "en": "HSK 7-9 vocabulary",
+      "zh": "HSK 7-9级词汇"
+    },
+    "description": {
+      "vi": "Từ vựng theo cấp, tổng hợp từ các danh sách HSK; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary at this level from multiple HSK lists; content awaits review.",
+      "zh": "按级别汇总多个 HSK 词表；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng nâng cao",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize advanced vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识高级词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk2021-1",
+    "language": "zh",
+    "level": "HSK1",
+    "title": {
+      "vi": "Từ vựng HSK chuẩn 2021 – cấp 1",
+      "en": "HSK 2021 standard vocabulary – band 1",
+      "zh": "汉语水平等级标准（2021）1级词汇"
+    },
+    "description": {
+      "vi": "Từ theo chuẩn năng lực 2021, khác đề cương thi 2025; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary from the 2021 proficiency standard, distinct from the 2025 exam syllabus; pending review.",
+      "zh": "2021年中文水平等级标准词汇，与2025考试大纲不同；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk2021-2",
+    "language": "zh",
+    "level": "HSK2",
+    "title": {
+      "vi": "Từ vựng HSK chuẩn 2021 – cấp 2",
+      "en": "HSK 2021 standard vocabulary – band 2",
+      "zh": "汉语水平等级标准（2021）2级词汇"
+    },
+    "description": {
+      "vi": "Từ theo chuẩn năng lực 2021, khác đề cương thi 2025; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary from the 2021 proficiency standard, distinct from the 2025 exam syllabus; pending review.",
+      "zh": "2021年中文水平等级标准词汇，与2025考试大纲不同；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk2021-3",
+    "language": "zh",
+    "level": "HSK3",
+    "title": {
+      "vi": "Từ vựng HSK chuẩn 2021 – cấp 3",
+      "en": "HSK 2021 standard vocabulary – band 3",
+      "zh": "汉语水平等级标准（2021）3级词汇"
+    },
+    "description": {
+      "vi": "Từ theo chuẩn năng lực 2021, khác đề cương thi 2025; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary from the 2021 proficiency standard, distinct from the 2025 exam syllabus; pending review.",
+      "zh": "2021年中文水平等级标准词汇，与2025考试大纲不同；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk2021-4",
+    "language": "zh",
+    "level": "HSK4",
+    "title": {
+      "vi": "Từ vựng HSK chuẩn 2021 – cấp 4",
+      "en": "HSK 2021 standard vocabulary – band 4",
+      "zh": "汉语水平等级标准（2021）4级词汇"
+    },
+    "description": {
+      "vi": "Từ theo chuẩn năng lực 2021, khác đề cương thi 2025; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary from the 2021 proficiency standard, distinct from the 2025 exam syllabus; pending review.",
+      "zh": "2021年中文水平等级标准词汇，与2025考试大纲不同；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk2021-5",
+    "language": "zh",
+    "level": "HSK5",
+    "title": {
+      "vi": "Từ vựng HSK chuẩn 2021 – cấp 5",
+      "en": "HSK 2021 standard vocabulary – band 5",
+      "zh": "汉语水平等级标准（2021）5级词汇"
+    },
+    "description": {
+      "vi": "Từ theo chuẩn năng lực 2021, khác đề cương thi 2025; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary from the 2021 proficiency standard, distinct from the 2025 exam syllabus; pending review.",
+      "zh": "2021年中文水平等级标准词汇，与2025考试大纲不同；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "zh-hsk2021-6",
+    "language": "zh",
+    "level": "HSK6",
+    "title": {
+      "vi": "Từ vựng HSK chuẩn 2021 – cấp 6",
+      "en": "HSK 2021 standard vocabulary – band 6",
+      "zh": "汉语水平等级标准（2021）6级词汇"
+    },
+    "description": {
+      "vi": "Từ theo chuẩn năng lực 2021, khác đề cương thi 2025; nội dung chờ kiểm duyệt.",
+      "en": "Vocabulary from the 2021 proficiency standard, distinct from the 2025 exam syllabus; pending review.",
+      "zh": "2021年中文水平等级标准词汇，与2025考试大纲不同；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết từ vựng",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
+      "en": [
+        "Recognize vocabulary",
+        "Consult meanings and pronunciation"
+      ],
+      "zh": [
+        "认识词汇",
+        "参考释义和发音"
+      ]
     }
   }
 ]

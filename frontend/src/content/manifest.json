@@ -107,6 +107,84 @@
     },
     {
       "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/englishcue-a1.json",
+      "count": 29,
+      "topicIds": [
+        "en-grammar-a1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/englishcue-a2.json",
+      "count": 29,
+      "topicIds": [
+        "en-grammar-a2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/englishcue-b1.json",
+      "count": 31,
+      "topicIds": [
+        "en-grammar-b1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/englishcue-b2.json",
+      "count": 32,
+      "topicIds": [
+        "en-grammar-b2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/englishcue-c1.json",
+      "count": 28,
+      "topicIds": [
+        "en-grammar-c1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "C1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "grammar",
+      "path": "src/content/en/grammar/englishcue-c2.json",
+      "count": 24,
+      "topicIds": [
+        "en-grammar-c2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "C2"
+      ]
+    },
+    {
+      "language": "en",
       "type": "listening",
       "path": "src/content/en/listening/en-family.json",
       "count": 1,
@@ -155,6 +233,58 @@
       "global": false,
       "topicLevels": [
         "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/collocaid-a1.json",
+      "count": 158,
+      "topicIds": [
+        "en-grammar-a1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/collocaid-a2.json",
+      "count": 130,
+      "topicIds": [
+        "en-grammar-a2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/collocaid-b1.json",
+      "count": 360,
+      "topicIds": [
+        "en-grammar-b1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/collocaid-b2.json",
+      "count": 41,
+      "topicIds": [
+        "en-grammar-b2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B2"
       ]
     },
     {
@@ -211,15 +341,148 @@
     },
     {
       "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/englishcue-a1.json",
+      "count": 20,
+      "topicIds": [
+        "en-grammar-a1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/englishcue-a2.json",
+      "count": 173,
+      "topicIds": [
+        "en-grammar-a2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/englishcue-b1.json",
+      "count": 217,
+      "topicIds": [
+        "en-grammar-b1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/englishcue-b2.json",
+      "count": 19,
+      "topicIds": [
+        "en-grammar-b2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/examples-a1.json",
+      "count": 164,
+      "topicIds": [
+        "en-grammar-a1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/examples-a2.json",
+      "count": 172,
+      "topicIds": [
+        "en-grammar-a2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "A2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/examples-b1.json",
+      "count": 186,
+      "topicIds": [
+        "en-grammar-b1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/examples-b2.json",
+      "count": 192,
+      "topicIds": [
+        "en-grammar-b2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "B2"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/examples-c1.json",
+      "count": 168,
+      "topicIds": [
+        "en-grammar-c1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "C1"
+      ]
+    },
+    {
+      "language": "en",
+      "type": "phrases",
+      "path": "src/content/en/phrases/examples-c2.json",
+      "count": 144,
+      "topicIds": [
+        "en-grammar-c2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "C2"
+      ]
+    },
+    {
+      "language": "en",
       "type": "topics",
       "path": "src/content/en/topics.json",
-      "count": 6,
+      "count": 12,
       "topicIds": [],
       "global": false,
       "topicLevels": [
         "A1",
         "A2",
         "B1",
+        "B2",
+        "C1",
+        "C2",
         "UNCLASSIFIED"
       ]
     },
@@ -704,6 +967,162 @@
     {
       "language": "zh",
       "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-1.json",
+      "count": 45,
+      "topicIds": [
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-2.json",
+      "count": 75,
+      "topicIds": [
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-3.json",
+      "count": 64,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-4.json",
+      "count": 72,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-5.json",
+      "count": 70,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-6.json",
+      "count": 60,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-extra-1.json",
+      "count": 4,
+      "topicIds": [
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-extra-2.json",
+      "count": 7,
+      "topicIds": [
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-extra-3.json",
+      "count": 6,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-extra-4.json",
+      "count": 3,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-extra-5.json",
+      "count": 1,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
+      "path": "src/content/zh/grammar/hsk-2021-extra-6.json",
+      "count": 6,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "grammar",
       "path": "src/content/zh/grammar/zh-family.json",
       "count": 1,
       "topicIds": [
@@ -808,6 +1227,409 @@
     {
       "language": "zh",
       "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-1-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-1-0002.json",
+      "count": 131,
+      "topicIds": [
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK1"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-2-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-2-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-2-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-2-0004.json",
+      "count": 88,
+      "topicIds": [
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK2"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-3-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-3-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-3-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-3-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-3-0005.json",
+      "count": 127,
+      "topicIds": [
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK3"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-4-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-4-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-4-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-4-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-4-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-4-0006.json",
+      "count": 51,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-5-0007.json",
+      "count": 65,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
+      "path": "src/content/zh/phrases/hsk-examples-6-0007.json",
+      "count": 142,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "phrases",
       "path": "src/content/zh/phrases/zh-family.json",
       "count": 2,
       "topicIds": [
@@ -861,14 +1683,1384 @@
       "language": "zh",
       "type": "topics",
       "path": "src/content/zh/topics.json",
-      "count": 4,
+      "count": 17,
       "topicIds": [],
       "global": false,
       "topicLevels": [
         "HSK1",
         "HSK2",
-        "HSK3"
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6",
+        "HSK7-9"
       ]
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-1-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-1-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-1-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-1-part-0004.json",
+      "count": 50,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-2-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-2-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-2-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-2-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-2-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-2-part-0006.json",
+      "count": 22,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-3-part-0007.json",
+      "count": 73,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-4-part-0007.json",
+      "count": 100,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-5-part-0008.json",
+      "count": 21,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk2021-6-part-0008.json",
+      "count": 90,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-1-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-1-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-1-part-0003.json",
+      "count": 1,
+      "topicIds": [
+        "zh-hsk2021-1",
+        "zh-hsk30-2025-1"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-2-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-2-part-0002.json",
+      "count": 50,
+      "topicIds": [
+        "zh-hsk2021-2",
+        "zh-hsk30-2025-2"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-3-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-3-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-3-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-3-part-0004.json",
+      "count": 50,
+      "topicIds": [
+        "zh-hsk2021-3",
+        "zh-hsk30-2025-3"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-4-part-0007.json",
+      "count": 101,
+      "topicIds": [
+        "zh-hsk2021-4",
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0008.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0009.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0010.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-5-part-0011.json",
+      "count": 100,
+      "topicIds": [
+        "zh-hsk2021-5",
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0008.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0009.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0010.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0011.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-6-part-0012.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk2021-6",
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0001.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0002.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0003.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0004.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0005.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0006.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0007.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0008.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0009.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0010.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0011.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0012.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0013.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0014.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0015.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0016.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0017.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0018.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0019.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0020.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0021.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0022.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0023.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0024.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0025.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0026.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0027.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0028.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0029.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0030.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0031.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0032.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0033.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0034.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0035.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0036.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0037.json",
+      "count": 150,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
+    },
+    {
+      "language": "zh",
+      "type": "vocabulary",
+      "path": "src/content/zh/vocabulary/hsk30-2025-7-9-part-0038.json",
+      "count": 50,
+      "topicIds": [
+        "zh-hsk30-2025-7-9"
+      ],
+      "global": false,
+      "topicLevels": []
     },
     {
       "language": "zh",
@@ -924,6 +3116,1413 @@
     }
   ],
   "sources": [
+    {
+      "name": "ColloCaid Sample Data",
+      "url": "https://doi.org/10.6084/m9.figshare.13028207.v2",
+      "version": "ColloCaid Lexical Data 1.0; sample dated 2021-03-05",
+      "license": "CC-BY-4.0",
+      "attribution": "Ana Frankenberg-Garcia, Geraint Rees and Robert Lew, ColloCaid Sample Data, Figshare, https://doi.org/10.6084/m9.figshare.13028207.v2; CC BY 4.0. Examples adapted from expert academic writing corpora."
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/attention",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/big",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/break",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/catch",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/deep",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/do",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/get",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/give",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/hard",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/have",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/heavy",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/high",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/keep",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/lose",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/make",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/money",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/pay",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/problem",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/save",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/spend",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/strong",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/take",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/collocations/time",
+      "version": "2026-12-30",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English collocations dataset, https://englishcue.app/datasets/english-collocations; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, CC BY 4.0; adapted."
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/a-an-the-first-uses",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/ability-possibility-past",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/adjectives-ed-ing",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/adjectives-position",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/adverb-position-focus",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/adverbial-placement-rhythm",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/adverbs-of-frequency",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/adverbs-of-manner",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/agreement-edge-cases",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/agreement-uncountable",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/ambiguity",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/american-british-grammar",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/articles-a-the-zero",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/articles-generic-fixed",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/articles-places-general",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/articles-style",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/as-as-less-least",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/aspect-choice",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/basic-connectors",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/be-present",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/be-questions-negatives",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/both-either-neither-all",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/can-cant",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/causatives",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/cleft-sentences",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/clefts-registers",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/cohesion",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/comparatives-modifiers",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/comparison-advanced",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/comparison-degree-advanced",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/complex-noun-phrases",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/complex-prepositions",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/complex-subordination",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/complex-verb-patterns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/compound-nouns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/concession-advanced",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/conditional-linkers",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/conditionals-rhetorical",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/connectors-reason-contrast",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/contrast-linkers",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/could-was-able-to",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/degrees-of-certainty",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/dependent-prepositions",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/determiners-reference",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/discourse-markers-speech",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/discourse-markers-writing",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/ellipsis-fragments",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/ellipsis-substitution",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/evidentiality",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/first-conditional",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/formulaic-subjunctive",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/free-indirect-speech",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/fronting-emphasis",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/future-continuous-perfect",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/future-formal-forms",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/future-forms-review",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/future-in-the-past",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/gerund-infinitive-meaning-change",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/going-to-plans",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/have-got-have",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/have-something-done",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/have-to-must",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/hedging-academic",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/hedging-speculating",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/how-much-how-many",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/idiomatic-verb-patterns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/imperatives",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/implied-conditionals",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/indefinite-pronouns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/indirect-questions",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/infinitive-of-purpose",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/information-structure",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/intensifiers-collocation",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/inversion-negative-adverbials",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/inversion-style",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/inverted-conditionals",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/like-love-hate-ing",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/make-let-help",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/may-might",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/mixed-conditionals",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/modal-nuance",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/modality-fine-shades",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/modals-of-deduction-past",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/modals-of-deduction-present",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/narrative-tenses",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/nominalisation",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/noun-phrase-density",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/object-pronouns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/obligation-permission",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/participle-clauses",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/participle-verbless-clauses",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/passive-advanced-forms",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/passive-information-flow",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/passive-ing-infinitive",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/passive-present-past",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/passive-reporting",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/passive-tenses-modals",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-continuous",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-modals-criticism-regret",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-perfect-continuous",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-perfect",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-simple-irregular",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-simple-questions-ago",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-simple-regular",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/past-simple-vs-continuous",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/patterns-after-adjectives-nouns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/phrasal-verbs-basics",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/phrasal-verbs-register",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/phrasal-verbs-three-part",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/plural-nouns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/polite-requests-offers",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/possessive-pronouns",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/possessive-s-whose",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/preparatory-it-there",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/preposition-stranding",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/prepositional-idiom",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/prepositions-of-movement",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/prepositions-of-place",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/prepositions-of-time",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-continuous-future",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-continuous",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-perfect-continuous",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-perfect-experiences",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-perfect-just-already-yet",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-perfect-simple-vs-continuous",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-perfect-vs-past-simple",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-simple-affirmative",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/present-simple-questions-negatives",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/purpose-result",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/quantifiers-advanced",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/quantifiers-too-enough",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/question-tags",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/question-words",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/reference-anaphora",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/reflexive-pronouns-each-other",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/register-shifting",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/relative-clauses-advanced",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/relative-clauses-defining-basics",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/relative-clauses-defining-non-defining",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/relative-clauses-sentence-quantifier",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/reported-questions-commands",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/reported-statements",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/reporting-stance",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/reporting-verbs",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/rhetorical-grammar",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/second-conditional-if-i-were-you",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/should-advice",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/so-neither",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/so-such-quite-rather",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/some-any",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/spoken-grammar",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/stance-adverbs",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/stative-dynamic-verbs",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/subject-object-questions",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/subject-pronouns-possessive-adjectives",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/subjunctive-unreal-past",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/tense-harmony",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/tense-stance",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/there-is-there-are",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/third-conditional",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/this-that-these-those",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/used-to-first-contact",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/used-to-would-be-get-used-to",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/verb-infinitive-or-ing",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/verb-object-infinitive",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/voice-agency",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/was-were",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/will-predictions-offers",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/wish-if-only-regrets",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/wish-past-simple",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/would-like-want",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/would-rather-had-better",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "EnglishCue",
+      "url": "https://englishcue.app/english-grammar-lessons/zero-conditional",
+      "version": "2026-12-10",
+      "license": "CC-BY-4.0",
+      "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+    },
+    {
+      "name": "HSK 3.0 (2025) · CC-CEDICT · CVDICT",
+      "url": "https://chinese-typing-practice.com/data/",
+      "version": "HSK 2025; downloaded 2026-12-30",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "HSK data: chinese-typing-practice.com/data/ (CC BY 4.0); English: CC-CEDICT contributors (CC BY-SA 4.0); Vietnamese: CVDICT by Phong Phan (CC BY-SA 4.0), AI-assisted and pending review; https://github.com/ph0ngp/CVDICT"
+    },
+    {
+      "name": "HSK Sentences Audio",
+      "url": "https://github.com/no7z/hsk-sentences-audio",
+      "version": "GF0025-2021; downloaded 2026-12-30",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+    },
+    {
+      "name": "HSK University 2021 · CC-CEDICT · CVDICT",
+      "url": "https://github.com/ayman-ezz/hsk-3.0-word-list",
+      "version": "GF 0025-2021; HSK University 1.0.1",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "HSK University (hskuniversity.com), CC BY 4.0; CC-CEDICT contributors and CVDICT by Phong Phan, CC BY-SA 4.0; Vietnamese glosses AI-assisted and pending review."
+    },
     {
       "name": "NGSL 1.2",
       "url": "https://www.newgeneralservicelist.com/new-general-service-list",

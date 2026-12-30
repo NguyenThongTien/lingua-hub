@@ -10,7 +10,67 @@ void i18n.use(initReactI18next).init({
         subtitle: 'Không gian học ngoại ngữ của bạn',
         dashboard: 'Trang chủ',
         topics: 'Chủ đề',
+        subjectUnclassified: 'Chưa phân loại chủ đề',
+        thuoclReference:
+          'Chủ đề tham khảo từ THUOCL và Mandarin Most Common Words; kết quả cần kiểm duyệt.',
+        vocabularySubject: 'Chủ đề tham khảo',
+        allVocabularySubjects: 'Tất cả chủ đề',
+        classificationReference:
+          'Chủ đề và level tham khảo từ EnglishCue theo từ viết trùng; có thể khác nghĩa và cần kiểm duyệt.',
+        classificationError: 'Không tải được phân loại tham khảo.',
+        collocationClassificationNotice:
+          'Chủ đề cụm từ được gợi ý theo từ vựng EnglishCue; nhãn đang chờ rà soát.',
+        hsk2021SourcesNote:
+          'Chuẩn năng lực 2021, khác đề cương thi 2025. Nghĩa Việt từ CVDICT có dùng AI và cần kiểm duyệt.',
+        hskCombinedNote:
+          'Có thêm từ cùng cấp theo chuẩn 2021 và đề cương 2025; xem nguồn từng từ để biết thuộc danh sách nào. Đây không phải danh sách thi chính thức của riêng một phiên bản.',
+        hskSourcesNote:
+          'HSK 3.0 theo đề cương 2025. Nghĩa Việt từ CVDICT có dùng AI, được ghép theo chữ và phiên âm; nội dung cần kiểm duyệt.',
+        vocabularyLevel: 'Trình độ',
+        closeVocabulary: 'Đóng chi tiết',
+        showMoreVocabulary: 'Xem thêm (còn {{remaining}} từ)',
         vocabulary: 'Từ vựng',
+        sourceEnglishOnly:
+          'Một số nội dung chưa có bản dịch tiếng Việt; bản dịch tham khảo đang chờ kiểm duyệt.',
+        hskGrammarNote:
+          'Câu và ngữ pháp HSK theo chuẩn năng lực 2021. Một số nội dung chưa có bản dịch tiếng Việt; nội dung đang chờ kiểm duyệt.',
+        chineseMissing: 'Chưa có bản dịch tiếng Trung.',
+        grammarExplanation: 'Giải thích',
+        grammarUsageHeading: 'Cách dùng',
+        grammarRulePoints: 'Quy tắc rút ra từ các ví dụ',
+        grammarContextHeading: 'Ngữ cảnh sử dụng',
+        grammarContextNote:
+          'Các câu dưới đây cho thấy quy tắc được dùng trong câu hoàn chỉnh; khi có, phần sửa lỗi giải thích vì sao cách viết đó đúng.',
+        sentencePatternUsageHeading: 'Cách dùng mẫu câu',
+        sentencePatternContextHeading: 'Ngữ cảnh và câu ví dụ',
+        sentencePatternContextNote:
+          'Ví dụ giữ theo ngữ cảnh nguồn. Hãy đọc phần nghĩa và liên kết ngữ pháp để biết khi nào dùng mẫu này.',
+        exampleVietnameseMissing: 'Chưa có bản dịch tiếng Việt cho ví dụ.',
+        exampleChineseMissing: 'Chưa có bản dịch tiếng Trung cho ví dụ.',
+        machineShort: 'Bản dịch máy, chờ kiểm duyệt',
+        machineTranslationNotice:
+          'Dịch tham khảo bằng OPUS-MT; câu Trung được dịch Việt qua bản tiếng Anh. Có thể sai nghĩa, cần kiểm duyệt.',
+        englishMachineTranslationNotice:
+          'Bản dịch tiếng Việt do OPUS-MT tạo để tham khảo; có thể sai nghĩa và đang chờ rà soát.',
+        collocationDefinitionMissing:
+          'Nguồn không có định nghĩa riêng; kiểu kết hợp và ví dụ (nếu có) được hiển thị bên dưới.',
+        translationsLoading: 'Đang tải bản dịch tham khảo…',
+        translationsLoadError: 'Không tải được bản dịch tham khảo.',
+        vietnameseMissing: 'Chưa có bản dịch tiếng Việt.',
+        generatedTranslationPending: 'Bản dịch tự động, chờ biên tập.',
+        backToPhraseList: '← Quay lại mẫu câu',
+        backToGrammarList: '← Quay lại ngữ pháp',
+        searchGrammar: 'Tìm ngữ pháp',
+        phraseWordBreakdown: 'Tách từ tham khảo',
+        phraseWordBreakdownNote:
+          'Từ và phiên âm do nguồn phân tách; nghĩa tiếng Anh là nghĩa từ điển. Nghĩa Việt được dịch tự động và có thể khác nghĩa trong câu.',
+        phraseAnalysis: 'Phân tích câu',
+        phraseAnalysisSourceNote:
+          'Phần này dựa trên các liên kết và ví dụ có trong dữ liệu nguồn.',
+        phraseAnalysisUnavailable:
+          'Chưa có phân tích ngữ pháp được liên kết cho câu này.',
+        grammarExamplesMissing: 'Nguồn chưa cung cấp ví dụ cho mục này.',
+        grammarIncorrect: 'Câu sai',
         grammar: 'Ngữ pháp',
         learningPath: 'Lộ trình học',
         pathIntro:
@@ -21,6 +81,8 @@ void i18n.use(initReactI18next).init({
         englishDefinition: 'Giải thích tiếng Anh',
         contentPendingReview: 'Nội dung chờ kiểm duyệt',
         contentSource: 'Nguồn',
+        searchPhrases: 'Tìm câu hoặc nghĩa',
+        phraseResults: '{{count}} mục',
         searchVocabulary: 'Tìm từ vựng',
         frequencyRank: 'Thứ hạng SFI: {{rank}}',
         sourceListPosition: 'Vị trí trong danh sách nguồn: {{rank}}',
@@ -239,7 +301,70 @@ void i18n.use(initReactI18next).init({
         subtitle: 'Your language learning space',
         dashboard: 'Dashboard',
         topics: 'Topics',
+        subjectUnclassified: 'Topic unclassified',
+        thuoclReference:
+          'Reference topics use THUOCL and Mandarin Most Common Words; results need review.',
+        vocabularySubject: 'Reference topic',
+        allVocabularySubjects: 'All topics',
+        classificationReference:
+          'EnglishCue topics and levels are matched by spelling; meanings may differ and require review.',
+        classificationError: 'Could not load reference classifications.',
+        collocationClassificationNotice:
+          'Collocation topics are suggested from EnglishCue vocabulary and await review.',
+        hsk2021SourcesNote:
+          '2021 proficiency standard, distinct from the 2025 exam syllabus. Vietnamese CVDICT glosses are AI-assisted and need review.',
+        hskCombinedNote:
+          'Includes same-band vocabulary from the 2021 standard and 2025 syllabus; check each entry’s source. This combined list is not an official exam list for either version.',
+        hskSourcesNote:
+          'HSK 3.0, 2025 syllabus. Vietnamese CVDICT glosses are AI-assisted and matched by spelling and reading; content awaits review.',
+        vocabularyLevel: 'Level',
+        closeVocabulary: 'Close details',
+        showMoreVocabulary: 'Show more ({{remaining}} remaining)',
         vocabulary: 'Vocabulary',
+        sourceEnglishOnly:
+          'This content currently has English only; translations are unavailable and review is pending.',
+        hskGrammarNote:
+          'HSK sentences and grammar follow the 2021 proficiency standard; English translations are provided and content awaits review.',
+        chineseMissing: 'Chinese translation is not yet available.',
+        grammarExplanation: 'Explanation',
+        grammarUsageHeading: 'How to use it',
+        grammarRulePoints: 'Rules shown by the examples',
+        grammarContextHeading: 'Usage in context',
+        grammarContextNote:
+          'These sentences show the rule in a complete context. When provided, the correction explains why the form is right.',
+        sentencePatternUsageHeading: 'How to use this pattern',
+        sentencePatternContextHeading: 'Context and examples',
+        sentencePatternContextNote:
+          'Examples keep their source context. Read the meaning and linked grammar to see when to use the pattern.',
+        exampleVietnameseMissing:
+          'Vietnamese translation of the example is not yet available.',
+        exampleChineseMissing:
+          'Chinese translation of the example is not yet available.',
+        machineShort: 'Machine translation, pending review',
+        machineTranslationNotice:
+          'Reference translation by OPUS-MT; Chinese-to-Vietnamese uses the English version. It may be inaccurate and requires review.',
+        englishMachineTranslationNotice:
+          'Vietnamese reference translation generated by OPUS-MT; it may be inaccurate and awaits review.',
+        collocationDefinitionMissing:
+          'The source has no separate definition; the collocation pattern and available examples appear below.',
+        translationsLoading: 'Loading reference translations…',
+        translationsLoadError: 'Could not load reference translations.',
+        vietnameseMissing: 'Vietnamese translation is not yet available.',
+        generatedTranslationPending: 'Automatic translation, pending editorial review.',
+        backToPhraseList: '← Back to sentences',
+        backToGrammarList: '← Back to grammar',
+        searchGrammar: 'Search grammar',
+        phraseWordBreakdown: 'Word breakdown',
+        phraseWordBreakdownNote:
+          'Segmentation and readings come from the source; English dictionary glosses may differ from the sentence meaning. Vietnamese glosses are machine translated.',
+        phraseAnalysis: 'Sentence analysis',
+        phraseAnalysisSourceNote:
+          'Based on links and examples supplied by the source.',
+        phraseAnalysisUnavailable:
+          'No linked grammar analysis is available for this sentence.',
+        grammarExamplesMissing:
+          'The source does not provide an example for this item.',
+        grammarIncorrect: 'Incorrect',
         grammar: 'Grammar',
         learningPath: 'Learning path',
         pathIntro:
@@ -250,6 +375,8 @@ void i18n.use(initReactI18next).init({
         englishDefinition: 'English definition',
         contentPendingReview: 'Pending review',
         contentSource: 'Source',
+        searchPhrases: 'Search sentences or meanings',
+        phraseResults: '{{count}} items',
         searchVocabulary: 'Search vocabulary',
         frequencyRank: 'SFI rank: {{rank}}',
         sourceListPosition: 'Position in source list: {{rank}}',
@@ -471,7 +598,64 @@ void i18n.use(initReactI18next).init({
         subtitle: '你的语言学习空间',
         dashboard: '首页',
         topics: '主题',
+        subjectUnclassified: '主题未分类',
+        thuoclReference:
+          '参考主题来自 THUOCL 和 Mandarin Most Common Words，结果待审核。',
+        vocabularySubject: '参考主题',
+        allVocabularySubjects: '所有主题',
+        classificationReference:
+          'EnglishCue 主题和级别按拼写匹配；词义可能不同，需审核。',
+        classificationError: '无法加载参考分类。',
+        collocationClassificationNotice:
+          '短语主题根据 EnglishCue 词汇匹配生成，等待审核。',
+        hsk2021SourcesNote:
+          '2021年水平等级标准，与2025年考试大纲不同。越南语释义由AI辅助翻译，待审核。',
+        hskCombinedNote:
+          '包含2021标准和2025大纲同级补充词汇，请查看每个词条的来源；合并列表并非任一版本的官方考试词表。',
+        hskSourcesNote:
+          'HSK 3.0（2025年大纲）。越南语释义来自 AI 辅助的 CVDICT，按字形和读音匹配；内容待审核。',
+        vocabularyLevel: '级别',
+        closeVocabulary: '关闭详情',
+        showMoreVocabulary: '显示更多（剩余 {{remaining}} 个）',
         vocabulary: '词汇',
+        sourceEnglishOnly: '此内容目前仅有英语，暂无翻译，尚待审核。',
+        hskGrammarNote:
+          'HSK 例句和语法依据2021年水平标准，附英语翻译，内容待审核。',
+        chineseMissing: '暂无中文翻译。',
+        grammarExplanation: '解释',
+        grammarUsageHeading: '用法',
+        grammarRulePoints: '例句中的规则',
+        grammarContextHeading: '使用语境',
+        grammarContextNote:
+          '下面的句子展示完整语境中的规则；如有订正，说明会解释正确形式的原因。',
+        sentencePatternUsageHeading: '句型用法',
+        sentencePatternContextHeading: '语境和例句',
+        sentencePatternContextNote:
+          '例句保留来源语境。请结合释义和关联语法判断何时使用该句型。',
+        exampleVietnameseMissing: '例句暂无越南语翻译。',
+        exampleChineseMissing: '例句暂无中文翻译。',
+        machineShort: '机器翻译，待审核',
+        machineTranslationNotice:
+          '参考译文由 OPUS-MT 生成；中文到越南语经英语中转，可能有误，尚待审核。',
+        englishMachineTranslationNotice:
+          '越南语参考译文由 OPUS-MT 生成，可能有误，等待审核。',
+        collocationDefinitionMissing:
+          '来源未提供单独释义，下方显示搭配结构和可用例句。',
+        translationsLoading: '正在加载参考翻译…',
+        translationsLoadError: '无法加载参考翻译。',
+        vietnameseMissing: '暂无越南语翻译。',
+        generatedTranslationPending: '自动翻译，等待编辑审核。',
+        backToPhraseList: '← 返回句子列表',
+        backToGrammarList: '← 返回语法列表',
+        searchGrammar: '搜索语法',
+        phraseWordBreakdown: '参考分词',
+        phraseWordBreakdownNote:
+          '分词和拼音来自原始数据；英语词典释义可能与句中含义不同。越南语释义由机器翻译。',
+        phraseAnalysis: '句子分析',
+        phraseAnalysisSourceNote: '依据来源提供的关联和例句。',
+        phraseAnalysisUnavailable: '此句暂无关联的语法分析。',
+        grammarExamplesMissing: '来源未提供此项的例句。',
+        grammarIncorrect: '错误句子',
         grammar: '语法',
         learningPath: '学习路径',
         pathIntro: '按级别查看内置内容的进度，打开主题继续学习。',
@@ -481,6 +665,8 @@ void i18n.use(initReactI18next).init({
         englishDefinition: '英语释义',
         contentPendingReview: '内容待审核',
         contentSource: '来源',
+        searchPhrases: '搜索句子或释义',
+        phraseResults: '{{count}} 条',
         searchVocabulary: '搜索词汇',
         frequencyRank: 'SFI 排名：{{rank}}',
         sourceListPosition: '来源词表位置：{{rank}}',

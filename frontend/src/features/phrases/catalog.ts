@@ -16,10 +16,14 @@ export interface Phrase {
   topicId: string
   type: PhraseType
   text: string
-  phonetic: string
-  meaning: Record<InterfaceLanguage, string>
+  phonetic?: string
+  meaning: Partial<Record<InterfaceLanguage, string>>
   vocabularyIds: string[]
   example?: string
+  examples?: string[]
+  sourceRelation?: string
+  sourceBase?: string
+  sourceId?: string
 }
 
 export function parsePhrases(
@@ -34,6 +38,15 @@ export function parsePhrases(
       throw new Error('Invalid phrase')
     const item = value as Record<string, unknown>
     const meaning = item.meaning
+    const imported =
+      !!item.metadata &&
+      typeof item.metadata === 'object' &&
+      'source' in item.metadata
+    const colloCaid =
+      imported &&
+      (item.metadata as Record<string, unknown>).source &&
+      ((item.metadata as Record<string, unknown>).source as Record<string, unknown>)
+        .name === 'ColloCaid Sample Data'
     if (
       typeof item.id !== 'string' ||
       !item.id.startsWith(`${language}-`) ||
@@ -41,21 +54,32 @@ export function parsePhrases(
       ids.has(item.id) ||
       item.language !== language ||
       typeof item.topicId !== 'string' ||
+      !getTopics(language).some((topic) => topic.id === item.topicId) ||
       (item.type !== 'CHUNK' && item.type !== 'SENTENCE_PATTERN') ||
       typeof item.text !== 'string' ||
       !item.text.trim() ||
-      typeof item.phonetic !== 'string' ||
-      !item.phonetic.trim() ||
+      (item.phonetic !== undefined &&
+        (typeof item.phonetic !== 'string' || !item.phonetic.trim())) ||
+      (!imported && typeof item.phonetic !== 'string') ||
       !meaning ||
       typeof meaning !== 'object' ||
       Array.isArray(meaning) ||
-      !['vi', 'en', 'zh'].every(
-        (key) =>
-          typeof (meaning as Record<string, unknown>)[key] === 'string' &&
-          (meaning as Record<string, string>)[key].trim(),
-      ) ||
+      (imported
+        ? Object.keys(meaning as Record<string, unknown>).length === 0
+          ? !colloCaid
+          : !Object.entries(meaning as Record<string, unknown>).every(
+              ([key, value]) =>
+                ['vi', 'en', 'zh'].includes(key) &&
+                typeof value === 'string' &&
+                value.trim(),
+            )
+        : !['vi', 'en', 'zh'].every(
+            (key) =>
+              typeof (meaning as Record<string, unknown>)[key] === 'string' &&
+              (meaning as Record<string, string>)[key].trim(),
+          )) ||
       !Array.isArray(item.vocabularyIds) ||
-      item.vocabularyIds.length === 0 ||
+      (!imported && item.vocabularyIds.length === 0) ||
       new Set(item.vocabularyIds).size !== item.vocabularyIds.length ||
       !item.vocabularyIds.every(
         (id: unknown) =>
@@ -70,7 +94,14 @@ export function parsePhrases(
       (item.type === 'SENTENCE_PATTERN' &&
         (typeof item.example !== 'string' || !item.example.trim())) ||
       (item.example !== undefined &&
-        (typeof item.example !== 'string' || !item.example.trim()))
+        (typeof item.example !== 'string' || !item.example.trim())) ||
+      (item.examples !== undefined &&
+        (!Array.isArray(item.examples) ||
+          !item.examples.every(
+            (example) => typeof example === 'string' && example.trim(),
+          ))) ||
+      (item.sourceRelation !== undefined &&
+        (typeof item.sourceRelation !== 'string' || !item.sourceRelation.trim()))
     )
       throw new Error('Invalid phrase')
     validateContentMetadata(

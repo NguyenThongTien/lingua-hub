@@ -8,7 +8,7 @@ import type { InterfaceLanguage } from '../../core/storage/settings.ts'
 import { getPhrases, type Phrase } from '../phrases/catalog.ts'
 import { getTopics } from '../topics/catalog.ts'
 
-type Localized = Record<InterfaceLanguage, string>
+type Localized = Partial<Record<InterfaceLanguage, string>>
 export interface GrammarLesson {
   metadata?: ContentMetadata
   id: string
@@ -16,15 +16,26 @@ export interface GrammarLesson {
   topicId: string
   title: Localized
   explanation: Localized
-  examples: { text: string; translation: Localized }[]
+  examples: {
+    text: string
+    translation: Localized
+    incorrect?: string
+    explanation?: string
+  }[]
   phraseIds: string[]
 }
 
 function localized(value: unknown): value is Localized {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false
   const data = value as Record<string, unknown>
-  return ['vi', 'en', 'zh'].every(
-    (key) => typeof data[key] === 'string' && data[key].trim().length > 0,
+  return (
+    Object.keys(data).length > 0 &&
+    Object.entries(data).every(
+      ([key, entry]) =>
+        ['vi', 'en', 'zh'].includes(key) &&
+        typeof entry === 'string' &&
+        entry.trim().length > 0,
+    )
   )
 }
 
@@ -39,6 +50,13 @@ export function parseGrammar(
     if (!value || typeof value !== 'object' || Array.isArray(value))
       throw new Error('Invalid grammar lesson')
     const item = value as Record<string, unknown>
+    const imported =
+      !!item.metadata &&
+      typeof item.metadata === 'object' &&
+      'source' in item.metadata
+    const complete = (v: unknown) =>
+      localized(v) &&
+      ['vi', 'en', 'zh'].every((key) => Boolean(v[key as InterfaceLanguage]))
     if (
       typeof item.id !== 'string' ||
       !item.id.startsWith(`${language}-`) ||
@@ -46,10 +64,12 @@ export function parseGrammar(
       ids.has(item.id) ||
       item.language !== language ||
       typeof item.topicId !== 'string' ||
+      !getTopics(language).some((topic) => topic.id === item.topicId) ||
       !localized(item.title) ||
       !localized(item.explanation) ||
+      (!imported && (!complete(item.title) || !complete(item.explanation))) ||
       !Array.isArray(item.examples) ||
-      item.examples.length === 0 ||
+      (!imported && item.examples.length === 0) ||
       !item.examples.every((example: unknown) => {
         if (!example || typeof example !== 'object' || Array.isArray(example))
           return false
@@ -57,11 +77,21 @@ export function parseGrammar(
         return (
           typeof entry.text === 'string' &&
           entry.text.trim().length > 0 &&
-          localized(entry.translation)
+          (imported
+            ? entry.translation === undefined || localized(entry.translation)
+            : complete(entry.translation)) &&
+          (entry.incorrect === undefined ||
+            (typeof entry.incorrect === 'string' &&
+              entry.incorrect.trim().length > 0)) &&
+          (entry.explanation === undefined ||
+            (typeof entry.explanation === 'string' &&
+              entry.explanation.trim().length > 0))
         )
       }) ||
       !Array.isArray(item.phraseIds) ||
-      item.phraseIds.length === 0 ||
+      (!imported &&
+        Array.isArray(item.phraseIds) &&
+        item.phraseIds.length === 0) ||
       new Set(item.phraseIds).size !== item.phraseIds.length ||
       !item.phraseIds.every(
         (id: unknown) =>
@@ -82,7 +112,13 @@ export function parseGrammar(
       getTopics(language).map((topic) => topic.id),
     )
     ids.add(item.id)
-    return item as unknown as GrammarLesson
+    return {
+      ...item,
+      examples: (item.examples as Record<string, unknown>[]).map((example) => ({
+        ...example,
+        translation: example.translation ?? {},
+      })),
+    } as unknown as GrammarLesson
   })
 }
 

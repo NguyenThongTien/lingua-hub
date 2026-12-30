@@ -14,12 +14,18 @@
       "zh": "问候与自我介绍"
     },
     "goals": {
-      "vi": ["Chào hỏi theo tình huống", "Giới thiệu tên và làm quen"],
+      "vi": [
+        "Chào hỏi theo tình huống",
+        "Giới thiệu tên và làm quen"
+      ],
       "en": [
         "Greet people in common situations",
         "Introduce yourself and meet others"
       ],
-      "zh": ["在常见场合问候他人", "介绍自己并结识他人"]
+      "zh": [
+        "在常见场合问候他人",
+        "介绍自己并结识他人"
+      ]
     }
   },
   {
@@ -37,9 +43,18 @@
       "zh": "家人"
     },
     "goals": {
-      "vi": ["Gọi tên các thành viên trong gia đình", "Giới thiệu người thân"],
-      "en": ["Name family members", "Introduce your family"],
-      "zh": ["称呼家庭成员", "介绍家人"]
+      "vi": [
+        "Gọi tên các thành viên trong gia đình",
+        "Giới thiệu người thân"
+      ],
+      "en": [
+        "Name family members",
+        "Introduce your family"
+      ],
+      "zh": [
+        "称呼家庭成员",
+        "介绍家人"
+      ]
     }
   },
   {
@@ -61,8 +76,14 @@
         "Nhận biết món ăn và đồ uống",
         "Gọi món trong tình huống thường ngày"
       ],
-      "en": ["Identify food and drinks", "Order food in everyday situations"],
-      "zh": ["认识食物和饮品", "在日常场合点餐"]
+      "en": [
+        "Identify food and drinks",
+        "Order food in everyday situations"
+      ],
+      "zh": [
+        "认识食物和饮品",
+        "在日常场合点餐"
+      ]
     }
   },
   {
@@ -88,7 +109,10 @@
         "Ask for directions and transport",
         "Exchange information while travelling"
       ],
-      "zh": ["询问路线和交通方式", "旅行时交流信息"]
+      "zh": [
+        "询问路线和交通方式",
+        "旅行时交流信息"
+      ]
     }
   },
   {
@@ -114,7 +138,10 @@
         "Recognize common English words",
         "Read English definitions and listen to pronunciation"
       ],
-      "zh": ["认识常用英语词汇", "阅读英语释义并听取发音"]
+      "zh": [
+        "认识常用英语词汇",
+        "阅读英语释义并听取发音"
+      ]
     }
   },
   {
@@ -132,12 +159,192 @@
       "zh": "阅读扩展词汇；尚未分配 CEFR 等级。"
     },
     "goals": {
-      "vi": ["Nhận biết từ vựng khi đọc", "Tham khảo nghĩa và cách phát âm"],
+      "vi": [
+        "Nhận biết từ vựng khi đọc",
+        "Tham khảo nghĩa và cách phát âm"
+      ],
       "en": [
         "Recognize vocabulary while reading",
         "Consult meanings and pronunciation"
       ],
-      "zh": ["认识阅读中的词汇", "参考释义和发音"]
+      "zh": [
+        "认识阅读中的词汇",
+        "参考释义和发音"
+      ]
+    }
+  },
+  {
+    "id": "en-grammar-a1",
+    "language": "en",
+    "level": "A1",
+    "title": {
+      "vi": "Ngữ pháp tiếng Anh A1",
+      "en": "English grammar A1",
+      "zh": "英语语法 A1"
+    },
+    "description": {
+      "vi": "Các lỗi thường gặp và cách sửa theo EnglishCue; nội dung tiếng Anh đang chờ kiểm duyệt.",
+      "en": "Common errors and corrections from EnglishCue; content awaits review.",
+      "zh": "EnglishCue 常见错误及订正；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết lỗi ngữ pháp thường gặp",
+        "Tham khảo câu đúng và giải thích"
+      ],
+      "en": [
+        "Recognize common grammar mistakes",
+        "Review corrections and explanations"
+      ],
+      "zh": [
+        "识别常见语法错误",
+        "参考订正和解释"
+      ]
+    }
+  },
+  {
+    "id": "en-grammar-a2",
+    "language": "en",
+    "level": "A2",
+    "title": {
+      "vi": "Ngữ pháp tiếng Anh A2",
+      "en": "English grammar A2",
+      "zh": "英语语法 A2"
+    },
+    "description": {
+      "vi": "Các lỗi thường gặp và cách sửa theo EnglishCue; nội dung tiếng Anh đang chờ kiểm duyệt.",
+      "en": "Common errors and corrections from EnglishCue; content awaits review.",
+      "zh": "EnglishCue 常见错误及订正；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết lỗi ngữ pháp thường gặp",
+        "Tham khảo câu đúng và giải thích"
+      ],
+      "en": [
+        "Recognize common grammar mistakes",
+        "Review corrections and explanations"
+      ],
+      "zh": [
+        "识别常见语法错误",
+        "参考订正和解释"
+      ]
+    }
+  },
+  {
+    "id": "en-grammar-b1",
+    "language": "en",
+    "level": "B1",
+    "title": {
+      "vi": "Ngữ pháp tiếng Anh B1",
+      "en": "English grammar B1",
+      "zh": "英语语法 B1"
+    },
+    "description": {
+      "vi": "Các lỗi thường gặp và cách sửa theo EnglishCue; nội dung tiếng Anh đang chờ kiểm duyệt.",
+      "en": "Common errors and corrections from EnglishCue; content awaits review.",
+      "zh": "EnglishCue 常见错误及订正；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết lỗi ngữ pháp thường gặp",
+        "Tham khảo câu đúng và giải thích"
+      ],
+      "en": [
+        "Recognize common grammar mistakes",
+        "Review corrections and explanations"
+      ],
+      "zh": [
+        "识别常见语法错误",
+        "参考订正和解释"
+      ]
+    }
+  },
+  {
+    "id": "en-grammar-b2",
+    "language": "en",
+    "level": "B2",
+    "title": {
+      "vi": "Ngữ pháp tiếng Anh B2",
+      "en": "English grammar B2",
+      "zh": "英语语法 B2"
+    },
+    "description": {
+      "vi": "Các lỗi thường gặp và cách sửa theo EnglishCue; nội dung tiếng Anh đang chờ kiểm duyệt.",
+      "en": "Common errors and corrections from EnglishCue; content awaits review.",
+      "zh": "EnglishCue 常见错误及订正；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết lỗi ngữ pháp thường gặp",
+        "Tham khảo câu đúng và giải thích"
+      ],
+      "en": [
+        "Recognize common grammar mistakes",
+        "Review corrections and explanations"
+      ],
+      "zh": [
+        "识别常见语法错误",
+        "参考订正和解释"
+      ]
+    }
+  },
+  {
+    "id": "en-grammar-c1",
+    "language": "en",
+    "level": "C1",
+    "title": {
+      "vi": "Ngữ pháp tiếng Anh C1",
+      "en": "English grammar C1",
+      "zh": "英语语法 C1"
+    },
+    "description": {
+      "vi": "Các lỗi thường gặp và cách sửa theo EnglishCue; nội dung tiếng Anh đang chờ kiểm duyệt.",
+      "en": "Common errors and corrections from EnglishCue; content awaits review.",
+      "zh": "EnglishCue 常见错误及订正；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết lỗi ngữ pháp thường gặp",
+        "Tham khảo câu đúng và giải thích"
+      ],
+      "en": [
+        "Recognize common grammar mistakes",
+        "Review corrections and explanations"
+      ],
+      "zh": [
+        "识别常见语法错误",
+        "参考订正和解释"
+      ]
+    }
+  },
+  {
+    "id": "en-grammar-c2",
+    "language": "en",
+    "level": "C2",
+    "title": {
+      "vi": "Ngữ pháp tiếng Anh C2",
+      "en": "English grammar C2",
+      "zh": "英语语法 C2"
+    },
+    "description": {
+      "vi": "Các lỗi thường gặp và cách sửa theo EnglishCue; nội dung tiếng Anh đang chờ kiểm duyệt.",
+      "en": "Common errors and corrections from EnglishCue; content awaits review.",
+      "zh": "EnglishCue 常见错误及订正；内容待审核。"
+    },
+    "goals": {
+      "vi": [
+        "Nhận biết lỗi ngữ pháp thường gặp",
+        "Tham khảo câu đúng và giải thích"
+      ],
+      "en": [
+        "Recognize common grammar mistakes",
+        "Review corrections and explanations"
+      ],
+      "zh": [
+        "识别常见语法错误",
+        "参考订正和解释"
+      ]
     }
   }
 ]

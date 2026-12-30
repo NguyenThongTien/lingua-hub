@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/content-manifest.mjs && tsc -b && vite build",
+    "build": "npm run data:identity && node scripts/content-manifest.mjs && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "format": "prettier --write .",
@@ -14,10 +14,14 @@
     "content:manifest": "node scripts/content-manifest.mjs --write",
     "content:check": "node scripts/content-manifest.mjs",
     "data:import": "node scripts/content/cli.ts",
-    "data:validate": "node scripts/content/validate.ts",
+    "data:validate": "npm run data:identity && node scripts/content/validate.ts",
     "data:build": "node scripts/content-manifest.mjs --write",
     "data:stats": "node scripts/content/stats.mjs",
-    "data:typecheck": "tsc --noEmit --target es2023 --module esnext --moduleResolution bundler --allowImportingTsExtensions --resolveJsonModule --skipLibCheck --types node,vite/client scripts/content/cli.ts scripts/content/importer.ts scripts/content/validate.ts"
+    "data:typecheck": "tsc --noEmit --target es2023 --module esnext --moduleResolution bundler --allowImportingTsExtensions --resolveJsonModule --skipLibCheck --types node,vite/client scripts/content/cli.ts scripts/content/importer.ts scripts/content/validate.ts",
+    "data:review-queue": "node scripts/content/review-queue.mjs",
+    "data:collocation-topics": "python3 scripts/content/prepare_collocation_topics.py",
+    "data:collocaid": "python3 scripts/content/prepare_collocaid.py",
+    "data:identity": "node scripts/content/check-ngsl-identity.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

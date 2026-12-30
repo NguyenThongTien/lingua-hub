@@ -12,6 +12,16 @@ import { getPhrases } from '../phrases/catalog.ts'
 import { getTopics } from '../topics/catalog.ts'
 import { getVocabulary } from '../vocabulary/catalog.ts'
 
+const relationLabels: Record<string, Record<InterfaceLanguage, string>> = {
+  object_of: { vi: 'Động từ + tân ngữ', en: 'Verb + object', zh: '动词 + 宾语' },
+  subject_of: { vi: 'Chủ ngữ + động từ', en: 'Subject + verb', zh: '主语 + 动词' },
+  modifier: { vi: 'Từ bổ nghĩa + từ chính', en: 'Modifier + base', zh: '修饰语 + 中心词' },
+  preposition: { vi: 'Cấu trúc giới từ', en: 'Preposition pattern', zh: '介词结构' },
+  'ADV ADJ*': { vi: 'Trạng từ + tính từ', en: 'Adverb + adjective', zh: '副词 + 形容词' },
+  'ADV V*': { vi: 'Trạng từ + động từ', en: 'Adverb + verb', zh: '副词 + 动词' },
+  'V* ADV': { vi: 'Động từ + trạng từ', en: 'Verb + adverb', zh: '动词 + 副词' },
+}
+
 export interface ReviewContent {
   id: string
   language: LearningLanguage
@@ -80,8 +90,19 @@ export function getReviewCatalog(
             id: item.id,
             type: item.type,
             title: item.text,
-            answer: item.meaning[locale],
-            speech: item.example ?? item.text,
+            answer:
+              item.meaning[locale] ??
+              item.meaning.en ??
+              item.meaning.zh ??
+              item.meaning.vi ??
+              (item.examples?.length ? item.examples.join('\n') : undefined) ??
+              item.example ??
+              (item.sourceRelation
+                ? (relationLabels[item.sourceRelation]?.[locale] ??
+                  item.sourceRelation)
+                : '') ??
+              '',
+            speech: item.examples?.[0] ?? item.example ?? item.text,
             reviewStatus: item.metadata?.reviewStatus,
           })),
         ...getGrammar(language, topic.id)
@@ -90,9 +111,14 @@ export function getReviewCatalog(
             ...base,
             id: item.id,
             type: 'GRAMMAR',
-            title: item.title[locale],
-            answer: `${item.explanation[locale]} ${item.examples[0].text}`,
-            speech: item.examples[0].text,
+            title:
+              item.title[locale] ??
+              item.title.en ??
+              item.title.zh ??
+              item.title.vi ??
+              '',
+            answer: `${item.explanation[locale] ?? item.explanation.en ?? item.explanation.zh ?? item.explanation.vi ?? ''} ${item.examples[0]?.text ?? ''}`,
+            speech: item.examples[0]?.text,
             reviewStatus: item.metadata?.reviewStatus,
           })),
         ...getConversations(language, topic.id)

@@ -21,7 +21,11 @@ test('each legacy topic has listening with transcript and localized content', ()
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
     for (const topic of getTopics(language).filter(
-      (item) => item.level !== 'UNCLASSIFIED',
+      (item) =>
+        item.level !== 'UNCLASSIFIED' &&
+        !item.id.startsWith('zh-hsk30-2025-') &&
+        !item.id.startsWith('zh-hsk2021-') &&
+        !item.id.startsWith('en-grammar-'),
     )) {
       const items = getListening(language, topic.id)
       assert.ok(items.length > 0)

@@ -1,0 +1,3685 @@
+[
+  {
+    "id": "zh-hsk-example-hsk3-0601",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们班级很团结。",
+    "meaning": {
+      "en": "Our class is united."
+    },
+    "vocabularyIds": [],
+    "example": "我们班级很团结。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men bān jí hěn tuán jié"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0602",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我下午去理发。",
+    "meaning": {
+      "en": "I'm getting a haircut this afternoon."
+    },
+    "vocabularyIds": [],
+    "example": "我下午去理发。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ xià wǔ qù lǐ fà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0603",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "香蕉皮要放好。",
+    "meaning": {
+      "en": "Put the banana peel away properly."
+    },
+    "vocabularyIds": [],
+    "example": "香蕉皮要放好。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "xiāng jiāo pí yào fàng hǎo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0604",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我的目标很明确。",
+    "meaning": {
+      "en": "My goal is clear."
+    },
+    "vocabularyIds": [],
+    "example": "我的目标很明确。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ de mù biāo hěn míng què"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0605",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这条路又直又平。",
+    "meaning": {
+      "en": "This road is straight and flat."
+    },
+    "vocabularyIds": [],
+    "example": "这条路又直又平。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè tiáo lù yòu zhí yòu píng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0606",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "直到半夜他才睡。",
+    "meaning": {
+      "en": "He didn't sleep until midnight."
+    },
+    "vocabularyIds": [],
+    "example": "直到半夜他才睡。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhí dào bàn yè tā cái shuì"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0607",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这和天气变化相关。",
+    "meaning": {
+      "en": "This is related to weather changes."
+    },
+    "vocabularyIds": [],
+    "example": "这和天气变化相关。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè hé tiān qì biàn huà xiāng guān"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0608",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "相比去年，进步很大。",
+    "meaning": {
+      "en": "Compared with last year, great progress."
+    },
+    "vocabularyIds": [],
+    "example": "相比去年，进步很大。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "xiāng bǐ qù nián jìn bù hěn dà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0609",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他看上去很亲切。",
+    "meaning": {
+      "en": "He looks kind."
+    },
+    "vocabularyIds": [],
+    "example": "他看上去很亲切。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā kàn shàng qù hěn qīn qiè"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0610",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "看起来要下雨了。",
+    "meaning": {
+      "en": "Looks like rain."
+    },
+    "vocabularyIds": [],
+    "example": "看起来要下雨了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "kàn qǐ lái yào xià yǔ le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0611",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这个故事是真实的。",
+    "meaning": {
+      "en": "This story is true."
+    },
+    "vocabularyIds": [],
+    "example": "这个故事是真实的。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè ge gù shi shì zhēn shí de"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0612",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "短期内很难完成。",
+    "meaning": {
+      "en": "Hard to finish in the short term."
+    },
+    "vocabularyIds": [],
+    "example": "短期内很难完成。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "duǎn qī nèi hěn nán wán chéng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0613",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "石油对工业非常重要。",
+    "meaning": {
+      "en": "Oil is vital to industry."
+    },
+    "vocabularyIds": [],
+    "example": "石油对工业非常重要。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shí yóu duì gōng yè fēi cháng zhòng yào"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0614",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "裤子破了，要补一补。",
+    "meaning": {
+      "en": "The pants are torn and need mending."
+    },
+    "vocabularyIds": [],
+    "example": "裤子破了，要补一补。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "kù zi pò le yào bǔ yi bǔ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0615",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "不要破坏环境。",
+    "meaning": {
+      "en": "Don't damage the environment."
+    },
+    "vocabularyIds": [],
+    "example": "不要破坏环境。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "bú yào pò huài huán jìng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0616",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "要确保大家的安全。",
+    "meaning": {
+      "en": "Ensure everyone's safety."
+    },
+    "vocabularyIds": [],
+    "example": "要确保大家的安全。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yào què bǎo dà jiā de ān quán"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0617",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "时间还没有确定。",
+    "meaning": {
+      "en": "The time isn't set yet."
+    },
+    "vocabularyIds": [],
+    "example": "时间还没有确定。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shí jiān hái méi yǒu què dìng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0618",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他确实来过这里。",
+    "meaning": {
+      "en": "He indeed came here."
+    },
+    "vocabularyIds": [],
+    "example": "他确实来过这里。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā què shí lái guo zhè lǐ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0619",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "祝你生日快乐！",
+    "meaning": {
+      "en": "Happy birthday!"
+    },
+    "vocabularyIds": [],
+    "example": "祝你生日快乐！",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhù nǐ shēng rì kuài lè"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0620",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "过年时门上有个福字。",
+    "meaning": {
+      "en": "At New Year there's a 福 on the door."
+    },
+    "vocabularyIds": [],
+    "example": "过年时门上有个福字。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "guò nián shí mén shàng yǒu gè fú zì"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0621",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "大家的积极性很高。",
+    "meaning": {
+      "en": "Everyone's enthusiasm is high."
+    },
+    "vocabularyIds": [],
+    "example": "大家的积极性很高。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dà jiā de jī jí xìng hěn gāo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0622",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "人们把这里称为花园城市。",
+    "meaning": {
+      "en": "People call this a garden city."
+    },
+    "vocabularyIds": [],
+    "example": "人们把这里称为花园城市。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "rén men bǎ zhè lǐ chēng wéi huā yuán chéng shì"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0623",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他的中文程度很高。",
+    "meaning": {
+      "en": "His Chinese level is high."
+    },
+    "vocabularyIds": [],
+    "example": "他的中文程度很高。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā de zhōng wén chéng dù hěn gāo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0624",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "房间是空的。",
+    "meaning": {
+      "en": "The room is empty."
+    },
+    "vocabularyIds": [],
+    "example": "房间是空的。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "fáng jiān shì kōng de"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0625",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "有空儿来我家做客。",
+    "meaning": {
+      "en": "Visit me when you're free."
+    },
+    "vocabularyIds": [],
+    "example": "有空儿来我家做客。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yǒu kòngr lái wǒ jiā zuò kè"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0626",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他的表现很突出。",
+    "meaning": {
+      "en": "His performance stands out."
+    },
+    "vocabularyIds": [],
+    "example": "他的表现很突出。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā de biǎo xiàn hěn tū chū"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0627",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这件事我来管。",
+    "meaning": {
+      "en": "I'll handle this."
+    },
+    "vocabularyIds": [],
+    "example": "这件事我来管。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè jiàn shì wǒ lái guǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0628",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他管理着一家公司。",
+    "meaning": {
+      "en": "He manages a company."
+    },
+    "vocabularyIds": [],
+    "example": "他管理着一家公司。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā guǎn lǐ zhe yì jiā gōng sī"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0629",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我白天没空儿，晚上可以。",
+    "meaning": {
+      "en": "I'm not free in the day, but evening works."
+    },
+    "vocabularyIds": [],
+    "example": "我白天没空儿，晚上可以。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ bái tiān méi kòngr wǎn shang kě yǐ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0630",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他在外文系学习。",
+    "meaning": {
+      "en": "He studies in the foreign languages department."
+    },
+    "vocabularyIds": [],
+    "example": "他在外文系学习。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā zài wài wén xì xué xí"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0631",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "时间很紧，快点儿吧。",
+    "meaning": {
+      "en": "Time is tight; hurry."
+    },
+    "vocabularyIds": [],
+    "example": "时间很紧，快点儿吧。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shí jiān hěn jǐn kuài diǎnr ba"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0632",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "有紧急情况就打电话。",
+    "meaning": {
+      "en": "Call if there is an emergency."
+    },
+    "vocabularyIds": [],
+    "example": "有紧急情况就打电话。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yǒu jǐn jí qíng kuàng jiù dǎ diàn huà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0633",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们纪念这个重要的日子。",
+    "meaning": {
+      "en": "We commemorate this important day."
+    },
+    "vocabularyIds": [],
+    "example": "我们纪念这个重要的日子。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men jì niàn zhè ge zhòng yào de rì zi"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0634",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这是一个新的组合。",
+    "meaning": {
+      "en": "This is a new combination."
+    },
+    "vocabularyIds": [],
+    "example": "这是一个新的组合。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè shì yí ge xīn de zǔ hé"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0635",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他经历了很多事情。",
+    "meaning": {
+      "en": "He has been through a lot."
+    },
+    "vocabularyIds": [],
+    "example": "他经历了很多事情。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā jīng lì le hěn duō shì qing"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0636",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他经营着一家饭馆。",
+    "meaning": {
+      "en": "He runs a restaurant."
+    },
+    "vocabularyIds": [],
+    "example": "他经营着一家饭馆。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā jīng yíng zhe yì jiā fàn guǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0637",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "会议下午五点结束。",
+    "meaning": {
+      "en": "The meeting ends at 5 pm."
+    },
+    "vocabularyIds": [],
+    "example": "会议下午五点结束。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "huì yì xià wǔ wǔ diǎn jié shù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0638",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "公司缺人，也缺少资金。",
+    "meaning": {
+      "en": "The company lacks people and funds."
+    },
+    "vocabularyIds": [],
+    "example": "公司缺人，也缺少资金。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "gōng sī quē rén yě quē shǎo zī jīn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0639",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这里的景色真美。",
+    "meaning": {
+      "en": "The scenery here is really beautiful."
+    },
+    "vocabularyIds": [],
+    "example": "这里的景色真美。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè lǐ de jǐng sè zhēn měi"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0640",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "那个老头儿很乐观。",
+    "meaning": {
+      "en": "That old man is optimistic."
+    },
+    "vocabularyIds": [],
+    "example": "那个老头儿很乐观。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "nà ge lǎo tóur hěn lè guān"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0641",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这是一次大的考验。",
+    "meaning": {
+      "en": "This is a big test."
+    },
+    "vocabularyIds": [],
+    "example": "这是一次大的考验。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè shì yí cì dà de kǎo yàn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0642",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "医生是一种职业。",
+    "meaning": {
+      "en": "Doctor is a profession."
+    },
+    "vocabularyIds": [],
+    "example": "医生是一种职业。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yī shēng shì yì zhǒng zhí yè"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0643",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "职工们正在工作。",
+    "meaning": {
+      "en": "The staff are working."
+    },
+    "vocabularyIds": [],
+    "example": "职工们正在工作。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhí gōng men zhèng zài gōng zuò"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0644",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "两家电台联合直播。",
+    "meaning": {
+      "en": "Two stations broadcast jointly."
+    },
+    "vocabularyIds": [],
+    "example": "两家电台联合直播。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "liǎng jiā diàn tái lián hé zhí bō"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0645",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "请和我们联系。",
+    "meaning": {
+      "en": "Please contact us."
+    },
+    "vocabularyIds": [],
+    "example": "请和我们联系。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "qǐng hé wǒ men lián xì"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0646",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他最近胖了。",
+    "meaning": {
+      "en": "He has gained weight lately."
+    },
+    "vocabularyIds": [],
+    "example": "他最近胖了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā zuì jìn pàng le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0647",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们队三比一胜了对手。",
+    "meaning": {
+      "en": "We beat the opponent 3-1."
+    },
+    "vocabularyIds": [],
+    "example": "我们队三比一胜了对手。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men duì sān bǐ yī shèng le duì shǒu"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0648",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "要自主学习，提高自身能力。",
+    "meaning": {
+      "en": "Learn independently and improve yourself."
+    },
+    "vocabularyIds": [],
+    "example": "要自主学习，提高自身能力。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yào zì zhǔ xué xí tí gāo zì shēn néng lì"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0649",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "问题的范围很大。",
+    "meaning": {
+      "en": "The scope of the problem is large."
+    },
+    "vocabularyIds": [],
+    "example": "问题的范围很大。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wèn tí de fàn wéi hěn dà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0650",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们不能落后。",
+    "meaning": {
+      "en": "We must not fall behind."
+    },
+    "vocabularyIds": [],
+    "example": "我们不能落后。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men bù néng luò hòu"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0651",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "妈妈帮我补衣服。",
+    "meaning": {
+      "en": "Mom mends my clothes."
+    },
+    "vocabularyIds": [],
+    "example": "妈妈帮我补衣服。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "mā ma bāng wǒ bǔ yī fu"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0652",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我补充一点儿意见。",
+    "meaning": {
+      "en": "Let me add a comment."
+    },
+    "vocabularyIds": [],
+    "example": "我补充一点儿意见。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ bǔ chōng yì diǎnr yì jiàn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0653",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他表明了自己的态度。",
+    "meaning": {
+      "en": "He made his attitude clear."
+    },
+    "vocabularyIds": [],
+    "example": "他表明了自己的态度。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā biǎo míng le zì jǐ de tài dù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0654",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "孩子们表演了节目。",
+    "meaning": {
+      "en": "The children performed."
+    },
+    "vocabularyIds": [],
+    "example": "孩子们表演了节目。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "hái zi men biǎo yǎn le jié mù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0655",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他这次表现得很好。",
+    "meaning": {
+      "en": "He performed well this time."
+    },
+    "vocabularyIds": [],
+    "example": "他这次表现得很好。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā zhè cì biǎo xiàn de hěn hǎo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0656",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "表面上他很静，内心很紧张。",
+    "meaning": {
+      "en": "Calm on the surface, nervous inside."
+    },
+    "vocabularyIds": [],
+    "example": "表面上他很静，内心很紧张。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "biǎo miàn shang tā hěn jìng nèi xīn hěn jǐn zhāng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0657",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这件衬衣配这条裤子很好看。",
+    "meaning": {
+      "en": "This shirt goes well with these pants."
+    },
+    "vocabularyIds": [],
+    "example": "这件衬衣配这条裤子很好看。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè jiàn chèn yī pèi zhè tiáo kù zi hěn hǎo kàn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0658",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们观察了这个现象。",
+    "meaning": {
+      "en": "We observed this phenomenon."
+    },
+    "vocabularyIds": [],
+    "example": "我们观察了这个现象。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men guān chá le zhè ge xiàn xiàng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0659",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "人们的观念变了。",
+    "meaning": {
+      "en": "People's mindsets have changed."
+    },
+    "vocabularyIds": [],
+    "example": "人们的观念变了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "rén men de guān niàn biàn le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0660",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他解开了这个难题。",
+    "meaning": {
+      "en": "He solved the puzzle."
+    },
+    "vocabularyIds": [],
+    "example": "他解开了这个难题。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā jiě kāi le zhè ge nán tí"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0661",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "请计算一下这个月的水费。",
+    "meaning": {
+      "en": "Calculate this month's water bill."
+    },
+    "vocabularyIds": [],
+    "example": "请计算一下这个月的水费。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "qǐng jì suàn yí xià zhè ge yuè de shuǐ fèi"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0662",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我订了一家旅馆。",
+    "meaning": {
+      "en": "I booked a hotel."
+    },
+    "vocabularyIds": [],
+    "example": "我订了一家旅馆。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ dìng le yì jiā lǚ guǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0663",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我一眼就认出了他。",
+    "meaning": {
+      "en": "I recognized him at a glance."
+    },
+    "vocabularyIds": [],
+    "example": "我一眼就认出了他。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ yì yǎn jiù rèn chū le tā"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0664",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我认得去车站的路。",
+    "meaning": {
+      "en": "I know the way to the station."
+    },
+    "vocabularyIds": [],
+    "example": "我认得去车站的路。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ rèn de qù chē zhàn de lù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0665",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "请把会议内容记录下来。",
+    "meaning": {
+      "en": "Please record the meeting content."
+    },
+    "vocabularyIds": [],
+    "example": "请把会议内容记录下来。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "qǐng bǎ huì yì nèi róng jì lù xià lái"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0666",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "公司设立了新部门。",
+    "meaning": {
+      "en": "The company set up a new department."
+    },
+    "vocabularyIds": [],
+    "example": "公司设立了新部门。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "gōng sī shè lì le xīn bù mén"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0667",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他设计了这座房屋。",
+    "meaning": {
+      "en": "He designed this house."
+    },
+    "vocabularyIds": [],
+    "example": "他设计了这座房屋。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā shè jì le zhè zuò fáng wū"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0668",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "事实证明他是对的。",
+    "meaning": {
+      "en": "Facts proved him right."
+    },
+    "vocabularyIds": [],
+    "example": "事实证明他是对的。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shì shí zhèng míng tā shì duì de"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0669",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们做了一个试验。",
+    "meaning": {
+      "en": "We ran a test."
+    },
+    "vocabularyIds": [],
+    "example": "我们做了一个试验。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men zuò le yí ge shì yàn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0670",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我向老师请教了一个问题。",
+    "meaning": {
+      "en": "I consulted the teacher on a question."
+    },
+    "vocabularyIds": [],
+    "example": "我向老师请教了一个问题。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ xiàng lǎo shī qǐng jiào le yí ge wèn tí"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0671",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他调到了别的部门。",
+    "meaning": {
+      "en": "He transferred to another department."
+    },
+    "vocabularyIds": [],
+    "example": "他调到了别的部门。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā diào dào le bié de bù mén"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0672",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "计划需要调整。",
+    "meaning": {
+      "en": "The plan needs adjusting."
+    },
+    "vocabularyIds": [],
+    "example": "计划需要调整。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "jì huà xū yào tiáo zhěng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0673",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们谈了很久。",
+    "meaning": {
+      "en": "We talked for a long time."
+    },
+    "vocabularyIds": [],
+    "example": "我们谈了很久。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men tán le hěn jiǔ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0674",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "双方正在谈判。",
+    "meaning": {
+      "en": "The two sides are negotiating."
+    },
+    "vocabularyIds": [],
+    "example": "双方正在谈判。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shuāng fāng zhèng zài tán pàn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0675",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "老师找我谈话。",
+    "meaning": {
+      "en": "The teacher had a talk with me."
+    },
+    "vocabularyIds": [],
+    "example": "老师找我谈话。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "lǎo shī zhǎo wǒ tán huà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0676",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "公司的资金不多了。",
+    "meaning": {
+      "en": "The company is low on funds."
+    },
+    "vocabularyIds": [],
+    "example": "公司的资金不多了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "gōng sī de zī jīn bù duō le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0677",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我要去赶火车。",
+    "meaning": {
+      "en": "I have to catch the train."
+    },
+    "vocabularyIds": [],
+    "example": "我要去赶火车。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ yào qù gǎn huǒ chē"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0678",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "家旁边有一家超级市场。",
+    "meaning": {
+      "en": "There's a supermarket next to my home."
+    },
+    "vocabularyIds": [],
+    "example": "家旁边有一家超级市场。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "jiā páng biān yǒu yì jiā chāo jí shì chǎng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0679",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "时间足够，别急。",
+    "meaning": {
+      "en": "There's enough time; no rush."
+    },
+    "vocabularyIds": [],
+    "example": "时间足够，别急。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shí jiān zú gòu bié jí"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0680",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他高兴得跳了起来。",
+    "meaning": {
+      "en": "He jumped for joy."
+    },
+    "vocabularyIds": [],
+    "example": "他高兴得跳了起来。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā gāo xìng de tiào le qǐ lái"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0681",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "到路口向左转。",
+    "meaning": {
+      "en": "Turn left at the intersection."
+    },
+    "vocabularyIds": [],
+    "example": "到路口向左转。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dào lù kǒu xiàng zuǒ zhuǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0682",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他的态度转变了。",
+    "meaning": {
+      "en": "His attitude shifted."
+    },
+    "vocabularyIds": [],
+    "example": "他的态度转变了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā de tài dù zhuǎn biàn le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0683",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "今年报名的人数较多。",
+    "meaning": {
+      "en": "More people signed up this year."
+    },
+    "vocabularyIds": [],
+    "example": "今年报名的人数较多。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "jīn nián bào míng de rén shù jiào duō"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0684",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "请输入你的姓名。",
+    "meaning": {
+      "en": "Please enter your name."
+    },
+    "vocabularyIds": [],
+    "example": "请输入你的姓名。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "qǐng shū rù nǐ de xìng míng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0685",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们达到了目标。",
+    "meaning": {
+      "en": "We reached the goal."
+    },
+    "vocabularyIds": [],
+    "example": "我们达到了目标。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men dá dào le mù biāo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0686",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "学习是一个长期的过程。",
+    "meaning": {
+      "en": "Learning is a long-term process."
+    },
+    "vocabularyIds": [],
+    "example": "学习是一个长期的过程。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "xué xí shì yí ge cháng qī de guò chéng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0687",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "大家迎接新年的到来。",
+    "meaning": {
+      "en": "Everyone welcomes the new year."
+    },
+    "vocabularyIds": [],
+    "example": "大家迎接新年的到来。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dà jiā yíng jiē xīn nián de dào lái"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0688",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "火车运输大量商品。",
+    "meaning": {
+      "en": "Trains transport lots of goods."
+    },
+    "vocabularyIds": [],
+    "example": "火车运输大量商品。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "huǒ chē yùn shū dà liàng shāng pǐn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0689",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "工作有了新的进展。",
+    "meaning": {
+      "en": "The work made new progress."
+    },
+    "vocabularyIds": [],
+    "example": "工作有了新的进展。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "gōng zuò yǒu le xīn de jìn zhǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0690",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "连续三天都在下雨。",
+    "meaning": {
+      "en": "It has rained three days straight."
+    },
+    "vocabularyIds": [],
+    "example": "连续三天都在下雨。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "lián xù sān tiān dōu zài xià yǔ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0691",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他迷上了京剧。",
+    "meaning": {
+      "en": "He became fascinated with Peking opera."
+    },
+    "vocabularyIds": [],
+    "example": "他迷上了京剧。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā mí shàng le jīng jù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0692",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "狗在追猫。",
+    "meaning": {
+      "en": "The dog is chasing the cat."
+    },
+    "vocabularyIds": [],
+    "example": "狗在追猫。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "gǒu zài zhuī māo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0693",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我想退这张票。",
+    "meaning": {
+      "en": "I want to return this ticket."
+    },
+    "vocabularyIds": [],
+    "example": "我想退这张票。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ xiǎng tuì zhè zhāng piào"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0694",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "他退出了比赛。",
+    "meaning": {
+      "en": "He withdrew from the competition."
+    },
+    "vocabularyIds": [],
+    "example": "他退出了比赛。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "tā tuì chū le bǐ sài"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0695",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这件衣服很适合你。",
+    "meaning": {
+      "en": "This outfit suits you."
+    },
+    "vocabularyIds": [],
+    "example": "这件衣服很适合你。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè jiàn yī fu hěn shì hé nǐ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0696",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我慢慢适应了这里的气候。",
+    "meaning": {
+      "en": "I gradually adapted to the climate here."
+    },
+    "vocabularyIds": [],
+    "example": "我慢慢适应了这里的气候。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ màn màn shì yìng le zhè lǐ de qì hòu"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0697",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这个方法很适用。",
+    "meaning": {
+      "en": "This method is applicable."
+    },
+    "vocabularyIds": [],
+    "example": "这个方法很适用。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè ge fāng fǎ hěn shì yòng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0698",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "以前人们用信通信。",
+    "meaning": {
+      "en": "People used to communicate by letter."
+    },
+    "vocabularyIds": [],
+    "example": "以前人们用信通信。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yǐ qián rén men yòng xìn tōng xìn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0699",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这里造了一条新船。",
+    "meaning": {
+      "en": "A new ship was built here."
+    },
+    "vocabularyIds": [],
+    "example": "这里造了一条新船。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè lǐ zào le yì tiáo xīn chuán"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0700",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "大雨造成了交通事故。",
+    "meaning": {
+      "en": "Heavy rain caused a traffic accident."
+    },
+    "vocabularyIds": [],
+    "example": "大雨造成了交通事故。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dà yǔ zào chéng le jiāo tōng shì gù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0701",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "大家配合得很好。",
+    "meaning": {
+      "en": "Everyone cooperated well."
+    },
+    "vocabularyIds": [],
+    "example": "大家配合得很好。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dà jiā pèi hé de hěn hǎo"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0702",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们要采取行动。",
+    "meaning": {
+      "en": "We must take action."
+    },
+    "vocabularyIds": [],
+    "example": "我们要采取行动。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men yào cǎi qǔ xíng dòng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0703",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "工厂采用了新技术。",
+    "meaning": {
+      "en": "The factory adopted new technology."
+    },
+    "vocabularyIds": [],
+    "example": "工厂采用了新技术。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "gōng chǎng cǎi yòng le xīn jì shù"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0704",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这个湖是人工的。",
+    "meaning": {
+      "en": "This lake is man-made."
+    },
+    "vocabularyIds": [],
+    "example": "这个湖是人工的。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè ge hú shì rén gōng de"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0705",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "要长期坚持运动。",
+    "meaning": {
+      "en": "Keep exercising long-term."
+    },
+    "vocabularyIds": [],
+    "example": "要长期坚持运动。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yào cháng qī jiān chí yùn dòng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0706",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "冬天要注意防火。",
+    "meaning": {
+      "en": "Beware of fire in winter."
+    },
+    "vocabularyIds": [],
+    "example": "冬天要注意防火。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dōng tiān yào zhù yì fáng huǒ"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0707",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "多洗手，防止感冒。",
+    "meaning": {
+      "en": "Wash hands often to prevent colds."
+    },
+    "vocabularyIds": [],
+    "example": "多洗手，防止感冒。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "duō xǐ shǒu fáng zhǐ gǎn mào"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0708",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "这次考试难度很大。",
+    "meaning": {
+      "en": "This exam is very difficult."
+    },
+    "vocabularyIds": [],
+    "example": "这次考试难度很大。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhè cì kǎo shì nán dù hěn dà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0709",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "上课要集中精神。",
+    "meaning": {
+      "en": "Concentrate in class."
+    },
+    "vocabularyIds": [],
+    "example": "上课要集中精神。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shàng kè yào jí zhōng jīng shén"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0710",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "市场需求越来越大。",
+    "meaning": {
+      "en": "Market demand keeps growing."
+    },
+    "vocabularyIds": [],
+    "example": "市场需求越来越大。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "shì chǎng xū qiú yuè lái yuè dà"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0711",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "预计明天到达。",
+    "meaning": {
+      "en": "Expected to arrive tomorrow."
+    },
+    "vocabularyIds": [],
+    "example": "预计明天到达。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "yù jì míng tiān dào dá"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0712",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我去领工资了。",
+    "meaning": {
+      "en": "I went to collect my pay."
+    },
+    "vocabularyIds": [],
+    "example": "我去领工资了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ qù lǐng gōng zī le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0713",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们队领先两分。",
+    "meaning": {
+      "en": "Our team leads by two points."
+    },
+    "vocabularyIds": [],
+    "example": "我们队领先两分。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men duì lǐng xiān liǎng fēn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0714",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "做生意有风险。",
+    "meaning": {
+      "en": "Business carries risk."
+    },
+    "vocabularyIds": [],
+    "example": "做生意有风险。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zuò shēng yi yǒu fēng xiǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0715",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "飞机在高空飞行。",
+    "meaning": {
+      "en": "The plane flies at high altitude."
+    },
+    "vocabularyIds": [],
+    "example": "飞机在高空飞行。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "fēi jī zài gāo kōng fēi xíng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0716",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "饭做好了，真香！",
+    "meaning": {
+      "en": "Dinner is ready—smells great!"
+    },
+    "vocabularyIds": [],
+    "example": "饭做好了，真香！",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "fàn zuò hǎo le zhēn xiāng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0717",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "经济在高速增长。",
+    "meaning": {
+      "en": "The economy grows at high speed."
+    },
+    "vocabularyIds": [],
+    "example": "经济在高速增长。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "jīng jì zài gāo sù zēng zhǎng"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0718",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "麻烦你帮我一下。",
+    "meaning": {
+      "en": "Sorry to trouble you—please help me."
+    },
+    "vocabularyIds": [],
+    "example": "麻烦你帮我一下。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "má fan nǐ bāng wǒ yí xià"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0719",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "学校需要各种人才。",
+    "meaning": {
+      "en": "Schools need all kinds of talent."
+    },
+    "vocabularyIds": [],
+    "example": "学校需要各种人才。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "xué xiào xū yào gè zhǒng rén cái"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0720",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "开车要保安全。",
+    "meaning": {
+      "en": "Drive safely."
+    },
+    "vocabularyIds": [],
+    "example": "开车要保安全。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "kāi chē yào bǎo ān quán"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0721",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "车站后面有一家小店。",
+    "meaning": {
+      "en": "There is a small shop behind the station."
+    },
+    "vocabularyIds": [],
+    "example": "车站后面有一家小店。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "chē zhàn hòu miàn yǒu yì jiā xiǎo diàn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0722",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我们团有二十个人。",
+    "meaning": {
+      "en": "Our group has twenty people."
+    },
+    "vocabularyIds": [],
+    "example": "我们团有二十个人。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ men tuán yǒu èr shí gè rén"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0723",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "真巧，我们又见面了。",
+    "meaning": {
+      "en": "What a coincidence—we meet again."
+    },
+    "vocabularyIds": [],
+    "example": "真巧，我们又见面了。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "zhēn qiǎo wǒ men yòu jiàn miàn le"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0724",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "地上有一块木板。",
+    "meaning": {
+      "en": "There is a wooden board on the ground."
+    },
+    "vocabularyIds": [],
+    "example": "地上有一块木板。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dì shang yǒu yí kuài mù bǎn"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0725",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "动物需要水才能生存。",
+    "meaning": {
+      "en": "Animals need water to survive."
+    },
+    "vocabularyIds": [],
+    "example": "动物需要水才能生存。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "dòng wù xū yào shuǐ cái néng shēng cún"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0726",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "金和银都很贵。",
+    "meaning": {
+      "en": "Gold and silver are both expensive."
+    },
+    "vocabularyIds": [],
+    "example": "金和银都很贵。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "jīn hé yín dōu hěn guì"
+  },
+  {
+    "id": "zh-hsk-example-hsk3-0727",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-3",
+    "type": "SENTENCE_PATTERN",
+    "text": "我给车保了保险。",
+    "meaning": {
+      "en": "I insured the car."
+    },
+    "vocabularyIds": [],
+    "example": "我给车保了保险。",
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "phonetic": "wǒ gěi chē bǎo le bǎo xiǎn"
+  }
+]

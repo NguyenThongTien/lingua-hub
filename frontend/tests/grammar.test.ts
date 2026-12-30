@@ -9,7 +9,11 @@ test('every legacy topic has localized grammar examples and links to its own sen
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
     for (const topic of getTopics(language).filter(
-      (item) => item.level !== 'UNCLASSIFIED',
+      (item) =>
+        item.level !== 'UNCLASSIFIED' &&
+        !item.id.startsWith('zh-hsk30-2025-') &&
+        !item.id.startsWith('zh-hsk2021-') &&
+        !item.id.startsWith('en-grammar-'),
     )) {
       const lessons = getGrammar(language, topic.id)
       const phrases = getPhrases(language, topic.id)

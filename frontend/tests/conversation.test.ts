@@ -12,7 +12,11 @@ import { recordContentStudy } from '../src/core/progress/study.ts'
 test('each legacy topic has a localized conversation for both roles', () => {
   for (const language of ['en', 'zh'] as const) {
     for (const topic of getTopics(language).filter(
-      (item) => item.level !== 'UNCLASSIFIED',
+      (item) =>
+        item.level !== 'UNCLASSIFIED' &&
+        !item.id.startsWith('zh-hsk30-2025-') &&
+        !item.id.startsWith('zh-hsk2021-') &&
+        !item.id.startsWith('en-grammar-'),
     )) {
       const dialogs = getConversations(language, topic.id)
       assert.ok(dialogs.length > 0)

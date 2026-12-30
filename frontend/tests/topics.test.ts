@@ -1,3 +1,4 @@
+import { visibleTopics } from '../src/features/topics/visibility.ts'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import {
@@ -27,7 +28,7 @@ test('level filters respect the selected language and empty results', () => {
   assert.ok(getTopics('en', 'A1').every((topic) => topic.level === 'A1'))
   assert.ok(getTopics('zh', 'HSK1').length > 0)
   assert.deepEqual(getTopics('en', 'HSK1'), [])
-  assert.deepEqual(getTopics('zh', 'HSK6'), [])
+  assert.ok(getTopics('zh', 'HSK6').every((topic) => topic.level === 'HSK6'))
 })
 
 test('invalid catalogs and duplicate identifiers are rejected', () => {
@@ -52,4 +53,17 @@ test('topic goals must exist for every interface language', () => {
   assert.throws(() =>
     parseTopics([{ ...topic, goals: { ...topic.goals, zh: [] } }], 'en'),
   )
+})
+
+test('HSK lists have one visible entry per band while older IDs remain resolvable', () => {
+  const all = getTopics('zh')
+  const visible = visibleTopics(all)
+  for (let level = 1; level <= 6; level++) {
+    assert.equal(
+      visible.filter((topic) => topic.id === `zh-hsk30-2025-${level}`).length,
+      1,
+    )
+    assert.ok(!visible.some((topic) => topic.id === `zh-hsk2021-${level}`))
+    assert.ok(all.some((topic) => topic.id === `zh-hsk2021-${level}`))
+  }
 })

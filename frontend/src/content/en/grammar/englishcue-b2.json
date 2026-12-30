@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "en-englishcue-grammar-9746d71a1da5e6c8f030",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Ability and possibility: could, managed to, was able to, succeeded in"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "After hours of trying, I managed to open the door.",
+        "incorrect": "After hours of trying, I could open the door.",
+        "explanation": "One success: managed to."
+      },
+      {
+        "text": "She succeeded in winning the race.",
+        "incorrect": "She succeeded to win the race.",
+        "explanation": "Succeed in + -ing."
+      },
+      {
+        "text": "I will be able to help you tomorrow.",
+        "incorrect": "I will can help you tomorrow.",
+        "explanation": "Future: be able to."
+      },
+      {
+        "text": "He managed to open the window.",
+        "incorrect": "He managed opening the window.",
+        "explanation": "Manage to + base form."
+      },
+      {
+        "text": "I have never been able to swim.",
+        "incorrect": "I have never could swim.",
+        "explanation": "Perfect: been able to."
+      },
+      {
+        "text": "We didn’t manage to finish.",
+        "incorrect": "We didn’t managed to finish.",
+        "explanation": "Didn’t + base form."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/ability-possibility-past",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-bbf65084ae7b18152f26",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Adverb position and focus: only, even, just, still"
+    },
+    "explanation": {
+      "en": "Adverbs of place, time and focus"
+    },
+    "examples": [
+      {
+        "text": "I like chocolate very much.",
+        "incorrect": "I like very much chocolate.",
+        "explanation": "Verb + object together."
+      },
+      {
+        "text": "She is always going to the gym.",
+        "incorrect": "She is going always to the gym.",
+        "explanation": "After the first auxiliary."
+      },
+      {
+        "text": "I have already finished my homework. / I have finished my homework already.",
+        "incorrect": "I have finished already my homework.",
+        "explanation": "Not between verb and object."
+      },
+      {
+        "text": "He drives his car very carefully.",
+        "incorrect": "He drives very carefully his car.",
+        "explanation": "Manner at the end."
+      },
+      {
+        "text": "I haven’t decided yet. / I still haven’t decided.",
+        "incorrect": "I yet haven’t decided.",
+        "explanation": "Yet at the end."
+      },
+      {
+        "text": "I always drink coffee in the morning.",
+        "incorrect": "Always I drink coffee in the morning.",
+        "explanation": "Mid position (not at the start for always)."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/adverb-position-focus",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-e29f4c69e6087799006f",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Agreement: the news is, my jeans are, everyone has"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "Can you give me some information?",
+        "incorrect": "Can you give me an information?",
+        "explanation": "Information: uncountable."
+      },
+      {
+        "text": "I bought some new furniture.",
+        "incorrect": "I bought new furnitures.",
+        "explanation": "No plural."
+      },
+      {
+        "text": "The police are investigating.",
+        "incorrect": "The police is investigating.",
+        "explanation": "Police: plural."
+      },
+      {
+        "text": "Everyone knows the rules.",
+        "incorrect": "Everyone know the rules.",
+        "explanation": "Singular verb."
+      },
+      {
+        "text": "My trousers are dirty.",
+        "incorrect": "My trousers is dirty.",
+        "explanation": "Plural-only."
+      },
+      {
+        "text": "One of my friends lives in Paris.",
+        "incorrect": "One of my friends live in Paris.",
+        "explanation": "One … lives."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/agreement-uncountable",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-4f3f572c59a3f5072c7f",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Articles: generic reference, unique things and fixed phrases"
+    },
+    "explanation": {
+      "en": "Articles and determiners"
+    },
+    "examples": [
+      {
+        "text": "Life is short.",
+        "incorrect": "The life is short.",
+        "explanation": "General uncountable: no article."
+      },
+      {
+        "text": "Cats are independent animals.",
+        "incorrect": "The cats are independent animals. (in general)",
+        "explanation": "General plural."
+      },
+      {
+        "text": "We should protect the environment.",
+        "incorrect": "We should protect environment.",
+        "explanation": "Unique thing: the environment."
+      },
+      {
+        "text": "I usually go to bed at 11.",
+        "incorrect": "I usually go to the bed at 11.",
+        "explanation": "Fixed phrase."
+      },
+      {
+        "text": "She lives in Spain, near the Pyrenees.",
+        "incorrect": "She lives in the Spain, near Pyrenees.",
+        "explanation": "Countries: no article; mountain ranges: the."
+      },
+      {
+        "text": "The rich should pay more taxes.",
+        "incorrect": "The rich people should pay more taxes.",
+        "explanation": "The + adjective (no people), or rich people."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/articles-generic-fixed",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-bbd9a5555987ad3d8c86",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Causatives: have and get someone to do something"
+    },
+    "explanation": {
+      "en": "Passive voice"
+    },
+    "examples": [
+      {
+        "text": "I had the mechanic check the brakes.",
+        "incorrect": "I had the mechanic to check the brakes.",
+        "explanation": "Have + person + base form."
+      },
+      {
+        "text": "I got my brother to help me.",
+        "incorrect": "I got my brother help me.",
+        "explanation": "Get + person + to."
+      },
+      {
+        "text": "I had my hair cut at the hairdresser’s.",
+        "incorrect": "I had cut my hair at the hairdresser’s.",
+        "explanation": "Have + thing + participle."
+      },
+      {
+        "text": "She made me apologise.",
+        "incorrect": "She made me to apologise.",
+        "explanation": "Make + base form."
+      },
+      {
+        "text": "They let us park there.",
+        "incorrect": "They let us to park there.",
+        "explanation": "Let + base form."
+      },
+      {
+        "text": "We got the posters printed.",
+        "incorrect": "We got the posters print.",
+        "explanation": "Participle: printed."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/causatives",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-4e4152f726dc210e80db",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Cleft sentences: What I need is… / It was Tom who…"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "What I need is a holiday.",
+        "incorrect": "What I need it is a holiday.",
+        "explanation": "No it after the What-clause."
+      },
+      {
+        "text": "It was my sister who told me.",
+        "incorrect": "It was my sister which told me.",
+        "explanation": "People: who (or that)."
+      },
+      {
+        "text": "What she did was phone her lawyer.",
+        "incorrect": "What she did was phoned her lawyer.",
+        "explanation": "Base form after What … did was."
+      },
+      {
+        "text": "All I want is peace.",
+        "incorrect": "All what I want is peace.",
+        "explanation": "All + clause (no what)."
+      },
+      {
+        "text": "The thing that worries me is money.",
+        "incorrect": "The thing what worries me is money.",
+        "explanation": "The thing that / which."
+      },
+      {
+        "text": "It’s the price that I don’t like.",
+        "incorrect": "Is the price that I don’t like.",
+        "explanation": "It-clefts need it."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/cleft-sentences",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-bb9d99d81dbb247ce471",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Advanced comparison: far better, by far the best, nowhere near as"
+    },
+    "explanation": {
+      "en": "Comparison and quantity"
+    },
+    "examples": [
+      {
+        "text": "This phone is much cheaper.",
+        "incorrect": "This phone is very cheaper.",
+        "explanation": "Much / far + comparative."
+      },
+      {
+        "text": "It’s by far the best hotel.",
+        "incorrect": "It’s the by far best hotel.",
+        "explanation": "By far before the."
+      },
+      {
+        "text": "He’s one of the best players.",
+        "incorrect": "He’s one of the best player.",
+        "explanation": "One of the + plural."
+      },
+      {
+        "text": "The more you eat, the more you want.",
+        "incorrect": "The more you eat, more you want.",
+        "explanation": "Both halves need the."
+      },
+      {
+        "text": "Rent is twice as expensive as here.",
+        "incorrect": "Rent is twice expensive than here.",
+        "explanation": "Twice as … as."
+      },
+      {
+        "text": "She’s not as tall as her brother.",
+        "incorrect": "She’s not as tall than her brother.",
+        "explanation": "As … as."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/comparison-advanced",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-aa5b9cc6e80942245c6a",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Compound nouns: bus stop, a ten-minute walk, the end of the film"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "I bought it in a toy shop.",
+        "incorrect": "I bought it in a toys shop.",
+        "explanation": "First noun singular."
+      },
+      {
+        "text": "It’s a three-hour flight.",
+        "incorrect": "It’s a three-hours flight.",
+        "explanation": "Singular in compounds."
+      },
+      {
+        "text": "Where are the car keys?",
+        "incorrect": "Where are the keys of the car?",
+        "explanation": "Noun + noun is more natural."
+      },
+      {
+        "text": "I read the end of the book.",
+        "incorrect": "I read the book’s end.",
+        "explanation": "Parts of things: of."
+      },
+      {
+        "text": "He’s a five-year-old boy.",
+        "incorrect": "He’s a five years old boy.",
+        "explanation": "Hyphens, singular."
+      },
+      {
+        "text": "Pass me the coffee cup.",
+        "incorrect": "Pass me the cup coffee.",
+        "explanation": "The main noun goes last."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/compound-nouns",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-9cd2473eb8584ca94553",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Unless, provided that, as long as, in case, otherwise"
+    },
+    "explanation": {
+      "en": "Conditionals"
+    },
+    "examples": [
+      {
+        "text": "Unless you study, you’ll fail.",
+        "incorrect": "Unless you don’t study, you’ll fail.",
+        "explanation": "Unless + positive."
+      },
+      {
+        "text": "Take a jacket in case it gets cold.",
+        "incorrect": "Take a jacket if it gets cold. (precaution, take it now)",
+        "explanation": "Precaution: in case."
+      },
+      {
+        "text": "You can stay as long as you are quiet.",
+        "incorrect": "You can stay as long as you will be quiet.",
+        "explanation": "Present after as long as."
+      },
+      {
+        "text": "In case you need help, call me. / If you need help, call me.",
+        "incorrect": "In case of you need help, call me.",
+        "explanation": "In case + clause (in case of + noun)."
+      },
+      {
+        "text": "Hurry, otherwise we’ll miss the bus.",
+        "incorrect": "Hurry, unless we’ll miss the bus.",
+        "explanation": "Otherwise = if not, then."
+      },
+      {
+        "text": "I’ll go even if it rains.",
+        "incorrect": "I’ll go even it rains.",
+        "explanation": "Even if."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/conditional-linkers",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-962dbb9f1fc04f4fa18b",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Discourse markers in speech: anyway, actually, mind you"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "At the moment / Currently, I work in a bank.",
+        "incorrect": "Actually I work in a bank. (meaning now)",
+        "explanation": "Actually = in fact, not now."
+      },
+      {
+        "text": "The food was bad. The view was nice, though.",
+        "incorrect": "The food was bad. Although, the view was nice.",
+        "explanation": "Although needs a clause; though at the end."
+      },
+      {
+        "text": "Anyway, as I was saying, the hotel was awful.",
+        "incorrect": "By the way, as I said, the hotel was awful.",
+        "explanation": "Return to the topic: anyway / as I was saying."
+      },
+      {
+        "text": "To be honest, it was boring.",
+        "incorrect": "In my honest, it was boring.",
+        "explanation": "Fixed phrase: to be honest."
+      },
+      {
+        "text": "By the way, did you see the match?",
+        "incorrect": "Moreover, did you see the match? (with a friend)",
+        "explanation": "Moreover is formal writing."
+      },
+      {
+        "text": "Mind you, it’s cheap.",
+        "incorrect": "Mind you that it’s cheap.",
+        "explanation": "Mind you + comma, no that."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/discourse-markers-speech",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-e772cacd8c8027823012",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Discourse markers in writing: however, moreover, therefore"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Although it was late, we continued. / Despite the late hour, we continued.",
+        "incorrect": "Despite it was late, we continued.",
+        "explanation": "Despite + noun / -ing, not a clause."
+      },
+      {
+        "text": "The plan is good. However, it is expensive.",
+        "incorrect": "The plan is good, however it is expensive.",
+        "explanation": "However links sentences: full stop or semicolon before."
+      },
+      {
+        "text": "In spite of being tired, she went out.",
+        "incorrect": "In spite of to be tired, she went out.",
+        "explanation": "In spite of + -ing."
+      },
+      {
+        "text": "In addition to the price, the quality is poor.",
+        "incorrect": "Moreover of the price, the quality is poor.",
+        "explanation": "Moreover stands alone; use in addition to + noun."
+      },
+      {
+        "text": "Although it was cheap, it broke.",
+        "incorrect": "Although it was cheap, but it broke.",
+        "explanation": "Not although … but."
+      },
+      {
+        "text": "On the other hand, it is risky.",
+        "incorrect": "On the other side, it is risky.",
+        "explanation": "Fixed phrase: on the other hand."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/discourse-markers-writing",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-846c26c323230a0250fe",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Ellipsis and substitution: I think so, So do I, the red one"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "“I think so.”",
+        "incorrect": "“Is it raining?” “I think yes.”",
+        "explanation": "Think so."
+      },
+      {
+        "text": "“I hope not.”",
+        "incorrect": "“Will it hurt?” “I hope no.”",
+        "explanation": "Hope not."
+      },
+      {
+        "text": "“So do I.”",
+        "incorrect": "“I love pizza.” “So I do.”",
+        "explanation": "So + auxiliary + subject."
+      },
+      {
+        "text": "“Neither can I.”",
+        "incorrect": "“I can’t swim.” “Neither I can.”",
+        "explanation": "Inversion."
+      },
+      {
+        "text": "I like the blue shoes, not the red ones.",
+        "incorrect": "I like the blue shoes, not the red.",
+        "explanation": "Use ones."
+      },
+      {
+        "text": "“I’d love to.”",
+        "incorrect": "“Do you want to come?” “I’d love.”",
+        "explanation": "Keep to."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/ellipsis-substitution",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-4251adb9de570e811f4e",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Future continuous and future perfect"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "By 2030, I will have finished my studies.",
+        "incorrect": "By 2030, I will finish my studies.",
+        "explanation": "Completed by then: future perfect."
+      },
+      {
+        "text": "This time next week, I will be lying on a beach.",
+        "incorrect": "This time next week, I will lie on a beach.",
+        "explanation": "In progress then: continuous."
+      },
+      {
+        "text": "By the time you come, I’ll have left.",
+        "incorrect": "By the time you will come, I’ll have left.",
+        "explanation": "Present after by the time."
+      },
+      {
+        "text": "I’ll have finished it by six.",
+        "incorrect": "I’ll have finish it by six.",
+        "explanation": "Past participle."
+      },
+      {
+        "text": "In June, I’ll have been working here for five years. / I’ll have worked here for five years.",
+        "incorrect": "In June, I’ll have work here for five years.",
+        "explanation": "Duration: have been + -ing (or have + participle)."
+      },
+      {
+        "text": "Will you be using the car tonight?",
+        "incorrect": "Will you use the car tonight? (very direct)",
+        "explanation": "More polite: continuous."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/future-continuous-perfect",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-78c6e3bc03065eead0f9",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Future in the past: was going to, would, was about to"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I was going to call you yesterday, but I forgot.",
+        "incorrect": "I will call you yesterday, but I forgot.",
+        "explanation": "Past plan."
+      },
+      {
+        "text": "I knew she would say yes.",
+        "incorrect": "I knew she will say yes.",
+        "explanation": "Prediction from the past: would."
+      },
+      {
+        "text": "I was about to leave when he came.",
+        "incorrect": "I was about leaving when he came.",
+        "explanation": "About to + base form."
+      },
+      {
+        "text": "We were going to go to Rome.",
+        "incorrect": "We were going to went to Rome.",
+        "explanation": "Going to + base form."
+      },
+      {
+        "text": "They were going to buy a house.",
+        "incorrect": "They was going to buy a house.",
+        "explanation": "They were."
+      },
+      {
+        "text": "I thought it was going to rain.",
+        "incorrect": "I thought it is going to rain.",
+        "explanation": "Past reporting verb: was going to."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/future-in-the-past",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-e0ab325602553c82f1b3",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Hedging and speculating: tend to, seem to, be likely to"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "People tend to work longer hours.",
+        "incorrect": "People are tend to work longer hours.",
+        "explanation": "Tend is a verb."
+      },
+      {
+        "text": "He seems to be happy.",
+        "incorrect": "He seems being happy.",
+        "explanation": "Seem + to + base."
+      },
+      {
+        "text": "It is likely to rain tomorrow.",
+        "incorrect": "It is likely rain tomorrow.",
+        "explanation": "Likely + to."
+      },
+      {
+        "text": "She seems to have forgotten yesterday.",
+        "incorrect": "She seems to forget yesterday.",
+        "explanation": "Past: to have + pp."
+      },
+      {
+        "text": "Apparently, it’s closed.",
+        "incorrect": "Apparently that it’s closed.",
+        "explanation": "Apparently + comma, no that."
+      },
+      {
+        "text": "There is a good chance it will rain tomorrow.",
+        "incorrect": "There is a good chance it rains tomorrow for sure.",
+        "explanation": "Hedging: don’t add for sure."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/hedging-speculating",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-0a7646f189e3602c4c12",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Mixed conditionals"
+    },
+    "explanation": {
+      "en": "Conditionals"
+    },
+    "examples": [
+      {
+        "text": "If I had married him, I would be happy now.",
+        "incorrect": "If I had married him, I would have been happy now.",
+        "explanation": "Present result: would + base form."
+      },
+      {
+        "text": "If I had studied, I would have a better job now.",
+        "incorrect": "If I would have studied, I would have a better job now.",
+        "explanation": "No would in the if part."
+      },
+      {
+        "text": "If I weren’t so busy, I would have gone to your party yesterday.",
+        "incorrect": "If I wasn’t so busy, I would go to your party yesterday.",
+        "explanation": "Past result: would have."
+      },
+      {
+        "text": "If she had taken the job, she would live in Paris now.",
+        "incorrect": "If she had taken the job, she will live in Paris now.",
+        "explanation": "Imaginary: would."
+      },
+      {
+        "text": "If I knew him, I would have said hello.",
+        "incorrect": "If I knew him, I would have say hello.",
+        "explanation": "Participle: said."
+      },
+      {
+        "text": "If we hadn’t missed the train, we would be there by now.",
+        "incorrect": "If we hadn’t missed the train, we would be arrive by now.",
+        "explanation": "Would + base form."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/mixed-conditionals",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-c4cc411a154427c74148",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Modals of deduction in the past: must have, might have, can’t have"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "He must have gone home early.",
+        "incorrect": "He must went home early.",
+        "explanation": "Modal + have + participle."
+      },
+      {
+        "text": "She can’t have heard me.",
+        "incorrect": "She mustn’t have heard me. (I’m sure she didn’t)",
+        "explanation": "Negative deduction: can’t have."
+      },
+      {
+        "text": "They might have come yesterday.",
+        "incorrect": "They might have came yesterday.",
+        "explanation": "Participle: come."
+      },
+      {
+        "text": "It must have been raining last night.",
+        "incorrect": "It must be raining last night.",
+        "explanation": "Past: have been."
+      },
+      {
+        "text": "You can’t have seen him. He’s in Spain.",
+        "incorrect": "You can’t have see him. He’s in Spain.",
+        "explanation": "Participle: seen."
+      },
+      {
+        "text": "He could have forgotten.",
+        "incorrect": "He could has forgotten.",
+        "explanation": "Always have (not has)."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/modals-of-deduction-past",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-a2daa9cb20e98dcd8323",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Participle clauses: Feeling tired, I went home"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Driving to work, I heard my favourite song on the radio.",
+        "incorrect": "Driving to work, the radio played my favourite song.",
+        "explanation": "Same subject: I was driving."
+      },
+      {
+        "text": "Having finished my homework, I went out.",
+        "incorrect": "Finished my homework, I went out.",
+        "explanation": "Earlier action: having + past participle."
+      },
+      {
+        "text": "Written in 1605, the book is still popular.",
+        "incorrect": "Writing in 1605, the book is still popular.",
+        "explanation": "Passive: written."
+      },
+      {
+        "text": "Not having any money, I stayed home.",
+        "incorrect": "Not having money, so I stayed home.",
+        "explanation": "No so: the participle already shows the reason."
+      },
+      {
+        "text": "The people waiting outside were angry.",
+        "incorrect": "The people waited outside were angry.",
+        "explanation": "Active: who were waiting → waiting."
+      },
+      {
+        "text": "After finishing, we had dinner.",
+        "incorrect": "After to finish, we had dinner.",
+        "explanation": "Conjunction + -ing."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/participle-clauses",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-edb0902c2d6370ad6f87",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Passive with two objects, get-passive, need + -ing"
+    },
+    "explanation": {
+      "en": "Passive voice"
+    },
+    "examples": [
+      {
+        "text": "I was given a new laptop. / A new laptop was given to me.",
+        "incorrect": "A new laptop was given me.",
+        "explanation": "Person first, or add to."
+      },
+      {
+        "text": "She got promoted. / She was promoted.",
+        "incorrect": "She was got promoted.",
+        "explanation": "Get or be, not both."
+      },
+      {
+        "text": "The windows need cleaning. / need to be cleaned.",
+        "incorrect": "The windows need to clean.",
+        "explanation": "Passive meaning."
+      },
+      {
+        "text": "I hate being interrupted. / I hate to be interrupted.",
+        "incorrect": "I hate to be interrupt.",
+        "explanation": "Participle: interrupted."
+      },
+      {
+        "text": "We were told to wait.",
+        "incorrect": "We were told it to wait.",
+        "explanation": "Told + to."
+      },
+      {
+        "text": "He got married last year.",
+        "incorrect": "He got marry last year.",
+        "explanation": "Get married."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/passive-advanced-forms",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-00f2fb3eab1353edbae0",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Passive reporting: it is said that, he is believed to"
+    },
+    "explanation": {
+      "en": "Passive voice"
+    },
+    "examples": [
+      {
+        "text": "He is said to be very rich. / It is said that he is very rich.",
+        "incorrect": "He is said that he is very rich.",
+        "explanation": "Don’t mix the two patterns."
+      },
+      {
+        "text": "The thief is believed to have left the country last week.",
+        "incorrect": "The thief is believed to leave the country last week.",
+        "explanation": "Past: to have + participle."
+      },
+      {
+        "text": "The castle is said to be haunted. / It is said that the castle is haunted.",
+        "incorrect": "It is said to be haunted the castle.",
+        "explanation": "Choose one pattern."
+      },
+      {
+        "text": "She is thought to be in Paris now.",
+        "incorrect": "She is thought being in Paris now.",
+        "explanation": "To + infinitive."
+      },
+      {
+        "text": "It is believed that he lied.",
+        "incorrect": "It is believe that he lied.",
+        "explanation": "Passive: believed."
+      },
+      {
+        "text": "There is said to be treasure here.",
+        "incorrect": "There is said to have treasure here.",
+        "explanation": "There is said to be."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/passive-reporting",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-c84dc4a0e27dd5a481c0",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Should have, could have, needn’t have, didn’t need to"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "You should have told me earlier.",
+        "incorrect": "You should told me earlier.",
+        "explanation": "Should have + participle."
+      },
+      {
+        "text": "I shouldn’t have gone to bed so late.",
+        "incorrect": "I shouldn’t have went to bed so late.",
+        "explanation": "Participle: gone."
+      },
+      {
+        "text": "You could have called me!",
+        "incorrect": "You could have call me!",
+        "explanation": "Participle: called."
+      },
+      {
+        "text": "I needn’t have bought it.",
+        "incorrect": "I needn’t to have bought it.",
+        "explanation": "Needn’t have (no to)."
+      },
+      {
+        "text": "We didn’t need to book a table.",
+        "incorrect": "We didn’t need to booked a table.",
+        "explanation": "Didn’t need to + base form."
+      },
+      {
+        "text": "She should have listened to me.",
+        "incorrect": "She should has listened to me.",
+        "explanation": "Always have."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/past-modals-criticism-regret",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-85befc57f6a8c0f67c22",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Past perfect continuous"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I had been waiting for two hours when the bus came.",
+        "incorrect": "I was waiting for two hours when the bus came.",
+        "explanation": "Duration up to a past moment."
+      },
+      {
+        "text": "She had known him since school.",
+        "incorrect": "She had been knowing him since school.",
+        "explanation": "Know is stative."
+      },
+      {
+        "text": "He had written five books by 1990.",
+        "incorrect": "He had been written five books by 1990.",
+        "explanation": "How many: simple."
+      },
+      {
+        "text": "They had been working all day.",
+        "incorrect": "They had been work all day.",
+        "explanation": "Been + -ing."
+      },
+      {
+        "text": "I had been waiting for an hour when she arrived.",
+        "incorrect": "I have been waiting for an hour when she arrived.",
+        "explanation": "Past reference: had been."
+      },
+      {
+        "text": "Had you been sleeping?",
+        "incorrect": "Had you being sleeping?",
+        "explanation": "Been, not being."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/past-perfect-continuous",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-5f378cde4bfdcf372806",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Patterns after adjectives and nouns: keen on doing, the chance to do"
+    },
+    "explanation": {
+      "en": "Verb patterns and phrasal verbs"
+    },
+    "examples": [
+      {
+        "text": "I’m interested in learning Italian.",
+        "incorrect": "I’m interested to learn Italian.",
+        "explanation": "General interest: interested in + -ing."
+      },
+      {
+        "text": "She’s used to getting up at 5.",
+        "incorrect": "She’s used to get up at 5.",
+        "explanation": "Be used to + -ing."
+      },
+      {
+        "text": "He’s good at solving problems.",
+        "incorrect": "He’s good in solving problems.",
+        "explanation": "Good at."
+      },
+      {
+        "text": "There’s no point arguing. / It’s no use arguing.",
+        "incorrect": "It’s no point to argue.",
+        "explanation": "There’s no point + -ing."
+      },
+      {
+        "text": "I’m tired of waiting.",
+        "incorrect": "I’m tired to wait.",
+        "explanation": "Tired of + -ing."
+      },
+      {
+        "text": "The idea of moving abroad scares me.",
+        "incorrect": "The idea to move abroad scares me.",
+        "explanation": "The idea of + -ing."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/patterns-after-adjectives-nouns",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-f9343aa5ab0e66d5cbde",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Three-part phrasal verbs: put up with, run out of, come up with"
+    },
+    "explanation": {
+      "en": "Verb patterns and phrasal verbs"
+    },
+    "examples": [
+      {
+        "text": "I look forward to meeting you.",
+        "incorrect": "I look forward to meet you.",
+        "explanation": "To + -ing."
+      },
+      {
+        "text": "We ran out of milk.",
+        "incorrect": "We ran out milk.",
+        "explanation": "Run out of."
+      },
+      {
+        "text": "I can’t put up with her.",
+        "incorrect": "I can’t put up her with.",
+        "explanation": "Inseparable."
+      },
+      {
+        "text": "He came up with a good idea.",
+        "incorrect": "He came with up a good idea.",
+        "explanation": "Order: come up with."
+      },
+      {
+        "text": "I get on well with my boss.",
+        "incorrect": "I get on well to my boss.",
+        "explanation": "Get on with."
+      },
+      {
+        "text": "She looks up to her mother.",
+        "incorrect": "She looks up at her mother. (admires)",
+        "explanation": "Look up to = admire."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/phrasal-verbs-three-part",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-76880f6b675fbade07d1",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Prepositions at the end: Who are you talking to?"
+    },
+    "explanation": {
+      "en": "Prepositions"
+    },
+    "examples": [
+      {
+        "text": "Who are you waiting for?",
+        "incorrect": "Who are you waiting?",
+        "explanation": "Wait for."
+      },
+      {
+        "text": "This is the house I grew up in.",
+        "incorrect": "This is the house I grew.",
+        "explanation": "Grow up in."
+      },
+      {
+        "text": "I need a pen to write with.",
+        "incorrect": "I need a pen to write.",
+        "explanation": "Write with a pen."
+      },
+      {
+        "text": "The baby was looked after by her aunt.",
+        "incorrect": "The baby was looked by her aunt.",
+        "explanation": "Look after."
+      },
+      {
+        "text": "The city in which I live is big. / The city I live in is big.",
+        "incorrect": "The city in which I live in is big.",
+        "explanation": "Only one preposition."
+      },
+      {
+        "text": "Who did you give it to? / To whom did you give it?",
+        "incorrect": "To who did you give it?",
+        "explanation": "Who … to? or To whom?"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/preposition-stranding",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-27d9c52a54657c915be5",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Advanced quantifiers: each of, hardly any, plenty of, a great deal of"
+    },
+    "explanation": {
+      "en": "Comparison and quantity"
+    },
+    "examples": [
+      {
+        "text": "A large number of people came.",
+        "incorrect": "A great deal of people came.",
+        "explanation": "People = countable."
+      },
+      {
+        "text": "Each of the rooms has a balcony.",
+        "incorrect": "Each of the rooms have a balcony.",
+        "explanation": "Each of + singular verb."
+      },
+      {
+        "text": "There’s hardly any milk.",
+        "incorrect": "There’s hardly no milk.",
+        "explanation": "Hardly + any."
+      },
+      {
+        "text": "Neither of my parents drives.",
+        "incorrect": "Neither of my parents don’t drive.",
+        "explanation": "No double negative."
+      },
+      {
+        "text": "Every student got a prize.",
+        "incorrect": "Every students got a prize.",
+        "explanation": "Every + singular noun."
+      },
+      {
+        "text": "There is plenty of milk.",
+        "incorrect": "There is plenty milk.",
+        "explanation": "Plenty of."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/quantifiers-advanced",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-89b2d7435bede5d6f433",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Advanced relative clauses: whose, whom, most of which"
+    },
+    "explanation": {
+      "en": "Pronouns and relative clauses"
+    },
+    "examples": [
+      {
+        "text": "My brother, who lives in Leeds, is a doctor.",
+        "incorrect": "My brother, that lives in Leeds, is a doctor.",
+        "explanation": "No that in non-defining clauses."
+      },
+      {
+        "text": "I have two sisters, both of whom are teachers.",
+        "incorrect": "I have two sisters, both of them are teachers.",
+        "explanation": "Join with whom (or use a full stop)."
+      },
+      {
+        "text": "The man to whom I spoke was rude.",
+        "incorrect": "The man to who I spoke was rude.",
+        "explanation": "Preposition + whom."
+      },
+      {
+        "text": "She arrived late, which annoyed the boss.",
+        "incorrect": "She arrived late, what annoyed the boss.",
+        "explanation": "…, which for the whole idea."
+      },
+      {
+        "text": "The writer whose books I love is coming.",
+        "incorrect": "The writer who's books I love is coming.",
+        "explanation": "whose (possession), not who's (who is)."
+      },
+      {
+        "text": "The city in which I live is small.",
+        "incorrect": "The city in which I live in is small.",
+        "explanation": "Only one preposition."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/relative-clauses-advanced",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-ab433e1ba87b464fd9f6",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Reporting verbs: admit, deny, suggest, warn, insist"
+    },
+    "explanation": {
+      "en": "Reported speech"
+    },
+    "examples": [
+      {
+        "text": "She suggested seeing a doctor. / She suggested (that) I see a doctor.",
+        "incorrect": "She suggested me to see a doctor.",
+        "explanation": "Suggest: -ing or that."
+      },
+      {
+        "text": "He denied stealing the car.",
+        "incorrect": "He denied to steal the car.",
+        "explanation": "Deny + -ing."
+      },
+      {
+        "text": "They agreed to help us.",
+        "incorrect": "They agreed helping us.",
+        "explanation": "Agree + to."
+      },
+      {
+        "text": "She insisted on paying the bill.",
+        "incorrect": "She insisted to pay the bill.",
+        "explanation": "Insist on + -ing."
+      },
+      {
+        "text": "He advised me to rest.",
+        "incorrect": "He advised to me to rest.",
+        "explanation": "Advise + person + to."
+      },
+      {
+        "text": "They blamed me for the accident.",
+        "incorrect": "They blamed me of the accident.",
+        "explanation": "Blame sb for."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/reporting-verbs",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-0e4af2f840c6d011e1ba",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "State and action verbs: think, have, see, be being"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "I’ve known her for years.",
+        "incorrect": "I’m knowing her for years.",
+        "explanation": "Know is a state."
+      },
+      {
+        "text": "I don’t believe you!",
+        "incorrect": "I’m not believing you!",
+        "explanation": "Believe is a state."
+      },
+      {
+        "text": "She has a big house.",
+        "incorrect": "She’s having a big house.",
+        "explanation": "Possession: state."
+      },
+      {
+        "text": "What are you thinking about?",
+        "incorrect": "What do you think about? You look worried.",
+        "explanation": "Mental activity now."
+      },
+      {
+        "text": "This cake tastes amazing.",
+        "incorrect": "This cake is tasting amazing.",
+        "explanation": "Quality: state."
+      },
+      {
+        "text": "He is tall.",
+        "incorrect": "He is being tall.",
+        "explanation": "Be being is only for behaviour."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/stative-dynamic-verbs",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-908cb57dbadfb90bb3d2",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Third conditional: imagining a different past"
+    },
+    "explanation": {
+      "en": "Conditionals"
+    },
+    "examples": [
+      {
+        "text": "If I had known, I would have come.",
+        "incorrect": "If I would have known, I would have come.",
+        "explanation": "No would in the if part."
+      },
+      {
+        "text": "If she had asked me, I would have helped her.",
+        "incorrect": "If she had asked me, I would help her.",
+        "explanation": "Past result: would have."
+      },
+      {
+        "text": "If we had left earlier, we would have caught the train.",
+        "incorrect": "If we left earlier, we would have caught the train.",
+        "explanation": "Past condition: past perfect."
+      },
+      {
+        "text": "I would have gone to the party.",
+        "incorrect": "I would have went to the party.",
+        "explanation": "Past participle: gone."
+      },
+      {
+        "text": "If I hadn’t missed the bus, I would have arrived on time.",
+        "incorrect": "If I hadn’t miss the bus, I would have arrived on time.",
+        "explanation": "Participle: missed."
+      },
+      {
+        "text": "If he’d studied, he’d have passed.",
+        "incorrect": "If he’d have studied, he’d have passed.",
+        "explanation": "If + had + participle (not had have)."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/third-conditional",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-9bff21225aa6254bd49b",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Wish and if only: past regrets and annoying habits"
+    },
+    "explanation": {
+      "en": "Conditionals"
+    },
+    "examples": [
+      {
+        "text": "I wish I had studied harder at school.",
+        "incorrect": "I wish I studied harder at school.",
+        "explanation": "Past regret: past perfect."
+      },
+      {
+        "text": "I wish I were richer.",
+        "incorrect": "I wish I would be richer.",
+        "explanation": "Not wish I would."
+      },
+      {
+        "text": "I wish my brother would stop taking my clothes.",
+        "incorrect": "I wish my brother stops taking my clothes.",
+        "explanation": "Annoying habit: would."
+      },
+      {
+        "text": "If only I hadn’t eaten so much last night!",
+        "incorrect": "If only I didn’t eat so much last night!",
+        "explanation": "Past: past perfect."
+      },
+      {
+        "text": "I hope you pass your exam.",
+        "incorrect": "I wish you will pass your exam.",
+        "explanation": "Real possibility: hope."
+      },
+      {
+        "text": "I wish I had had more time yesterday.",
+        "incorrect": "I wish I had have more time yesterday.",
+        "explanation": "Past perfect of have: had had."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/wish-if-only-regrets",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-d64a5a8672572f82c2af",
+    "language": "en",
+    "topicId": "en-grammar-b2",
+    "title": {
+      "en": "Would rather, had better, it’s time"
+    },
+    "explanation": {
+      "en": "Verb patterns and phrasal verbs"
+    },
+    "examples": [
+      {
+        "text": "I’d rather walk.",
+        "incorrect": "I’d rather to walk.",
+        "explanation": "No to after would rather."
+      },
+      {
+        "text": "You’d better call her.",
+        "incorrect": "You’d better to call her.",
+        "explanation": "No to after had better."
+      },
+      {
+        "text": "It’s time we went to bed. / It’s time to go to bed.",
+        "incorrect": "It’s time we go to bed.",
+        "explanation": "It’s time + subject + past."
+      },
+      {
+        "text": "I’d rather you didn’t tell anyone.",
+        "incorrect": "I’d rather you don’t tell anyone.",
+        "explanation": "Another person: past."
+      },
+      {
+        "text": "You’d better not be late.",
+        "incorrect": "You hadn’t better be late.",
+        "explanation": "Negative: had better not."
+      },
+      {
+        "text": "I’d rather have tea than coffee.",
+        "incorrect": "I’d rather tea that coffee.",
+        "explanation": "Rather … than."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/would-rather-had-better",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  }
+]

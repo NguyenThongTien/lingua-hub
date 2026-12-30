@@ -13,7 +13,7 @@ export interface Topic {
 
 const levels: Record<LearningLanguage, readonly string[]> = {
   en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'UNCLASSIFIED'],
-  zh: ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6'],
+  zh: ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6', 'HSK7-9'],
 }
 
 function localized(value: unknown): value is Record<InterfaceLanguage, string> {

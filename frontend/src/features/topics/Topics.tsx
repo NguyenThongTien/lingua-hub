@@ -9,6 +9,7 @@ import { Conversations } from '../conversation/Conversations'
 import { Listening } from '../listening/Listening'
 import { Exercises } from '../exercises/Exercises'
 import { getLevels, getTopic, getTopics } from './catalog'
+import { visibleTopics } from './visibility'
 import { ContentGate } from '../../core/content/ContentGate'
 
 import { contentSections, type ContentSection } from './sections'
@@ -39,11 +40,15 @@ export function Topics({
     en: settings.learningLanguage === 'en' ? (initialTopicId ?? null) : null,
     zh: settings.learningLanguage === 'zh' ? (initialTopicId ?? null) : null,
   }))
+  const [openDetail, setOpenDetail] = useState<{
+    topic: string
+    section: ContentSection | undefined
+  } | null>(null)
   const level = filters[language]
   let topics
   let topic
   try {
-    topics = getTopics(language, level)
+    topics = visibleTopics(getTopics(language, level))
     topic = selected[language]
       ? getTopic(language, selected[language])
       : undefined
@@ -55,30 +60,42 @@ export function Topics({
     )
   }
   if (topic) {
+    const showingDetail =
+      openDetail?.topic === topic.id && openDetail.section === section
     return (
       <section
         key="detail"
         className="topic-detail"
-        aria-labelledby="topic-detail-heading"
+        aria-label={topic.title[interfaceLanguage]}
       >
-        <button
-          className="topic-back"
-          onClick={() => {
-            setSelected((current) => ({ ...current, [language]: null }))
-            onBackToList?.()
-            window.scrollTo({ top: 0 })
-          }}
+        {!showingDetail && (
+          <button
+            className="topic-back"
+            onClick={() => {
+              setSelected((current) => ({ ...current, [language]: null }))
+              onBackToList?.()
+              window.scrollTo({ top: 0 })
+            }}
+          >
+            {t('backToTopics')}
+          </button>
+        )}
+        <div
+          className={`topic-card${section === 'vocabulary' || section === 'sentencePatterns' || section === 'chunks' || section === 'grammar' ? ' topic-card-wide' : ''}`}
         >
-          {t('backToTopics')}
-        </button>
-        <div className="topic-card">
-          <span className="topic-level">
-            {topic.level === 'UNCLASSIFIED'
-              ? t('unclassifiedLevel')
-              : topic.level}
-          </span>
-          <h1 id="topic-detail-heading">{topic.title[interfaceLanguage]}</h1>
-          <p>{topic.description[interfaceLanguage]}</p>
+          {!showingDetail && (
+            <>
+              <span className="topic-level">
+                {topic.level === 'UNCLASSIFIED'
+                  ? t('unclassifiedLevel')
+                  : topic.level}
+              </span>
+              <h1 id="topic-detail-heading">
+                {topic.title[interfaceLanguage]}
+              </h1>
+              <p>{topic.description[interfaceLanguage]}</p>
+            </>
+          )}
           {!section && (
             <>
               <h2>{t('topicGoals')}</h2>
@@ -116,6 +133,9 @@ export function Topics({
                   topicId={topic.id}
                   settings={settings}
                   type={section === 'chunks' ? 'CHUNK' : 'SENTENCE_PATTERN'}
+                  onDetailChange={(open) =>
+                    setOpenDetail(open ? { topic: topic.id, section } : null)
+                  }
                 />
               )}
               {section === 'grammar' && (
@@ -123,6 +143,9 @@ export function Topics({
                   key={`${language}:${topic.id}`}
                   topicId={topic.id}
                   settings={settings}
+                  onDetailChange={(open) =>
+                    setOpenDetail(open ? { topic: topic.id, section } : null)
+                  }
                 />
               )}
               {section === 'conversations' && (

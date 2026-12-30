@@ -3,6 +3,7 @@ import type {
   LearningProgress,
 } from '../../core/database/database.ts'
 import { getLevels, getTopics, type Topic } from '../topics/catalog.ts'
+import { visibleTopics } from '../topics/visibility.ts'
 import { getContentIndex } from '../../core/content/index.ts'
 
 export interface StudyEvent {
@@ -32,7 +33,7 @@ export function getLearningPath(
       )
       .map((entry) => JSON.stringify([entry.contentType, entry.contentId])),
   )
-  return getTopics(language)
+  return visibleTopics(getTopics(language))
     .map((topic) => {
       const contents = index[topic.id]
       if (!contents) throw new Error('Missing topic index')

@@ -29,3 +29,15 @@ Các script `prepare_ngsl.py`, `prepare_ngsl_gr.py` tạo dữ liệu đầu và
 - Chrome headless trên profile IndexedDB thử: danh sách chủ đề không tải chunk NGSL; mở chủ đề hiển thị 30 thẻ/trang, IPA, nghĩa theo từ loại, ví dụ, nguồn, giấy phép và pending; tìm theo nghĩa tiếng Việt, mở ôn tập và chủ đề NGSL-GR thành công. Ghi tiến độ một mục mới và xác nhận mục cũ vẫn có `studyCount` 7. Đây là smoke test trên một trình duyệt.
 - Build có 34 chunk NGSL, tổng khoảng 10,16 MB JavaScript chưa nén hoặc 1,66 MB gzip khi cộng các chunk. Chúng chưa tải ở trang danh sách; khi mở một chủ đề hiện tải mọi chunk của chủ đề. Sau lần tối ưu tiếp theo, lộ trình dùng chỉ mục ID và ôn tập mặc định chỉ tải topic có nội dung liên quan; tab tất cả vẫn tải toàn bộ dữ liệu. Xem [báo cáo tối ưu](PHASE-03-OPTIMIZATION.md). Chưa đo trên mạng chậm, máy yếu hay dữ liệu 10.000+ mục thực tế.
 - Tất cả 5.040 mục `pending`; chưa kiểm duyệt nội dung, chưa có CEFR, còn dữ liệu thiếu. Phân loại chi tiết theo nhiều chủ đề, nguồn từ loại/tần suất và ví dụ độc lập hơn cần tiếp tục có căn cứ ở phase sau. Không tự động triển khai Phase 04.
+
+## Danh sách hỗ trợ kiểm duyệt
+
+Chạy `npm run data:review-queue` để thống kê trực tiếp từ các chunk NGSL hiện có. Chạy `npm run --silent data:review-queue -- --csv > /tmp/lingua-review-queue.csv` để xuất danh sách từng mục, trạng thái, trường thiếu, URL nguồn và file chứa mục. Công cụ chỉ đọc, không tự thay đổi nội dung hoặc trạng thái kiểm duyệt. Các cờ trường thiếu phản ánh sự hiện diện của dữ liệu tham khảo, không xác nhận tính chính xác hay sự tương ứng giữa các nghĩa.
+
+## Bảo vệ identity đã phát hành
+
+`src/content/ngsl-identity-baseline.json` lưu ID, từ và tên nguồn của 5.040 mục NGSL tại thời điểm tạo baseline. `npm run data:identity` chạy trong build và validate, từ chối xóa ID, đổi từ hoặc nguồn, và phát hiện ID trùng trong các chunk NGSL; thêm mục mới vẫn được phép. Có thể chia lại chunk mà không đổi identity. Đây là hàng rào phát hiện thay đổi, không phải migration hoặc kiểm chứng nghĩa; không sửa baseline để bỏ qua lỗi. Khi cần thay đổi identity phải thiết kế mapping, migration và kiểm tra tiến độ trước khi cập nhật baseline.
+
+## Phân loại tham khảo theo chủ đề và level
+
+Danh sách tra cứu `src/content/englishcue-classification.json` được rút gọn từ [EnglishCue — English vocabulary by topic and level](https://englishcue.app/datasets/english-vocabulary-by-topic), CC BY 4.0, tải ngày 2026-12-30; SHA-256 bản JSON gốc `e16a70bdf0b4d06387bab2fe2efde692dc27dcde69f724a32988039f43950003`. Bản rút gọn chỉ giữ từ, chủ đề và level, chuẩn hóa NFKC và chữ thường, loại các cặp trùng. Giao diện đối chiếu cách viết chính xác sau chuẩn hóa và ghi rõ đây là gợi ý tham khảo cần kiểm duyệt, vì nhiều từ có nhiều nghĩa hoặc level. Không ghi level vào metadata, không thay đổi ID, topic hay tiến độ và không khẳng định nghĩa nguồn EnglishCue trùng nghĩa NGSL. Các mục không khớp vẫn chưa phân loại. Đây không phải kiểm duyệt nội dung.

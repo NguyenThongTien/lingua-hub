@@ -10,7 +10,7 @@ export interface ContentSource {
 
 export type ContentLevel =
   | { system: 'CEFR'; level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2' }
-  | { system: 'HSK'; version: '2.0' | '3.0'; level: number }
+  | { system: 'HSK'; version: '2.0' | '3.0'; level: number | '7-9' }
   | { system: 'unclassified' }
 
 export interface ContentMetadata {
@@ -18,6 +18,12 @@ export interface ContentMetadata {
   reviewStatus?: 'pending' | 'reviewed' | 'rejected'
   origin?: 'source' | 'generated'
   level?: ContentLevel
+  levelAssignment?: {
+    origin: 'generated'
+    reviewStatus: 'pending' | 'reviewed'
+    method: string
+    source: ContentSource
+  }
   topicIds?: string[]
 }
 
@@ -94,10 +100,27 @@ export function validateContentMetadata(
       (language === 'zh' &&
         level.system === 'HSK' &&
         (level.version === '2.0' || level.version === '3.0') &&
-        typeof level.level === 'number' &&
-        Number.isInteger(level.level) &&
-        level.level >= 1 &&
-        level.level <= (level.version === '2.0' ? 6 : 9))
+        ((level.version === '3.0' && level.level === '7-9') ||
+          (typeof level.level === 'number' &&
+            Number.isInteger(level.level) &&
+            level.level >= 1 &&
+            level.level <= (level.version === '2.0' ? 6 : 9))))
     if (!valid) throw new Error('Invalid content level')
+  }
+  if (metadata.levelAssignment !== undefined) {
+    const assignment = metadata.levelAssignment as Record<string, unknown>
+    if (
+      !assignment ||
+      assignment.origin !== 'generated' ||
+      !['pending', 'reviewed'].includes(assignment.reviewStatus as string) ||
+      typeof assignment.method !== 'string' ||
+      !assignment.method.trim()
+    )
+      throw new Error('Invalid generated level assignment')
+    validateContentMetadata(
+      { source: assignment.source },
+      language,
+      topicIds,
+    )
   }
 }

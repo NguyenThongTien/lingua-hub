@@ -1,0 +1,3317 @@
+[
+  {
+    "id": "zh-hsk-grammar-2021-2-01",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "能愿动词"
+    },
+    "explanation": {
+      "zh": "能愿动词"
+    },
+    "examples": [
+      {
+        "text": "他可能出去了。"
+      },
+      {
+        "text": "我今天不可能写完这么多作业。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-02",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "能愿动词(该/应该)",
+      "en": "Modal verbs (该 / 应该)"
+    },
+    "explanation": {
+      "zh": "能愿动词：该、应该",
+      "en": "Modal verbs (该 / 应该)"
+    },
+    "examples": [
+      {
+        "text": "孩子长大了，应该照顾自己。",
+        "translation": {
+          "en": "The child has grown up and should take care of himself."
+        }
+      },
+      {
+        "text": "时间不早了，我该走了。",
+        "translation": {
+          "en": "It's late; I should go."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0034",
+      "zh-hsk-example-hsk2-0365"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-03",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "能愿动词(愿意)",
+      "en": "Modal verbs (愿意)"
+    },
+    "explanation": {
+      "zh": "能愿动词：愿意",
+      "en": "Modal verbs (愿意)"
+    },
+    "examples": [
+      {
+        "text": "少数人不愿意去。",
+        "translation": {
+          "en": "A few people are unwilling to go."
+        }
+      },
+      {
+        "text": "虽然很难，但是我愿意试试。",
+        "translation": {
+          "en": "Though hard, I'm willing to try."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0054",
+      "zh-hsk-example-hsk2-0289"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-04",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "动词重叠(AA/A一A/A了…)"
+    },
+    "explanation": {
+      "zh": "动词重叠：AA、A一A、A了A、ABAB"
+    },
+    "examples": [
+      {
+        "text": "我能用用你的手机吗？"
+      },
+      {
+        "text": "你想一想这个字的意思。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-05",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "疑问代词(多久/为什么/怎么…)",
+      "en": "Interrogative pronouns (多久 / 为什么 / 怎么样 / …)"
+    },
+    "explanation": {
+      "zh": "疑问代词：多久、为什么、怎么样、怎样",
+      "en": "Interrogative pronouns (多久 / 为什么 / 怎么样 / 怎样)"
+    },
+    "examples": [
+      {
+        "text": "你觉得这个电影怎样？",
+        "translation": {
+          "en": "What do you think of this movie?"
+        }
+      },
+      {
+        "text": "你学中文多久了？",
+        "translation": {
+          "en": "How long have you been learning Chinese?"
+        }
+      },
+      {
+        "text": "你最近怎么样？",
+        "translation": {
+          "en": "How have you been lately?"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0411",
+      "zh-hsk-example-hsk2-0419",
+      "zh-hsk-example-hsk2-0475"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-06",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "人称代词(别人/大家/它/它…)",
+      "en": "Personal pronouns (别人 / 大家 / 它 / …)"
+    },
+    "explanation": {
+      "zh": "人称代词：别人、大家、它、它们、咱、咱们、自己",
+      "en": "Personal pronouns (别人 / 大家 / 它 / 它们 / 咱 / 咱们 / 自己)"
+    },
+    "examples": [
+      {
+        "text": "欢迎大家来我们学校！",
+        "translation": {
+          "en": "Welcome everyone to our school!"
+        }
+      },
+      {
+        "text": "大家好，我来介绍一下自己。",
+        "translation": {
+          "en": "Hello everyone, let me introduce myself."
+        }
+      },
+      {
+        "text": "请大家安静，先听我讲。",
+        "translation": {
+          "en": "Please be quiet everyone, listen to me first."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0001",
+      "zh-hsk-example-hsk2-0007",
+      "zh-hsk-example-hsk2-0008"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-07",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "指示代词(那么/那样/这么/…)",
+      "en": "Demonstrative pronouns (那么 / 那样 / 这么 / …)"
+    },
+    "explanation": {
+      "zh": "指示代词：那么、那样、这么、这样",
+      "en": "Demonstrative pronouns (那么 / 那样 / 这么 / 这样)"
+    },
+    "examples": [
+      {
+        "text": "你的脸怎么这么红？",
+        "translation": {
+          "en": "Why is your face so red?"
+        }
+      },
+      {
+        "text": "这样做坏处很多。",
+        "translation": {
+          "en": "Doing it this way has many downsides."
+        }
+      },
+      {
+        "text": "这样做的目的是什么？",
+        "translation": {
+          "en": "What is the purpose of doing this?"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0247",
+      "zh-hsk-example-hsk2-0304",
+      "zh-hsk-example-hsk2-0343"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-08",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "形容词重叠(AA/AABB)"
+    },
+    "explanation": {
+      "zh": "形容词重叠：AA、AABB"
+    },
+    "examples": [
+      {
+        "text": "那个女孩儿高高的个子，大大的眼睛，非常漂亮。"
+      },
+      {
+        "text": "这个房间干干净净的。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-09",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "千、万、亿",
+      "en": "Large numbers: 千 / 万 / 亿"
+    },
+    "explanation": {
+      "zh": "千、万、亿",
+      "en": "Large numbers: 千 / 万 / 亿"
+    },
+    "examples": [
+      {
+        "text": "我们学校有一万名学生。",
+        "translation": {
+          "en": "Our school has ten thousand students."
+        }
+      },
+      {
+        "text": "中国有十四亿人口。",
+        "translation": {
+          "en": "China has 1.4 billion people."
+        }
+      },
+      {
+        "text": "一千块钱不少了。",
+        "translation": {
+          "en": "One thousand yuan is quite a lot."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0044",
+      "zh-hsk-example-hsk2-0045",
+      "zh-hsk-example-hsk2-0495"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-10",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "名量词(层/封/件/条/位)",
+      "en": "Noun classifiers (层 / 封 / 件 / …)"
+    },
+    "explanation": {
+      "zh": "名量词：层、封、件、条、位",
+      "en": "Noun classifiers (层 / 封 / 件 / 条 / 位)"
+    },
+    "examples": [
+      {
+        "text": "她是一位年轻的教师。",
+        "translation": {
+          "en": "She is a young teacher."
+        }
+      },
+      {
+        "text": "他太太是一位画家。",
+        "translation": {
+          "en": "His wife is a painter."
+        }
+      },
+      {
+        "text": "这座楼有二十层。",
+        "translation": {
+          "en": "This building has twenty floors."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0013",
+      "zh-hsk-example-hsk2-0016",
+      "zh-hsk-example-hsk2-0049"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-11",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "动量词(遍/次/场/回/下)",
+      "en": "Action measure words (遍 / 次 / 场 / …)"
+    },
+    "explanation": {
+      "zh": "动量词：遍、次、场、回、下",
+      "en": "Action measure words (遍 / 次 / 场 / 回 / 下)"
+    },
+    "examples": [
+      {
+        "text": "这本书我读了两遍。",
+        "translation": {
+          "en": "I have read this book twice."
+        }
+      },
+      {
+        "text": "药片一天吃三次。",
+        "translation": {
+          "en": "Take the pills three times a day."
+        }
+      },
+      {
+        "text": "他请求老师再讲一遍。",
+        "translation": {
+          "en": "He asked the teacher to explain once more."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0048",
+      "zh-hsk-example-hsk2-0251",
+      "zh-hsk-example-hsk2-0364"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-12",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "时量词(分钟/年/天/周)",
+      "en": "Time measure words (分钟 / 年 / 天 / …)"
+    },
+    "explanation": {
+      "zh": "时量词：分钟、年、天、周",
+      "en": "Time measure words (分钟 / 年 / 天 / 周)"
+    },
+    "examples": [
+      {
+        "text": "下个月是学校二十周年。",
+        "translation": {
+          "en": "Next month is the school's 20th anniversary."
+        }
+      },
+      {
+        "text": "我在读高中二年级。",
+        "translation": {
+          "en": "I am in the second year of high school."
+        }
+      },
+      {
+        "text": "这里交通很方便，坐车十分钟就到。",
+        "translation": {
+          "en": "Transport here is convenient; ten minutes by bus."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0062",
+      "zh-hsk-example-hsk2-0126",
+      "zh-hsk-example-hsk2-0193"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-13",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "程度副词(多/多么/好/更/…)",
+      "en": "Degree adverbs (多 / 多么 / 好 / …)"
+    },
+    "explanation": {
+      "zh": "程度副词：多、多么、好、更、十分、特别、挺、有（一）点儿",
+      "en": "Degree adverbs (多 / 多么 / 好 / 更 / 十分 / 特别 / 挺 / 有（一）点儿)"
+    },
+    "examples": [
+      {
+        "text": "最近我特别忙。",
+        "translation": {
+          "en": "I have been especially busy lately."
+        }
+      },
+      {
+        "text": "他工作十分认真。",
+        "translation": {
+          "en": "He works very conscientiously."
+        }
+      },
+      {
+        "text": "这里交通很方便，坐车十分钟就到。",
+        "translation": {
+          "en": "Transport here is convenient; ten minutes by bus."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0074",
+      "zh-hsk-example-hsk2-0156",
+      "zh-hsk-example-hsk2-0193"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-14",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "范围、协同副词(全/一共/只)",
+      "en": "Scope and coordination adverbs (全 / 一共 / 只)"
+    },
+    "explanation": {
+      "zh": "范围、协同副词：全、一共、只",
+      "en": "Scope and coordination adverbs (全 / 一共 / 只)"
+    },
+    "examples": [
+      {
+        "text": "买一套课本一共一百块。",
+        "translation": {
+          "en": "A set of textbooks costs one hundred yuan in total."
+        }
+      },
+      {
+        "text": "你算一下一共多少钱。",
+        "translation": {
+          "en": "Please calculate the total."
+        }
+      },
+      {
+        "text": "我们的看法完全相同。",
+        "translation": {
+          "en": "Our views are exactly the same."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0053",
+      "zh-hsk-example-hsk2-0123",
+      "zh-hsk-example-hsk2-0383"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-15",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "时间副词(刚/刚刚/还/忽然…)",
+      "en": "Time adverbs (刚 / 刚刚 / 还 / …)"
+    },
+    "explanation": {
+      "zh": "时间副词：刚、刚刚、还、忽然、一直、已经",
+      "en": "Time adverbs (刚 / 刚刚 / 还 / 忽然 / 一直 / 已经)"
+    },
+    "examples": [
+      {
+        "text": "刚才有人给你打电话。",
+        "translation": {
+          "en": "Someone called you just now."
+        }
+      },
+      {
+        "text": "他忽然站住，好像想起了什么。",
+        "translation": {
+          "en": "He suddenly stopped as if remembering something."
+        }
+      },
+      {
+        "text": "事情已经过去了，别想了。",
+        "translation": {
+          "en": "It's in the past; stop dwelling on it."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0073",
+      "zh-hsk-example-hsk2-0295",
+      "zh-hsk-example-hsk2-0299"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-16",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "频率、重复副词(重新/经常/老/老…)",
+      "en": "Frequency and repetition adverbs (重新 / 经常 / 老 / …)"
+    },
+    "explanation": {
+      "zh": "频率、重复副词：重新、经常、老、老是、又",
+      "en": "Frequency and repetition adverbs (重新 / 经常 / 老 / 老是 / 又)"
+    },
+    "examples": [
+      {
+        "text": "她的头发又黑又长。",
+        "translation": {
+          "en": "Her hair is black and long."
+        }
+      },
+      {
+        "text": "晚上的月亮又大又亮。",
+        "translation": {
+          "en": "The moon tonight is big and bright."
+        }
+      },
+      {
+        "text": "他又来晚了。",
+        "translation": {
+          "en": "He is late again."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0245",
+      "zh-hsk-example-hsk2-0310",
+      "zh-hsk-example-hsk2-0356"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-17",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "关联副词(就)",
+      "en": "Linking adverbs (就)"
+    },
+    "explanation": {
+      "zh": "关联副词：就",
+      "en": "Linking adverbs (就)"
+    },
+    "examples": [
+      {
+        "text": "我早晨六点就起床了。",
+        "translation": {
+          "en": "I got up at six in the morning."
+        }
+      },
+      {
+        "text": "心里有话就说出来。",
+        "translation": {
+          "en": "If you have something on your mind, say it."
+        }
+      },
+      {
+        "text": "这里交通很方便，坐车十分钟就到。",
+        "translation": {
+          "en": "Transport here is convenient; ten minutes by bus."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0070",
+      "zh-hsk-example-hsk2-0173",
+      "zh-hsk-example-hsk2-0193"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-18",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "方式副词(故意)",
+      "en": "Adverbs of manner (故意)"
+    },
+    "explanation": {
+      "zh": "方式副词：故意",
+      "en": "Adverbs of manner (故意)"
+    },
+    "examples": [
+      {
+        "text": "他故意不接我的电话。",
+        "translation": {
+          "en": "He deliberately doesn't answer my calls."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0298"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-19",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "情态副词(必须/差不多/好像…)",
+      "en": "Modality adverbs (必须 / 差不多 / 好像 / …)"
+    },
+    "explanation": {
+      "zh": "情态副词：必须、差不多、好像、一定、也许",
+      "en": "Modality adverbs (必须 / 差不多 / 好像 / 一定 / 也许)"
+    },
+    "examples": [
+      {
+        "text": "我们必须在周末以前完成计划。",
+        "translation": {
+          "en": "We must finish the plan before the weekend."
+        }
+      },
+      {
+        "text": "全身都不舒服，也许是生病了。",
+        "translation": {
+          "en": "I feel unwell all over; maybe I'm sick."
+        }
+      },
+      {
+        "text": "他答应的事情一定会做到。",
+        "translation": {
+          "en": "He always does what he promises."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0154",
+      "zh-hsk-example-hsk2-0258",
+      "zh-hsk-example-hsk2-0282"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-20",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "语气副词(才/都/就/正好)",
+      "en": "Attitudinal adverbs (才 / 都 / 就 / …)"
+    },
+    "explanation": {
+      "zh": "语气副词：才、都、就、正好",
+      "en": "Attitudinal adverbs (才 / 都 / 就 / 正好)"
+    },
+    "examples": [
+      {
+        "text": "刚才有人给你打电话。",
+        "translation": {
+          "en": "Someone called you just now."
+        }
+      },
+      {
+        "text": "这件衣服大小正好。",
+        "translation": {
+          "en": "This piece of clothing fits just right."
+        }
+      },
+      {
+        "text": "他十点才睡觉。",
+        "translation": {
+          "en": "He doesn't sleep until ten."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0073",
+      "zh-hsk-example-hsk2-0204",
+      "zh-hsk-example-hsk2-0352"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-21",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "当",
+      "en": "当 — when / during"
+    },
+    "explanation": {
+      "zh": "当",
+      "en": "当 — when / during"
+    },
+    "examples": [
+      {
+        "text": "他喜欢科学，想当科学家。",
+        "translation": {
+          "en": "He loves science and wants to be a scientist."
+        }
+      },
+      {
+        "text": "当老师是我的理想。",
+        "translation": {
+          "en": "Being a teacher is my dream."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0276",
+      "zh-hsk-example-hsk2-0440"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-22",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "往",
+      "en": "往 — direction"
+    },
+    "explanation": {
+      "zh": "往",
+      "en": "往 — direction"
+    },
+    "examples": [
+      {
+        "text": "出口在那边，请往前走。",
+        "translation": {
+          "en": "The exit is over there; please go forward."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0165"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-23",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "向",
+      "en": "向 — direction / target"
+    },
+    "explanation": {
+      "zh": "向",
+      "en": "向 — direction / target"
+    },
+    "examples": [
+      {
+        "text": "他家的大门向东南。",
+        "translation": {
+          "en": "Their gate faces southeast."
+        }
+      },
+      {
+        "text": "他向我问路。",
+        "translation": {
+          "en": "He asked me for directions."
+        }
+      },
+      {
+        "text": "这条河很长，向东流。",
+        "translation": {
+          "en": "This river is long and flows east."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0177",
+      "zh-hsk-example-hsk2-0197",
+      "zh-hsk-example-hsk2-0315"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-24",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "从"
+    },
+    "explanation": {
+      "zh": "从"
+    },
+    "examples": [
+      {
+        "text": "你从这儿走，五分钟就到书店了。"
+      },
+      {
+        "text": "这路公交车从我们学校门口过。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-25",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "对",
+      "en": "对 — target / attitude"
+    },
+    "explanation": {
+      "zh": "对",
+      "en": "对 — target / attitude"
+    },
+    "examples": [
+      {
+        "text": "家庭对孩子的影响很大。",
+        "translation": {
+          "en": "Family has a big influence on children."
+        }
+      },
+      {
+        "text": "我对这家店的服务很满意。",
+        "translation": {
+          "en": "I'm satisfied with this shop's service."
+        }
+      },
+      {
+        "text": "多吃鱼对身体有好处。",
+        "translation": {
+          "en": "Eating fish is good for your health."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0037",
+      "zh-hsk-example-hsk2-0211",
+      "zh-hsk-example-hsk2-0231"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-26",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "给",
+      "en": "给 — recipient / beneficiary"
+    },
+    "explanation": {
+      "zh": "给",
+      "en": "给 — recipient / beneficiary"
+    },
+    "examples": [
+      {
+        "text": "一路平安，到了给我打电话。",
+        "translation": {
+          "en": "Safe travels, call me when you arrive."
+        }
+      },
+      {
+        "text": "这个网站是给青少年的。",
+        "translation": {
+          "en": "This website is for teenagers."
+        }
+      },
+      {
+        "text": "老师给家长打了电话。",
+        "translation": {
+          "en": "The teacher called the parents."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0006",
+      "zh-hsk-example-hsk2-0028",
+      "zh-hsk-example-hsk2-0038"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-27",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "离",
+      "en": "离 — distance"
+    },
+    "explanation": {
+      "zh": "离",
+      "en": "离 — distance"
+    },
+    "examples": [
+      {
+        "text": "单位离我家很近。",
+        "translation": {
+          "en": "My workplace is close to home."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0155"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-28",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "为",
+      "en": "为 — purpose / beneficiary"
+    },
+    "explanation": {
+      "zh": "为",
+      "en": "为 — purpose / beneficiary"
+    },
+    "examples": [
+      {
+        "text": "为我们的友好干杯！",
+        "translation": {
+          "en": "A toast to our friendship!"
+        }
+      },
+      {
+        "text": "我以为你不来了。",
+        "translation": {
+          "en": "I thought you weren't coming."
+        }
+      },
+      {
+        "text": "我认为他说得对。",
+        "translation": {
+          "en": "I think he is right."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0223",
+      "zh-hsk-example-hsk2-0284",
+      "zh-hsk-example-hsk2-0285"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-29",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "连接词或短语(或/或者)",
+      "en": "Conjunctions and linking phrases (或 / 或者)"
+    },
+    "explanation": {
+      "zh": "连接词或短语：或、或者",
+      "en": "Conjunctions and linking phrases (或 / 或者)"
+    },
+    "examples": [
+      {
+        "text": "你可以坐地铁，或者坐公交车。",
+        "translation": {
+          "en": "You can take the subway or the bus."
+        }
+      },
+      {
+        "text": "或早或晚，他都会知道。",
+        "translation": {
+          "en": "Sooner or later, he will know."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0293",
+      "zh-hsk-example-hsk2-0531"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-30",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "连接分句或句子(不过/但/但是/而…)"
+    },
+    "explanation": {
+      "zh": "连接分句或句子：不过、但、但是、而且、那、如果、虽然、只要"
+    },
+    "examples": [
+      {
+        "text": "现在已经是冬天了，但北京还不太冷。"
+      },
+      {
+        "text": "你不去，那我就一个人去。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-31",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "结构助词(得)",
+      "en": "Structural particles (得)"
+    },
+    "explanation": {
+      "zh": "结构助词：得",
+      "en": "Structural particles (得)"
+    },
+    "examples": [
+      {
+        "text": "他普通话说得很流利。",
+        "translation": {
+          "en": "He speaks Mandarin fluently."
+        }
+      },
+      {
+        "text": "车开得太快，太可怕了。",
+        "translation": {
+          "en": "The car goes too fast; it's scary."
+        }
+      },
+      {
+        "text": "风吹得很大。",
+        "translation": {
+          "en": "The wind is blowing hard."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0130",
+      "zh-hsk-example-hsk2-0200",
+      "zh-hsk-example-hsk2-0239"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-32",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "动态助词(过)",
+      "en": "Aspect particles (过)"
+    },
+    "explanation": {
+      "zh": "动态助词：过",
+      "en": "Aspect particles (过)"
+    },
+    "examples": [
+      {
+        "text": "这个明星的影片我都看过。",
+        "translation": {
+          "en": "I've seen all this star's films."
+        }
+      },
+      {
+        "text": "我见过这个人。",
+        "translation": {
+          "en": "I have seen this person before."
+        }
+      },
+      {
+        "text": "我早就听说过你。",
+        "translation": {
+          "en": "I heard about you long ago."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0270",
+      "zh-hsk-example-hsk2-0397",
+      "zh-hsk-example-hsk2-0407"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-33",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "动态助词(着)",
+      "en": "Aspect particles (着)"
+    },
+    "explanation": {
+      "zh": "动态助词：着",
+      "en": "Aspect particles (着)"
+    },
+    "examples": [
+      {
+        "text": "他拉着我的手过马路。",
+        "translation": {
+          "en": "He held my hand crossing the road."
+        }
+      },
+      {
+        "text": "别靠墙站着。",
+        "translation": {
+          "en": "Don't lean against the wall."
+        }
+      },
+      {
+        "text": "接着，我们讨论第二个问题。",
+        "translation": {
+          "en": "Next, we discuss the second question."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0098",
+      "zh-hsk-example-hsk2-0099",
+      "zh-hsk-example-hsk2-0532"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-34",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "语气助词(啊/吧/的)",
+      "en": "Sentence-final particles (啊 / 吧 / 的)"
+    },
+    "explanation": {
+      "zh": "语气助词：啊、吧、的",
+      "en": "Sentence-final particles (啊 / 吧 / 的)"
+    },
+    "examples": [
+      {
+        "text": "原来是你啊！",
+        "translation": {
+          "en": "So it's you!"
+        }
+      },
+      {
+        "text": "多么可爱的孩子啊！",
+        "translation": {
+          "en": "What a cute child!"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0296",
+      "zh-hsk-example-hsk2-0308"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-35",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "其他助词(的话/等)"
+    },
+    "explanation": {
+      "zh": "其他助词：的话、等"
+    },
+    "examples": [
+      {
+        "text": "你要来的话，就给我打个电话，我去接你。"
+      },
+      {
+        "text": "我去超市买了很多东西，有酒、水果、牛奶等。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-36",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "喂",
+      "en": "喂 — getting someone's attention"
+    },
+    "explanation": {
+      "zh": "喂",
+      "en": "喂 — getting someone's attention"
+    },
+    "examples": [
+      {
+        "text": "喂，你好，请问是哪位？",
+        "translation": {
+          "en": "Hello, may I ask who is calling?"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0009"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-42",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "不一会儿",
+      "en": "不一会儿 — after a short while"
+    },
+    "explanation": {
+      "zh": "不一会儿",
+      "en": "不一会儿 — after a short while"
+    },
+    "examples": [
+      {
+        "text": "不一会儿，他就回来了。",
+        "translation": {
+          "en": "He came back after a little while."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0518"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-43",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "什么的"
+    },
+    "explanation": {
+      "zh": "什么的"
+    },
+    "examples": [
+      {
+        "text": "考试前多做点儿练习什么的。"
+      },
+      {
+        "text": "我去超市买了一些水果、面包什么的。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-44",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "越来越",
+      "en": "越来越 — increasingly"
+    },
+    "explanation": {
+      "zh": "越来越",
+      "en": "越来越 — increasingly"
+    },
+    "examples": [
+      {
+        "text": "我们的球队越来越好。",
+        "translation": {
+          "en": "Our team is getting better and better."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0263"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-45",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "还是⋯⋯吧"
+    },
+    "explanation": {
+      "zh": "还是⋯⋯吧"
+    },
+    "examples": [
+      {
+        "text": "打车太贵了，你还是坐地铁吧。"
+      },
+      {
+        "text": "外边下雨了，我们还是在房间看电视吧。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-46",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "又⋯⋯又⋯⋯",
+      "en": "Both … and …: 又…又…"
+    },
+    "explanation": {
+      "zh": "又⋯⋯又⋯⋯",
+      "en": "Both … and …: 又…又…"
+    },
+    "examples": [
+      {
+        "text": "她的头发又黑又长。",
+        "translation": {
+          "en": "Her hair is black and long."
+        }
+      },
+      {
+        "text": "晚上的月亮又大又亮。",
+        "translation": {
+          "en": "The moon tonight is big and bright."
+        }
+      },
+      {
+        "text": "这条道路又长又平。",
+        "translation": {
+          "en": "This road is long and flat."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0245",
+      "zh-hsk-example-hsk2-0310",
+      "zh-hsk-example-hsk2-0512"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-47",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "（在）⋯⋯以前/以后/前/后",
+      "en": "Before / after …: （在）…以前 / 以后 / 前 / 后"
+    },
+    "explanation": {
+      "zh": "（在）⋯⋯以前/以后/前/后",
+      "en": "Before / after …: （在）…以前 / 以后 / 前 / 后"
+    },
+    "examples": [
+      {
+        "text": "爸爸的收入比以前高了。",
+        "translation": {
+          "en": "Dad's income is higher than before."
+        }
+      },
+      {
+        "text": "出门以前，别忘了关灯。",
+        "translation": {
+          "en": "Before going out, don't forget to turn off the light."
+        }
+      },
+      {
+        "text": "我们必须在周末以前完成计划。",
+        "translation": {
+          "en": "We must finish the plan before the weekend."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0033",
+      "zh-hsk-example-hsk2-0090",
+      "zh-hsk-example-hsk2-0154"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-48",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "名词、代词、数词或数量短语…"
+    },
+    "explanation": {
+      "zh": "名词、代词、数词或数量短语、名词性短语作谓语"
+    },
+    "examples": [
+      {
+        "text": "今天晴天。"
+      },
+      {
+        "text": "明天星期五。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-49",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "结果补语1(动词+错/懂/干净…)",
+      "en": "Result complements (1)"
+    },
+    "explanation": {
+      "zh": "结果补语1：动词+错/懂/干净/好/会/清楚/完",
+      "en": "Result complements (1): Verb + 错 / 懂 / 干净 / 好 / 会 / 清楚 / 完"
+    },
+    "examples": [
+      {
+        "text": "饭吃完了，碗我来洗。",
+        "translation": {
+          "en": "The meal is finished; I'll wash the dishes."
+        }
+      },
+      {
+        "text": "作业写完了交给老师。",
+        "translation": {
+          "en": "Hand in your homework when finished."
+        }
+      },
+      {
+        "text": "请说清楚一点儿。",
+        "translation": {
+          "en": "Please speak more clearly."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0114",
+      "zh-hsk-example-hsk2-0135",
+      "zh-hsk-example-hsk2-0474"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-50",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "趋向补语1",
+      "en": "Directional complements (1)"
+    },
+    "explanation": {
+      "zh": "趋向补语1",
+      "en": "Directional complements (1)"
+    },
+    "examples": [
+      {
+        "text": "一路顺风，早点儿回来！",
+        "translation": {
+          "en": "Have a good trip, come back soon!"
+        }
+      },
+      {
+        "text": "他喊我过去帮忙。",
+        "translation": {
+          "en": "He called me over to help."
+        }
+      },
+      {
+        "text": "请排好队，从入口进去。",
+        "translation": {
+          "en": "Please line up and enter through the entrance."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0005",
+      "zh-hsk-example-hsk2-0095",
+      "zh-hsk-example-hsk2-0109"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-51",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "状态补语1(动词+得+形容词性…)"
+    },
+    "explanation": {
+      "zh": "状态补语1：动词+得+形容词性词语"
+    },
+    "examples": [
+      {
+        "text": "她跑得很快。"
+      },
+      {
+        "text": "我们玩儿得很高兴。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-52",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "数量补语1(动词+动量补语)"
+    },
+    "explanation": {
+      "zh": "数量补语1：动词+动量补语"
+    },
+    "examples": [
+      {
+        "text": "我去过一次。"
+      },
+      {
+        "text": "我们休息一下儿。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-53",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "数量补语2(形容词+数量补语)"
+    },
+    "explanation": {
+      "zh": "数量补语2：形容词+数量补语"
+    },
+    "examples": [
+      {
+        "text": "我比弟弟大两岁。"
+      },
+      {
+        "text": "昨天很热，今天凉快一点儿。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-54",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "主谓句3(名词谓语句)"
+    },
+    "explanation": {
+      "zh": "主谓句3：名词谓语句"
+    },
+    "examples": [
+      {
+        "text": "明天阴天。"
+      },
+      {
+        "text": "他中国人。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-55",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "“有”字句2"
+    },
+    "explanation": {
+      "zh": "“有”字句2"
+    },
+    "examples": [
+      {
+        "text": "他有一米八高。"
+      },
+      {
+        "text": "他有三十多岁。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-56",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "存现句1(表示存在)"
+    },
+    "explanation": {
+      "zh": "存现句1：表示存在"
+    },
+    "examples": [
+      {
+        "text": "桌子上放着一本词典。"
+      },
+      {
+        "text": "教室前边站着一位老师。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-57",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "连动句1(表示前后动作先后发生)"
+    },
+    "explanation": {
+      "zh": "连动句1：表示前后动作先后发生"
+    },
+    "examples": [
+      {
+        "text": "他开门出去了。"
+      },
+      {
+        "text": "我们吃完饭去图书馆吧。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-58",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "比较句2"
+    },
+    "explanation": {
+      "zh": "比较句2"
+    },
+    "examples": [
+      {
+        "text": "姐姐比我大两岁。"
+      },
+      {
+        "text": "房间外边比里边凉快一些。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-59",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "比较句3"
+    },
+    "explanation": {
+      "zh": "比较句3"
+    },
+    "examples": [
+      {
+        "text": "我的爱好跟姐姐一样。"
+      },
+      {
+        "text": "他的想法跟我相同。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-60",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "“是⋯⋯的”句1(强调时间/地点/方…)"
+    },
+    "explanation": {
+      "zh": "“是⋯⋯的”句1：强调时间、地点、方式、动作者"
+    },
+    "examples": [
+      {
+        "text": "我是昨天到北京的。"
+      },
+      {
+        "text": "他是在网上买的手机。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-61",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "双宾语句"
+    },
+    "explanation": {
+      "zh": "双宾语句"
+    },
+    "examples": [
+      {
+        "text": "（1）主语+动词+宾语1+宾语？"
+      },
+      {
+        "text": "我给妹妹一本书。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-62",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "承接复句",
+      "en": "Sequential complex sentences"
+    },
+    "explanation": {
+      "zh": "承接复句",
+      "en": "Sequential complex sentences"
+    },
+    "examples": [
+      {
+        "text": "我先洗澡，然后睡觉。",
+        "translation": {
+          "en": "I shower first, then sleep."
+        }
+      },
+      {
+        "text": "先吃饭，然后再讨论。",
+        "translation": {
+          "en": "Eat first, then discuss."
+        }
+      },
+      {
+        "text": "接着，我们讨论第二个问题。",
+        "translation": {
+          "en": "Next, we discuss the second question."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0088",
+      "zh-hsk-example-hsk2-0294",
+      "zh-hsk-example-hsk2-0532"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-63",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "递进复句",
+      "en": "Additive complex sentences"
+    },
+    "explanation": {
+      "zh": "递进复句",
+      "en": "Additive complex sentences: one clause adds to or intensifies another."
+    },
+    "examples": [
+      {
+        "text": "他不但会英语，而且说得很流利。",
+        "translation": {
+          "en": "He not only knows English but speaks it fluently."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0292"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-64",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "选择复句"
+    },
+    "explanation": {
+      "zh": "选择复句"
+    },
+    "examples": [
+      {
+        "text": "这次旅行你坐火车，坐飞机？"
+      },
+      {
+        "text": "我们星期六去，星期天去？"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-65",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "转折复句",
+      "en": "Contrastive complex sentences"
+    },
+    "explanation": {
+      "zh": "转折复句",
+      "en": "Contrastive complex sentences"
+    },
+    "examples": [
+      {
+        "text": "虽然很难，但是我愿意试试。",
+        "translation": {
+          "en": "Though hard, I'm willing to try."
+        }
+      },
+      {
+        "text": "不过，我还是想试试。",
+        "translation": {
+          "en": "Still, I want to give it a try."
+        }
+      },
+      {
+        "text": "可是他不听。",
+        "translation": {
+          "en": "But he wouldn't listen."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0289",
+      "zh-hsk-example-hsk2-0524",
+      "zh-hsk-example-hsk2-0525"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-66",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "假设复句",
+      "en": "Hypothetical complex sentences"
+    },
+    "explanation": {
+      "zh": "假设复句",
+      "en": "Hypothetical complex sentences"
+    },
+    "examples": [
+      {
+        "text": "如果你有时间的话，来我家玩儿吧。",
+        "translation": {
+          "en": "If you have time, come to my place."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0290"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-67",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "条件复句(只要⋯⋯，就⋯⋯)",
+      "en": "Conditional sentences (只要⋯⋯，就⋯⋯)"
+    },
+    "explanation": {
+      "zh": "条件复句：只要⋯⋯，就⋯⋯",
+      "en": "Conditional sentences (只要⋯⋯，就⋯⋯)"
+    },
+    "examples": [
+      {
+        "text": "只要努力，就能实现理想。",
+        "translation": {
+          "en": "With effort, dreams can come true."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0287"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-68",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "因果复句",
+      "en": "Cause-and-effect complex sentences"
+    },
+    "explanation": {
+      "zh": "因果复句",
+      "en": "Cause-and-effect complex sentences"
+    },
+    "examples": [
+      {
+        "text": "因为下雨，所以活动停了。",
+        "translation": {
+          "en": "The activity stopped because of rain."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0291"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-69",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "紧缩复句(一⋯⋯就⋯⋯)"
+    },
+    "explanation": {
+      "zh": "紧缩复句：一⋯⋯就⋯⋯"
+    },
+    "examples": [
+      {
+        "text": "他一起床就去洗脸。"
+      },
+      {
+        "text": "我一喝酒就脸红。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-70",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "持续态(动词+着)"
+    },
+    "explanation": {
+      "zh": "持续态：动词+着"
+    },
+    "examples": [
+      {
+        "text": "灯一直亮着。/灯没亮着。"
+      },
+      {
+        "text": "电脑开着。/电脑没开着。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-71",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "经历态(用动态助词“过”表示)"
+    },
+    "explanation": {
+      "zh": "经历态：用动态助词“过”表示"
+    },
+    "examples": [
+      {
+        "text": "他学过中文。/他没学过中文。"
+      },
+      {
+        "text": "我吃过饺子。/我没吃过饺子。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-74",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "用“就”表示强调"
+    },
+    "explanation": {
+      "zh": "用“就”表示强调"
+    },
+    "examples": [
+      {
+        "text": "教学楼就在前边。"
+      },
+      {
+        "text": "你看，这就是我们上课的教室。"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-75",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "用“好吗、可以吗、行吗、怎…",
+      "en": "Questions with 好吗 / 可以吗 / …"
+    },
+    "explanation": {
+      "zh": "用“好吗、可以吗、行吗、怎么样”提问",
+      "en": "Questions with 好吗 / 可以吗 / 行吗 / 怎么样"
+    },
+    "examples": [
+      {
+        "text": "你最近怎么样？",
+        "translation": {
+          "en": "How have you been lately?"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0475"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-76",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "用 \"什么时候、什么样、为…"
+    },
+    "explanation": {
+      "zh": "用 \"什么时候、什么样、为什么、怎么样、怎样”提问"
+    },
+    "examples": [
+      {
+        "text": "你们什么时候见面？"
+      },
+      {
+        "text": "你喜欢什么样的朋友？"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-77",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "用“呢”构成的省略式疑问句…",
+      "en": "Elliptical questions with 呢"
+    },
+    "explanation": {
+      "zh": "用“呢”构成的省略式疑问句“代词/名词+呢？”提问",
+      "en": "Elliptical questions: Pronoun / Noun + 呢？"
+    },
+    "examples": [
+      {
+        "text": "我想买球鞋，你呢？",
+        "translation": {
+          "en": "I want to buy sneakers, and you?"
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0203"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-78",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "用“是不是”提问"
+    },
+    "explanation": {
+      "zh": "用“是不是”提问"
+    },
+    "examples": [
+      {
+        "text": "你要去体育馆打球，是不是？"
+      },
+      {
+        "text": "是不是你拿了我的笔？"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-79",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "用“吧”提问"
+    },
+    "explanation": {
+      "zh": "用“吧”提问"
+    },
+    "examples": [
+      {
+        "text": "您是经理吧？"
+      },
+      {
+        "text": "你以前学过中文吧？"
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-80",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "该⋯⋯了",
+      "en": "Time to …: 该…了"
+    },
+    "explanation": {
+      "zh": "该⋯⋯了",
+      "en": "Time to …: 该…了"
+    },
+    "examples": [
+      {
+        "text": "时间不早了，我该走了。",
+        "translation": {
+          "en": "It's late; I should go."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0365"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-2-81",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "要/快要/就要⋯⋯了",
+      "en": "About to …: 要 / 快要 / 就要…了"
+    },
+    "explanation": {
+      "zh": "要/快要/就要⋯⋯了",
+      "en": "About to …: 要 / 快要 / 就要…了"
+    },
+    "examples": [
+      {
+        "text": "新学期就要到了。",
+        "translation": {
+          "en": "The new semester is coming."
+        }
+      },
+      {
+        "text": "飞机就要起飞了。",
+        "translation": {
+          "en": "The plane is about to take off."
+        }
+      },
+      {
+        "text": "好日子就要来了。",
+        "translation": {
+          "en": "Good days are coming."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0125",
+      "zh-hsk-example-hsk2-0187",
+      "zh-hsk-example-hsk2-0305"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-hsk-grammar-2021-x-yibian",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-2",
+    "title": {
+      "zh": "一边…一边",
+      "en": "Simultaneous actions: 一边…一边…"
+    },
+    "explanation": {
+      "zh": "一边…一边…（动作同时进行）",
+      "en": "Simultaneous actions: 一边…一边…"
+    },
+    "examples": [
+      {
+        "text": "他一边听音乐，一边干活儿。",
+        "translation": {
+          "en": "He works while listening to music."
+        }
+      }
+    ],
+    "phraseIds": [
+      "zh-hsk-example-hsk2-0091"
+    ],
+    "metadata": {
+      "source": {
+        "name": "HSK Sentences Audio",
+        "url": "https://github.com/no7z/hsk-sentences-audio",
+        "version": "GF0025-2021; downloaded 2026-12-30",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "HSK Sentences Audio contributors, https://github.com/no7z/hsk-sentences-audio; dataset CC BY-SA 4.0; CC-CEDICT contributors; modified."
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  }
+]

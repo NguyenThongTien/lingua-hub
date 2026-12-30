@@ -1,0 +1,24 @@
+{
+  "name": "LexiCore-5000",
+  "url": "https://github.com/X-Trivle/LexiCore",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "attribution": "LexiCore maintainers, LexiCore-5000, https://github.com/X-Trivle/LexiCore; CC BY 4.0",
+  "method": "Estimated phrase level from the CEFR level assigned to the ColloCaid base lemma. evaluate and summarise are B2 fallback estimates because they are absent from this A1-C1 wordlist. Phrase-level assignments are pending review.",
+  "levels": {
+    "individual": "B1",
+    "example": "A1",
+    "debate": "A2",
+    "access": "B1",
+    "code": "A1",
+    "accept": "A2",
+    "complex": "B1",
+    "relevant": "B2",
+    "evaluate": "B2",
+    "critical": "B1",
+    "correspond": "B2",
+    "summarise": "B2",
+    "valid": "B2",
+    "objective": "B2"
+  }
+}

@@ -12,7 +12,11 @@ import { getVocabulary } from '../src/features/vocabulary/catalog.ts'
 test('each legacy topic produces localized choice and typed exercises linked to vocabulary', () => {
   for (const language of ['en', 'zh'] as const) {
     for (const topic of getTopics(language).filter(
-      (item) => item.level !== 'UNCLASSIFIED',
+      (item) =>
+        item.level !== 'UNCLASSIFIED' &&
+        !item.id.startsWith('zh-hsk30-2025-') &&
+        !item.id.startsWith('zh-hsk2021-') &&
+        !item.id.startsWith('en-grammar-'),
     )) {
       const words = getVocabulary(language, topic.id)
       for (const locale of ['vi', 'en', 'zh'] as const) {

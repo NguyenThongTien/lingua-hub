@@ -11,7 +11,11 @@ test('every legacy topic has vocabulary for its own language and complete transl
   for (const language of ['en', 'zh'] as const) {
     const ids = new Set<string>()
     for (const topic of getTopics(language).filter(
-      (item) => item.level !== 'UNCLASSIFIED',
+      (item) =>
+        item.level !== 'UNCLASSIFIED' &&
+        !item.id.startsWith('zh-hsk30-2025-') &&
+        !item.id.startsWith('zh-hsk2021-') &&
+        !item.id.startsWith('en-grammar-'),
     )) {
       const words = getVocabulary(language, topic.id)
       assert.ok(words.length > 0)

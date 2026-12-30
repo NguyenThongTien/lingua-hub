@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "en-englishcue-grammar-9549b74d356c94adde33",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Adverbial placement for rhythm and emphasis"
+    },
+    "explanation": {
+      "en": "Adverbs of place, time and focus"
+    },
+    "examples": [
+      {
+        "text": "She speaks Japanese fluently.",
+        "incorrect": "She speaks fluently Japanese.",
+        "explanation": "Verb + object together."
+      },
+      {
+        "text": "He sang beautifully at the party last night.",
+        "incorrect": "He last night at the party sang beautifully.",
+        "explanation": "Manner → place → time at the end."
+      },
+      {
+        "text": "Suddenly, the phone rang. Seconds later, the lights went out.",
+        "incorrect": "Suddenly the phone rang, and suddenly the lights went out, and suddenly…",
+        "explanation": "Vary adverbials."
+      },
+      {
+        "text": "After twelve hours of tense talks in Geneva, the two governments reached an agreement.",
+        "incorrect": "The agreement was reached after twelve hours of tense talks between both governments in Geneva.",
+        "explanation": "Balance."
+      },
+      {
+        "text": "I have always hated mornings.",
+        "incorrect": "I always have hated mornings.",
+        "explanation": "Mid position after the first auxiliary."
+      },
+      {
+        "text": "Slowly, the door opened.",
+        "incorrect": "Slowly the door opened (in fiction, for effect).",
+        "explanation": "Comma helps the pause."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/adverbial-placement-rhythm",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-f14cfe7489045214c540",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Agreement edge cases: the team is / are, none of, neither… nor"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "The quality of the products is excellent.",
+        "incorrect": "The quality of the products are excellent.",
+        "explanation": "Head noun: quality."
+      },
+      {
+        "text": "A number of students have complained.",
+        "incorrect": "A number of students has complained.",
+        "explanation": "A number of = several: plural."
+      },
+      {
+        "text": "Neither the manager nor the employees were informed.",
+        "incorrect": "Neither the manager nor the employees was informed.",
+        "explanation": "Proximity."
+      },
+      {
+        "text": "The team is happy with its result. / The team are happy with their result.",
+        "incorrect": "The team is happy with their result. (formal, consistent)",
+        "explanation": "Consistency."
+      },
+      {
+        "text": "Ten years is a long time.",
+        "incorrect": "Ten years are a long time.",
+        "explanation": "Amount as a unit."
+      },
+      {
+        "text": "Physics is my favourite subject.",
+        "incorrect": "Physics are my favourite subject.",
+        "explanation": "Subjects: singular."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/agreement-edge-cases",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-2a3db3f6e83188177154",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Ambiguity: intended, accidental and how to repair it"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "The manager told the employee, “You will be promoted.”",
+        "incorrect": "The manager told the employee that he would be promoted.",
+        "explanation": "Unclear he."
+      },
+      {
+        "text": "We need more teachers with experience. / We need teachers who are more experienced.",
+        "incorrect": "We need more experienced teachers.",
+        "explanation": "More + adjective or more + noun?"
+      },
+      {
+        "text": "None of the trains stopped at Leeds. / Not all of the trains stopped at Leeds.",
+        "incorrect": "All the trains didn’t stop at Leeds.",
+        "explanation": "Scope of not."
+      },
+      {
+        "text": "Going to visit relatives can be boring. / Relatives who visit can be boring.",
+        "incorrect": "Visiting relatives can be boring.",
+        "explanation": "-ing ambiguity."
+      },
+      {
+        "text": "I eat fish only on Fridays. / On Fridays I eat only fish.",
+        "incorrect": "I only eat fish on Fridays.",
+        "explanation": "Scope of only."
+      },
+      {
+        "text": "The police shot the man who was holding a knife.",
+        "incorrect": "The police shot the man with the knife.",
+        "explanation": "Attachment."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/ambiguity",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-232b51b8c78a0f755cbb",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "American and British grammar: gotten, have got, the team are"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Gotten is standard American English.",
+        "incorrect": "“Gotten” is incorrect English.",
+        "explanation": "Variety, not error."
+      },
+      {
+        "text": "Have you got a pen? (BrE) / Do you have a pen? (both)",
+        "incorrect": "Do you have got a pen?",
+        "explanation": "Never mix do + have got."
+      },
+      {
+        "text": "I suggest that he go. (AmE) / he goes / he should go (BrE)",
+        "incorrect": "I suggest that he goes. (marked wrong in an American text)",
+        "explanation": "Both are acceptable in their variety."
+      },
+      {
+        "text": "He needn’t come. / He doesn’t need to come.",
+        "incorrect": "He needn’t to come.",
+        "explanation": "needn’t + base form."
+      },
+      {
+        "text": "Keep one variety: See you at the weekend; Monday to Friday I’m busy.",
+        "incorrect": "See you at the weekend, Monday through Friday I’m busy, y’all.",
+        "explanation": "Avoid mixing in one text."
+      },
+      {
+        "text": "The family are is typically British; AmE prefers The family is.",
+        "incorrect": "The family are (only American).",
+        "explanation": "Know which is which."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/american-british-grammar",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-731288d23435c1e65988",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Articles at the limit: a Picasso, in bed, a good education"
+    },
+    "explanation": {
+      "en": "Articles and determiners"
+    },
+    "examples": [
+      {
+        "text": "Life is too short.",
+        "incorrect": "The life is too short.",
+        "explanation": "General abstract."
+      },
+      {
+        "text": "She has a good knowledge of Italian.",
+        "incorrect": "She has good knowledge of Italian. (with adjective, formal)",
+        "explanation": "a + adj + knowledge."
+      },
+      {
+        "text": "He’s in hospital. (BrE) / in the hospital (AmE)",
+        "incorrect": "He’s in the hospital. (BrE, as a patient)",
+        "explanation": "BrE institution use."
+      },
+      {
+        "text": "They bought a Van Gogh for $50 million.",
+        "incorrect": "They bought Van Gogh for $50 million.",
+        "explanation": "A work by."
+      },
+      {
+        "text": "The poor need more help.",
+        "incorrect": "The poors need more help.",
+        "explanation": "the + adjective (no -s)."
+      },
+      {
+        "text": "I have a cold.",
+        "incorrect": "I have the cold.",
+        "explanation": "a cold."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/articles-style",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-eff1d00aadb45ab0f912",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Clefts across registers: It was not until… that, That’s what…"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "It was not until midnight that he arrived.",
+        "incorrect": "It was until midnight that he arrived.",
+        "explanation": "Not until."
+      },
+      {
+        "text": "That’s what I mean.",
+        "incorrect": "That’s what I mean it.",
+        "explanation": "No extra it."
+      },
+      {
+        "text": "Where we went wrong was the budget.",
+        "incorrect": "Where we went wrong it was the budget.",
+        "explanation": "No it."
+      },
+      {
+        "text": "It is for this reason that we failed. / This is why we failed.",
+        "incorrect": "It is this reason why we failed.",
+        "explanation": "Cleft form."
+      },
+      {
+        "text": "The thing is, I’m tired. / The thing is that I’m tired.",
+        "incorrect": "The thing is is that I’m tired.",
+        "explanation": "Avoid double is in writing."
+      },
+      {
+        "text": "How it works is simple.",
+        "incorrect": "How does it work is simple.",
+        "explanation": "No question order."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/clefts-registers",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-5b9cb4bb33093acb02e3",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Complex subordination: long sentences that stay clear"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Having finished the report, I found that the computer had crashed. / Just after I had finished the report, the computer crashed.",
+        "incorrect": "Having finished the report, the computer crashed.",
+        "explanation": "Dangling modifier."
+      },
+      {
+        "text": "The aims are to reduce costs, improve quality and train staff.",
+        "incorrect": "The aims are to reduce costs, improving quality and the training of staff.",
+        "explanation": "Parallel structure."
+      },
+      {
+        "text": "Given that prices are rising, we should act.",
+        "incorrect": "Given that, prices are rising, we should act.",
+        "explanation": "No comma after given that."
+      },
+      {
+        "text": "The manager was angry because the new team had made mistakes, so she called a meeting.",
+        "incorrect": "The manager who, because the team, which was new, had made mistakes, was angry, called a meeting.",
+        "explanation": "Too much nesting."
+      },
+      {
+        "text": "Once you arrive, call me.",
+        "incorrect": "Once that you arrive, call me.",
+        "explanation": "Once + clause (no that)."
+      },
+      {
+        "text": "Whereas the plan is good, it is expensive. / The plan is good; however, it is expensive.",
+        "incorrect": "Whereas the plan is good. It is expensive.",
+        "explanation": "A subordinate clause is not a sentence."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/complex-subordination",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-2edc077241e27917344d",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Rhetorical and polite conditionals: If you’d like to follow me…"
+    },
+    "explanation": {
+      "en": "Conditionals"
+    },
+    "examples": [
+      {
+        "text": "If you’d like to follow me, please.",
+        "incorrect": "If you will like to follow me, please.",
+        "explanation": "Would like."
+      },
+      {
+        "text": "If you’re hungry, there are sandwiches in the kitchen.",
+        "incorrect": "If you’re hungry, there will be sandwiches in the kitchen.",
+        "explanation": "Speech act: present fact."
+      },
+      {
+        "text": "It’s not better. If anything, it’s worse.",
+        "incorrect": "It’s not better. If something, it’s worse.",
+        "explanation": "Fixed phrase."
+      },
+      {
+        "text": "If I may say so, your idea is brilliant.",
+        "incorrect": "If I can say so, your idea is brilliant. (formal)",
+        "explanation": "Formal: may."
+      },
+      {
+        "text": "He rarely, if ever, calls.",
+        "incorrect": "He rarely, if never, calls.",
+        "explanation": "If ever."
+      },
+      {
+        "text": "If you don’t mind my / me asking, how old are you?",
+        "incorrect": "If you don’t mind me ask, how old are you?",
+        "explanation": "Mind + -ing."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/conditionals-rhetorical",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-bebb2cadd62a6d3ff49f",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Ellipsis and fragments: elegant omission, deliberate effect"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Many people left early because the music was bad.",
+        "incorrect": "Many people left early. Because the music was bad. (essay)",
+        "explanation": "Fragment in formal writing."
+      },
+      {
+        "text": "“I’d love to.”",
+        "incorrect": "“Will you come?” “I’d love.”",
+        "explanation": "Keep to."
+      },
+      {
+        "text": "I would help you if I could.",
+        "incorrect": "I would help you if I could help.",
+        "explanation": "Repetition: use ellipsis."
+      },
+      {
+        "text": "She speaks French, and so do Tom and I.",
+        "incorrect": "She speaks French and I speak French too and Tom speaks French.",
+        "explanation": "Too repetitive."
+      },
+      {
+        "text": "He is older than me / than I am.",
+        "incorrect": "He is older than me am.",
+        "explanation": "Choose one."
+      },
+      {
+        "text": "Dear Sir, I have received your letter and will reply soon.",
+        "incorrect": "Dear Sir, received your letter. Will reply soon.",
+        "explanation": "Note style is too informal for a formal letter."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/ellipsis-fragments",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-31bbc062918f87599147",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Evidentiality: apparently, reportedly, so-called, rumour has it"
+    },
+    "explanation": {
+      "en": "Reported speech"
+    },
+    "examples": [
+      {
+        "text": "In my opinion, the plan is bad.",
+        "incorrect": "According to me, the plan is bad.",
+        "explanation": "According to = other sources."
+      },
+      {
+        "text": "Rumour has it that he’s rich.",
+        "incorrect": "Rumours have it that he’s rich.",
+        "explanation": "Fixed phrase."
+      },
+      {
+        "text": "The so-called experts disagree.",
+        "incorrect": "The so called experts disagree.",
+        "explanation": "Hyphen before a noun."
+      },
+      {
+        "text": "He reportedly / apparently won the lottery.",
+        "incorrect": "He allegedly won the lottery. (good news, no accusation)",
+        "explanation": "Allegedly is for accusations."
+      },
+      {
+        "text": "According to the police, … / The police said that…",
+        "incorrect": "According to the police said, …",
+        "explanation": "Not both."
+      },
+      {
+        "text": "From what I gather, she’s moving.",
+        "incorrect": "From what I gathered it, she’s moving.",
+        "explanation": "Fixed phrase."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/evidentiality",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-4a012b1cb0254788f569",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Formulaic subjunctive: be that as it may, come what may, suffice it to say"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "Be that as it may, we must continue.",
+        "incorrect": "Be it as it may, we must continue.",
+        "explanation": "Fixed form."
+      },
+      {
+        "text": "Come what may, I’ll be there.",
+        "incorrect": "Come what will, I’ll be there.",
+        "explanation": "Fixed form."
+      },
+      {
+        "text": "Far be it from me to judge.",
+        "incorrect": "Far it be from me to judge.",
+        "explanation": "Word order."
+      },
+      {
+        "text": "If need be, we’ll stay.",
+        "incorrect": "If needs be, we’ll stay. (very formal writing)",
+        "explanation": "Standard formal form."
+      },
+      {
+        "text": "Every customer, be it big or small, is important.",
+        "incorrect": "Every customer, is it big or small, is important.",
+        "explanation": "Be it … or …"
+      },
+      {
+        "text": "Suffice it to say, the meeting was long.",
+        "incorrect": "Suffice it to say, the meeting was long, boring and the room was hot and nobody spoke and… (with every detail)",
+        "explanation": "The formula means you skip the details."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/formulaic-subjunctive",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-5d6424b8b2f8027ffc9b",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Free indirect speech: inside a character’s mind"
+    },
+    "explanation": {
+      "en": "Reported speech"
+    },
+    "examples": [
+      {
+        "text": "She looked at him. She couldn’t trust him. Not now.",
+        "incorrect": "She looked at him. I can’t trust him, she thought now.",
+        "explanation": "Mixed modes: choose direct or free indirect."
+      },
+      {
+        "text": "He stopped. Why was he so stupid?",
+        "incorrect": "He stopped. Why was I so stupid?",
+        "explanation": "Free indirect uses third person."
+      },
+      {
+        "text": "She wondered where her keys were.",
+        "incorrect": "She wondered where are her keys.",
+        "explanation": "Indirect question: statement order."
+      },
+      {
+        "text": "“I’m leaving,” she said.",
+        "incorrect": "“I’m leaving”. she said.",
+        "explanation": "Punctuation."
+      },
+      {
+        "text": "Tomorrow she would tell him.",
+        "incorrect": "Tomorrow she will tell him. (past narrative)",
+        "explanation": "Backshift will → would."
+      },
+      {
+        "text": "He wondered what his father would say. / What would his father say?",
+        "incorrect": "He thought that what would his father say.",
+        "explanation": "Indirect vs free indirect."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/free-indirect-speech",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-e39c924f1581e05888f2",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Idiomatic verb patterns: can’t help laughing, get round to doing"
+    },
+    "explanation": {
+      "en": "Verb patterns and phrasal verbs"
+    },
+    "examples": [
+      {
+        "text": "I couldn’t help smiling. / I couldn’t help but smile.",
+        "incorrect": "I couldn’t help to smile.",
+        "explanation": "Help + -ing / but + base."
+      },
+      {
+        "text": "I object to paying so much.",
+        "incorrect": "I object to pay so much.",
+        "explanation": "To (preposition) + -ing."
+      },
+      {
+        "text": "She spent the weekend studying.",
+        "incorrect": "She spent the weekend to study.",
+        "explanation": "Spend time + -ing."
+      },
+      {
+        "text": "It’s no good crying.",
+        "incorrect": "It’s no good to cry.",
+        "explanation": "No good + -ing."
+      },
+      {
+        "text": "I’d sooner go by train.",
+        "incorrect": "I’d sooner going by train.",
+        "explanation": "Would sooner + base."
+      },
+      {
+        "text": "We went swimming in the lake.",
+        "incorrect": "We went to swim in the lake. (activity)",
+        "explanation": "Go + -ing for activities."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/idiomatic-verb-patterns",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-69a14949bbf6dde0a3c2",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Information structure: given before new, heavy at the end"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "It surprised nobody that the government cancelled the project after spending millions.",
+        "incorrect": "That the government would cancel the project after spending millions surprised nobody.",
+        "explanation": "Heavy subject → extraposition."
+      },
+      {
+        "text": "I explained to them the new rules that the manager had sent us on Monday.",
+        "incorrect": "I explained the new rules that the manager had sent us on Monday to them.",
+        "explanation": "Heavy object last."
+      },
+      {
+        "text": "The treasure was found by a farmer in a field near York.",
+        "incorrect": "A farmer found the treasure. The treasure was in a field. A field near York.",
+        "explanation": "One flowing sentence."
+      },
+      {
+        "text": "Please switch off the lights in the kitchen and the bathroom.",
+        "incorrect": "Please switch the lights in the kitchen and the bathroom off.",
+        "explanation": "Long object after particle."
+      },
+      {
+        "text": "Our new product is popular, especially with young people.",
+        "incorrect": "Our new product is popular. Young people mostly buy our new product.",
+        "explanation": "Avoid repeating; new info at end."
+      },
+      {
+        "text": "A new café has opened. It sells delicious cakes.",
+        "incorrect": "A new café opened. Delicious cakes the café sells.",
+        "explanation": "Given (it) → new."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/information-structure",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-26d6908067ca630104d5",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Inversion for style: as did, than does, nor did, even more surprising was"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "He never lied, nor did he cheat.",
+        "incorrect": "He never lied, nor he cheated.",
+        "explanation": "Invert after nor."
+      },
+      {
+        "text": "“Hello,” she said.",
+        "incorrect": "“Hello,” said she.",
+        "explanation": "Pronoun: no inversion (in modern English)."
+      },
+      {
+        "text": "Even more impressive was the final scene.",
+        "incorrect": "Even more impressive the final scene was.",
+        "explanation": "Fronted complement + be + subject."
+      },
+      {
+        "text": "She worked harder than did her colleagues.",
+        "incorrect": "She worked harder than did.",
+        "explanation": "Needs a subject after the auxiliary."
+      },
+      {
+        "text": "I love jazz, and so do my parents.",
+        "incorrect": "I love jazz, and so love my parents.",
+        "explanation": "So + auxiliary + subject."
+      },
+      {
+        "text": "Kept in the safe was the jewel.",
+        "incorrect": "Kept in the safe were the jewel.",
+        "explanation": "Agreement with the subject (the jewel)."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/inversion-style",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-8a2261a3d3aac05a279c",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Modality: needn’t have, be supposed to, might have told me"
+    },
+    "explanation": {
+      "en": "Modal verbs and the subjunctive"
+    },
+    "examples": [
+      {
+        "text": "You needn’t bring anything. / You don’t need to bring anything.",
+        "incorrect": "You needn’t to bring anything.",
+        "explanation": "Needn’t + base (no to)."
+      },
+      {
+        "text": "I didn’t need to go, so I stayed home.",
+        "incorrect": "I needn’t have gone, so I stayed home.",
+        "explanation": "Not done: didn’t need to."
+      },
+      {
+        "text": "You might have told me yesterday!",
+        "incorrect": "You might tell me yesterday!",
+        "explanation": "Past criticism."
+      },
+      {
+        "text": "We are supposed to wear a tie.",
+        "incorrect": "We are supposed wear a tie.",
+        "explanation": "Supposed to."
+      },
+      {
+        "text": "It can’t be true!",
+        "incorrect": "It mustn’t be true! (I’m sure it isn’t)",
+        "explanation": "Negative deduction: can’t."
+      },
+      {
+        "text": "The printer won’t work.",
+        "incorrect": "The printer doesn’t want to work.",
+        "explanation": "Objects refuse with won’t."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/modality-fine-shades",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-b9cb550bc0d3c13165ea",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Noun phrase density: headlines, academic and spoken styles"
+    },
+    "explanation": {
+      "en": "Nouns and agreement"
+    },
+    "examples": [
+      {
+        "text": "the document setting out the strategy to reduce NHS waiting lists",
+        "incorrect": "the national health service waiting list reduction strategy document",
+        "explanation": "Too many nouns."
+      },
+      {
+        "text": "the board’s decision / the decision of the board",
+        "incorrect": "the decision’s of the board",
+        "explanation": "’s or of, not both."
+      },
+      {
+        "text": "the table leg / the leg of the table",
+        "incorrect": "the leg of the table’s",
+        "explanation": "Things: noun + noun or of."
+      },
+      {
+        "text": "We discussed how to introduce the policy.",
+        "incorrect": "We discussed about the implementation of the introduction of the policy.",
+        "explanation": "Over-nominalisation."
+      },
+      {
+        "text": "a five-year plan",
+        "incorrect": "a five-years plan",
+        "explanation": "Singular in compounds."
+      },
+      {
+        "text": "The minister’s resigned because of that school meals scandal.",
+        "incorrect": "Minister resigns over school meals scandal. (in a casual chat)",
+        "explanation": "Headline style in speech sounds odd."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/noun-phrase-density",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-facb21ade5d22663e1ca",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Prepositional idiom and register: in the light of, on the go"
+    },
+    "explanation": {
+      "en": "Prepositions"
+    },
+    "examples": [
+      {
+        "text": "With regard to your letter, …",
+        "incorrect": "With regards to your letter, …",
+        "explanation": "No -s (or: As regards…)."
+      },
+      {
+        "text": "In the light of the delay, the meeting was cancelled.",
+        "incorrect": "In the light of the meeting was cancelled.",
+        "explanation": "Needs a noun phrase."
+      },
+      {
+        "text": "On my behalf / Personally, thank you.",
+        "incorrect": "On behalf of me, thank you.",
+        "explanation": "on behalf of = for someone else."
+      },
+      {
+        "text": "Dear Sir, I leave the decision to you regarding a refund.",
+        "incorrect": "Dear Sir, it’s up to you if you refund me.",
+        "explanation": "Register mismatch."
+      },
+      {
+        "text": "In accordance with the rules, …",
+        "incorrect": "In accordance to the rules, …",
+        "explanation": "Fixed: with."
+      },
+      {
+        "text": "Please reply at your earliest convenience.",
+        "incorrect": "Please reply at your earliest convenient.",
+        "explanation": "Noun."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/prepositional-idiom",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-09a903e960dbe0d401f1",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Reference: that of, those who, cataphora and clear “this”"
+    },
+    "explanation": {
+      "en": "Pronouns and relative clauses"
+    },
+    "examples": [
+      {
+        "text": "The population of Tokyo is larger than that of London.",
+        "incorrect": "The population of Tokyo is larger than London.",
+        "explanation": "Like with like."
+      },
+      {
+        "text": "The prices in Paris are higher than those in Lyon.",
+        "incorrect": "The prices in Paris are higher than that in Lyon.",
+        "explanation": "Plural: those."
+      },
+      {
+        "text": "Those who arrive late will not be admitted.",
+        "incorrect": "They who arrive late will not be admitted.",
+        "explanation": "Those who."
+      },
+      {
+        "text": "The manager criticised the report, a criticism that was unfair. / The manager’s criticism of the report was unfair.",
+        "incorrect": "The manager criticised the report, which was unfair. (ambiguous)",
+        "explanation": "Clarify the referent."
+      },
+      {
+        "text": "Sales fell and costs rose. This combination worried everyone.",
+        "incorrect": "Sales fell and costs rose. This was a disaster. It worried everyone. That…",
+        "explanation": "Label the idea."
+      },
+      {
+        "text": "Madrid, Rome and Paris: Rome is the oldest.",
+        "incorrect": "Madrid, Rome and Paris: the latter is the oldest.",
+        "explanation": "Latter: only two items."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/reference-anaphora",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-9587ec6dd74f10df0370",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Register shifting: one message, five readers"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "Dear Sir, we sincerely apologise for the error in your order.",
+        "incorrect": "Dear Sir, we totally messed up your order, sorry!!",
+        "explanation": "Too informal for a client."
+      },
+      {
+        "text": "Hey Tom! Found out there’s pizza!",
+        "incorrect": "Hey Tom! It has been ascertained that pizza is available.",
+        "explanation": "Too formal for a friend."
+      },
+      {
+        "text": "We regret to inform you that the meeting has been postponed.",
+        "incorrect": "We regret to inform you that the meeting is gonna be postponed.",
+        "explanation": "Mixed register."
+      },
+      {
+        "text": "Could you pass the salt?",
+        "incorrect": "Could you possibly be so kind as to pass the salt, mate?",
+        "explanation": "Over-formal in context."
+      },
+      {
+        "text": "It has been decided to postpone the event.",
+        "incorrect": "The postponement of the event was decided because we wanted it.",
+        "explanation": "Inconsistent: formal noun + personal reason."
+      },
+      {
+        "text": "So we’re late. / Consequently, the delivery will be late.",
+        "incorrect": "Consequently, lol, we’re late.",
+        "explanation": "Linker clashes with tone."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/register-shifting",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-0b17f903b4eaae481e32",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Rhetorical grammar: parallelism, tricolon, antithesis"
+    },
+    "explanation": {
+      "en": "Sentences, questions and connectors"
+    },
+    "examples": [
+      {
+        "text": "We want to listen, to learn and to act.",
+        "incorrect": "We want to listen, learning and to act.",
+        "explanation": "Parallel infinitives."
+      },
+      {
+        "text": "He is smart, kind and patient.",
+        "incorrect": "He is smart, kind and has a lot of patience.",
+        "explanation": "Three adjectives."
+      },
+      {
+        "text": "Not because it is easy, but because it is hard.",
+        "incorrect": "Not because it is easy, but hard.",
+        "explanation": "Parallel clauses."
+      },
+      {
+        "text": "The more you practise, the more you improve.",
+        "incorrect": "The more you practise, you improve more.",
+        "explanation": "Fixed frame."
+      },
+      {
+        "text": "She is admired not only for her talent but also for her hard work.",
+        "incorrect": "She is admired not only for her talent but also because she works hard.",
+        "explanation": "for + noun twice."
+      },
+      {
+        "text": "We will build, we will teach and we will lead.",
+        "incorrect": "We will build, we teach, and we will lead.",
+        "explanation": "Keep the anaphora."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/rhetorical-grammar",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-64544bfeceabcc2c47aa",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Backshift and tense harmony in long texts"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "Last month she said she would call me the next day.",
+        "incorrect": "Last month she said she will call me tomorrow.",
+        "explanation": "Changed situation."
+      },
+      {
+        "text": "He says he’ll come later.",
+        "incorrect": "He says he would come later. (said just now)",
+        "explanation": "Present reporting: no shift."
+      },
+      {
+        "text": "When I arrived, I saw that the door was open and called the police.",
+        "incorrect": "When I arrived, I had seen that the door had been open and had called the police.",
+        "explanation": "Too much past perfect."
+      },
+      {
+        "text": "She told me / said that she was tired.",
+        "incorrect": "She said me that she was tired.",
+        "explanation": "Said + that / told + person."
+      },
+      {
+        "text": "The teacher said that the Earth goes round the Sun. (preferred)",
+        "incorrect": "The teacher said that the Earth went round the Sun.",
+        "explanation": "General truth."
+      },
+      {
+        "text": "He said he couldn’t come there the next day.",
+        "incorrect": "He said he can’t come here tomorrow. (reported a week later, in another city)",
+        "explanation": "Context changed."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/tense-harmony",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-9bda75c882825e884314",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Tense for stance: historic present, distancing past"
+    },
+    "explanation": {
+      "en": "Verb tenses"
+    },
+    "examples": [
+      {
+        "text": "In his essay, Orwell argues that…",
+        "incorrect": "In his essay, Orwell argued that… (essay about the text)",
+        "explanation": "Reporting present for texts."
+      },
+      {
+        "text": "I was wondering if you could help me.",
+        "incorrect": "I was wondering if you can help me.",
+        "explanation": "Keep the distance: could."
+      },
+      {
+        "text": "Police have arrested a man.",
+        "incorrect": "Police arrested a man. (breaking news headline, first line)",
+        "explanation": "News: present perfect first."
+      },
+      {
+        "text": "So I’m walking home and this dog comes up and bites me.",
+        "incorrect": "So I was walking home and then this dog comes and bit me.",
+        "explanation": "Be consistent within the switch."
+      },
+      {
+        "text": "The film tells the story of a young chef.",
+        "incorrect": "The film told the story of a young chef. (review)",
+        "explanation": "Summary present."
+      },
+      {
+        "text": "I wanted to ask you something.",
+        "incorrect": "I wanted asking you something.",
+        "explanation": "Want + to."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/tense-stance",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  },
+  {
+    "id": "en-englishcue-grammar-285a06b9cfacd1650f90",
+    "language": "en",
+    "topicId": "en-grammar-c2",
+    "title": {
+      "en": "Voice and agency: Mistakes were made vs We made mistakes"
+    },
+    "explanation": {
+      "en": "Passive voice"
+    },
+    "examples": [
+      {
+        "text": "The glass broke.",
+        "incorrect": "The glass broke itself.",
+        "explanation": "No reflexive with ergative verbs."
+      },
+      {
+        "text": "Prices rose by 5%. / Prices were raised by 5%.",
+        "incorrect": "Prices were risen by 5%.",
+        "explanation": "Rise is intransitive; raise is transitive."
+      },
+      {
+        "text": "I made mistakes, and I’m sorry.",
+        "incorrect": "Mistakes were made by me, I’m sorry. (sounds odd)",
+        "explanation": "Active is more natural for apologies."
+      },
+      {
+        "text": "The door opened by itself.",
+        "incorrect": "The door was opened by itself.",
+        "explanation": "Ergative, not passive."
+      },
+      {
+        "text": "This book is selling well.",
+        "incorrect": "This book is selling good.",
+        "explanation": "Middle voice + adverb."
+      },
+      {
+        "text": "It was decided to close the factory.",
+        "incorrect": "It was decided to closing the factory.",
+        "explanation": "Decided + to + base."
+      }
+    ],
+    "phraseIds": [],
+    "metadata": {
+      "source": {
+        "name": "EnglishCue",
+        "url": "https://englishcue.app/english-grammar-lessons/voice-agency",
+        "version": "2026-12-10",
+        "license": "CC-BY-4.0",
+        "attribution": "EnglishCue, English grammar mistakes by CEFR level dataset, https://englishcue.app/datasets/english-grammar-mistakes-by-cefr-level; adapted under CC BY 4.0"
+      },
+      "origin": "source",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
+  }
+]

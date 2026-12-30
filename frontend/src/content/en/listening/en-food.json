@@ -14,5 +14,125 @@
       "en": "I would like rice and a glass of water, please.",
       "zh": "请给我米饭和一杯水。"
     }
+  },
+  {
+    "id": "en-food-phase06-cafe-order-listening",
+    "language": "en",
+    "topicId": "en-food",
+    "sourceConversationId": "en-food-phase06-cafe-order",
+    "title": {
+      "vi": "Gọi món ở quán cà phê",
+      "en": "Ordering at a café",
+      "zh": "在咖啡馆点餐"
+    },
+    "transcript": "Hi. Could I see the menu, please?\nCertainly. Would you like something to drink first?\nI’ll have an iced coffee, please.\nWould you like milk or sugar with that?\nA little milk, but no sugar. And I’d like the vegetable sandwich.\nThe sandwich comes with a side salad. Is that all right?\nThat sounds good. How long will it take?\nAbout ten minutes. I’ll bring it to your table.",
+    "translation": {
+      "vi": "Chào bạn. Cho mình xem thực đơn được không?\nĐược chứ. Bạn muốn gọi đồ uống trước không?\nCho mình một cà phê đá.\nBạn có muốn thêm sữa hay đường không?\nCho mình một chút sữa, không đường. Mình gọi sandwich rau củ nữa.\nSandwich có kèm salad. Như vậy được chứ?\nNghe được đấy. Bao lâu thì có món?\nKhoảng mười phút. Mình sẽ mang ra bàn cho bạn.",
+      "en": "Hi. Could I see the menu, please?\nCertainly. Would you like something to drink first?\nI’ll have an iced coffee, please.\nWould you like milk or sugar with that?\nA little milk, but no sugar. And I’d like the vegetable sandwich.\nThe sandwich comes with a side salad. Is that all right?\nThat sounds good. How long will it take?\nAbout ten minutes. I’ll bring it to your table.",
+      "zh": "你好，可以给我看一下菜单吗？\n当然可以。你想先点喝的吗？\n请给我一杯冰咖啡。\n你要加牛奶还是糖？\n加一点儿牛奶，不加糖。我还要一个蔬菜三明治。\n三明治配一份沙拉，可以吗？\n听起来不错。要等多长时间？\n大约十分钟。我会给你送到桌上。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A2"
+      }
+    },
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    }
+  },
+  {
+    "id": "en-food-phase06-dietary-question-listening",
+    "language": "en",
+    "topicId": "en-food",
+    "sourceConversationId": "en-food-phase06-dietary-question",
+    "title": {
+      "vi": "Hỏi về thành phần món ăn",
+      "en": "Checking food ingredients",
+      "zh": "询问食物成分"
+    },
+    "transcript": "Does this soup contain peanuts?\nLet me check with the kitchen. Do you have an allergy?\nYes, even a small amount is a problem.\nThanks for telling me. The soup is made with peanut oil.\nThen I’ll choose something else. Is the rice dish safe?\nIt doesn’t contain peanuts, but I’ll ask them to use clean utensils.\nI appreciate that. Could I have the rice dish, please?\nOf course. I’ll make sure the kitchen knows about your allergy.",
+    "translation": {
+      "vi": "Món súp này có đậu phộng không?\nĐể mình hỏi bếp nhé. Bạn bị dị ứng à?\nĐúng vậy, dù chỉ một lượng nhỏ cũng nguy hiểm.\nCảm ơn bạn đã báo. Món súp có dùng dầu đậu phộng.\nVậy mình chọn món khác. Món cơm có an toàn không?\nMón đó không có đậu phộng, nhưng mình sẽ nhờ họ dùng dụng cụ sạch.\nCảm ơn bạn. Cho mình gọi món cơm nhé.\nĐược chứ. Mình sẽ chắc chắn bếp biết bạn bị dị ứng.",
+      "en": "Does this soup contain peanuts?\nLet me check with the kitchen. Do you have an allergy?\nYes, even a small amount is a problem.\nThanks for telling me. The soup is made with peanut oil.\nThen I’ll choose something else. Is the rice dish safe?\nIt doesn’t contain peanuts, but I’ll ask them to use clean utensils.\nI appreciate that. Could I have the rice dish, please?\nOf course. I’ll make sure the kitchen knows about your allergy.",
+      "zh": "这个汤里有花生吗？\n我问一下厨房。你对花生过敏吗？\n是的，哪怕一点儿也不行。\n谢谢你告诉我。这道汤用了花生油。\n那我换一道菜。米饭里没有花生吧？\n没有花生，不过我会请他们用干净的餐具。\n谢谢你。请给我那道米饭。\n好的。我会提醒厨房注意你的过敏情况。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A2"
+      }
+    },
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    }
+  },
+  {
+    "id": "en-food-phase06-polite-complaint-listening",
+    "language": "en",
+    "topicId": "en-food",
+    "sourceConversationId": "en-food-phase06-polite-complaint",
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    },
+    "title": {
+      "vi": "Góp ý lịch sự về món ăn",
+      "en": "Raising a concern about a meal",
+      "zh": "礼貌地反映菜品问题"
+    },
+    "transcript": "Excuse me, I’m afraid this dish is much colder than expected.\nI’m sorry about that. Would you like me to have the kitchen warm it up?\nThat would be helpful, thank you. I also ordered it without onions.\nYou’re right; I can see some onions in it. I’ll replace the dish.\nI appreciate it. I don’t want to cause trouble; I just can’t eat onions.\nNo trouble at all. I’ll make sure the kitchen prepares it correctly.\nCould you also bring some water while I wait?\nCertainly. I’ll be back shortly.",
+    "translation": {
+      "vi": "Xin lỗi, món này nguội hơn mình tưởng khá nhiều.\nMình xin lỗi. Bạn muốn mình nhờ bếp hâm nóng lại không?\nNhư vậy thì tốt quá, cảm ơn. Mình cũng gọi món không hành.\nBạn nói đúng, mình thấy có hành trong món. Mình sẽ đổi món khác.\nCảm ơn bạn. Mình không muốn làm khó, chỉ là mình không ăn được hành.\nKhông có gì phiền cả. Mình sẽ nhắc bếp làm đúng yêu cầu.\nTrong lúc chờ bạn mang giúp mình ít nước được không?\nĐược chứ. Mình sẽ quay lại ngay.",
+      "en": "Excuse me, I’m afraid this dish is much colder than expected.\nI’m sorry about that. Would you like me to have the kitchen warm it up?\nThat would be helpful, thank you. I also ordered it without onions.\nYou’re right; I can see some onions in it. I’ll replace the dish.\nI appreciate it. I don’t want to cause trouble; I just can’t eat onions.\nNo trouble at all. I’ll make sure the kitchen prepares it correctly.\nCould you also bring some water while I wait?\nCertainly. I’ll be back shortly.",
+      "zh": "不好意思，这道菜比我想象的凉很多。\n很抱歉。您希望我请厨房重新加热吗？\n那太好了，谢谢。我点的是不加洋葱的。\n您说得对，里面确实有洋葱。我给您换一份。\n谢谢。我不是想为难你，只是我不能吃洋葱。\n完全没问题。我会确认厨房按要求重新准备。\n我等的时候，可以给我拿点儿水吗？\n当然可以。我马上回来。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    }
+  },
+  {
+    "id": "en-food-phase06-sustainable-menu-listening",
+    "language": "en",
+    "topicId": "en-food",
+    "sourceConversationId": "en-food-phase06-sustainable-menu",
+    "category": {
+      "vi": "Ẩm thực và lựa chọn bền vững",
+      "en": "Food and sustainability",
+      "zh": "饮食与可持续生活"
+    },
+    "title": {
+      "vi": "Trao đổi về thực đơn chay",
+      "en": "Discussing vegetarian options",
+      "zh": "讨论素食选择"
+    },
+    "transcript": "I’m looking for a vegetarian option that’s filling, not just a side salad.\nThe lentil stew is popular, and it comes with rice.\nIs it made with vegetable stock? I avoid meat products entirely.\nI’ll confirm that with the kitchen. We can also check whether the bread contains dairy.\nThanks. I’m trying to make choices that are better for the environment as well.\nIn that case, the bean dish uses locally grown ingredients.\nThat sounds ideal. Could I have it with extra vegetables instead of bread?\nAbsolutely. I’ll note both requests and check the ingredients for you.",
+    "translation": {
+      "vi": "Mình muốn món chay đủ no, chứ không chỉ là salad ăn kèm.\nMón đậu lăng hầm được nhiều người gọi, ăn kèm cơm.\nMón đó dùng nước dùng rau củ chứ? Mình hoàn toàn tránh sản phẩm từ thịt.\nĐể mình xác nhận với bếp. Mình cũng có thể hỏi bánh mì có thành phần sữa không.\nCảm ơn. Mình cũng đang cố chọn những món thân thiện với môi trường hơn.\nVậy món đậu dùng nguyên liệu được trồng tại địa phương.\nNghe hợp với mình đấy. Cho mình thêm rau thay bánh mì được không?\nĐược chứ. Mình sẽ ghi lại cả hai yêu cầu và kiểm tra thành phần.",
+      "en": "I’m looking for a vegetarian option that’s filling, not just a side salad.\nThe lentil stew is popular, and it comes with rice.\nIs it made with vegetable stock? I avoid meat products entirely.\nI’ll confirm that with the kitchen. We can also check whether the bread contains dairy.\nThanks. I’m trying to make choices that are better for the environment as well.\nIn that case, the bean dish uses locally grown ingredients.\nThat sounds ideal. Could I have it with extra vegetables instead of bread?\nAbsolutely. I’ll note both requests and check the ingredients for you.",
+      "zh": "我想找一道能吃饱的素食，而不只是配菜沙拉。\n扁豆炖菜很受欢迎，还配米饭。\n它是用蔬菜高汤做的吗？我完全不吃肉类制品。\n我会向厨房确认。我们也可以问问面包里是否含有乳制品。\n谢谢。我也在尽量选择更环保的食物。\n那样的话，豆类菜品使用的是本地种植的食材。\n听起来很合适。可以多加蔬菜，不要面包吗？\n当然可以。我会记下这两项要求，并为您确认食材。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
   }
 ]

@@ -11,6 +11,7 @@ import {
   speak,
   speechSupported,
   stopSpeech,
+  type SpeechPlaybackState,
 } from '../../core/speech/speech'
 import type { Settings } from '../../core/storage/settings'
 import { getListening } from './catalog'
@@ -31,13 +32,17 @@ type DisplayItem = {
   transcript: string
   translation?: string
   custom: boolean
+  sourceConversationId?: string
+  reviewStatus?: 'pending' | 'reviewed' | 'rejected'
 }
 export function Listening({
   topicId,
   settings,
+  initialListeningId,
 }: {
   topicId: string
   settings: Settings
+  initialListeningId?: string
 }) {
   const { t } = useTranslation()
   const language = settings.learningLanguage
@@ -49,9 +54,23 @@ export function Listening({
   const [busy, setBusy] = useState(false)
   const [title, setTitle] = useState('')
   const [transcript, setTranscript] = useState('')
-  const [selected, setSelected] = useState<string | null>(null)
+  const [selected, setSelected] = useState<string | null>(
+    initialListeningId ?? null,
+  )
   const [showTranscript, setShowTranscript] = useState(false)
   const [rate, setRate] = useState(() => listeningRate(settings.speechRate))
+  const [playback, setPlayback] = useState<SpeechPlaybackState | 'idle'>('idle')
+  const [elapsed, setElapsed] = useState(0)
+  const [characterIndex, setCharacterIndex] = useState(0)
+
+  useEffect(() => {
+    if (playback !== 'playing') return
+    const timer = window.setInterval(
+      () => setElapsed((value) => value + 1),
+      1000,
+    )
+    return () => window.clearInterval(timer)
+  }, [playback])
 
   useEffect(() => {
     let active = true
@@ -90,31 +109,63 @@ export function Listening({
       transcript: item.transcript,
       translation: item.translation[settings.interfaceLanguage],
       custom: false,
+      sourceConversationId: item.sourceConversationId,
+      reviewStatus: item.metadata?.reviewStatus,
     })),
     ...(custom ?? []).map((item) => ({ ...item, custom: true })),
   ]
   const current = items.find((item) => item.id === selected)
   const record =
     current && progress?.find((item) => item.contentId === current.id)
+  const estimatedDuration = (() => {
+    if (!current?.transcript) return 0
+    const text = current.transcript
+    const units =
+      language === 'zh'
+        ? [...text.replace(/\s/g, '')].length / 3.5
+        : text.trim().split(/\s+/).filter(Boolean).length / 2.6
+    return Math.max(1, Math.ceil(units / listeningRate(rate)))
+  })()
   function open(id: string | null) {
     stopSpeech()
+    setPlayback('idle')
+    setElapsed(0)
+    setCharacterIndex(0)
     setSelected(id)
     setShowTranscript(false)
     setSpeechError(false)
   }
   function play(item: DisplayItem) {
     try {
+      setElapsed(0)
+      setCharacterIndex(0)
+      setPlayback('playing')
       speak(item.transcript, {
         language,
         rate: listeningRate(rate),
         voiceURI: settings.voiceURI,
+        onStateChange: setPlayback,
+        onProgress: setCharacterIndex,
       })
-      resumeSpeech()
       setSpeechError(false)
     } catch {
+      setPlayback('error')
       setSpeechError(true)
     }
   }
+  function formatTime(seconds: number) {
+    const safe = Math.max(0, Math.floor(seconds))
+    return `${Math.floor(safe / 60)}:${String(safe % 60).padStart(2, '0')}`
+  }
+  const timeProgress = estimatedDuration
+    ? Math.min(0.95, elapsed / estimatedDuration)
+    : 0
+  const progressValue =
+    playback === 'ended'
+      ? (current?.transcript.length ?? 0)
+      : characterIndex > 0
+        ? Math.min(characterIndex, current?.transcript.length ?? 0)
+        : Math.round((current?.transcript.length ?? 0) * timeProgress)
   async function add() {
     let fields
     try {
@@ -204,6 +255,12 @@ export function Listening({
             {t('backToListening')}
           </button>
           <h3>{current.title}</h3>
+          {current.sourceConversationId && (
+            <p className="footnote">{t('listeningFromConversation')}</p>
+          )}
+          {current.reviewStatus === 'pending' && (
+            <p className="footnote">{t('listeningPendingReview')}</p>
+          )}
           <p>{t('listeningVoiceHelp')}</p>
           <label className="listening-rate">
             {t('listeningSpeed')}: {rate.toFixed(1)}×
@@ -219,35 +276,66 @@ export function Listening({
             />
           </label>
           <p>{t('listeningRateHelp')}</p>
-          <div className="vocabulary-actions">
+          <div className="vocabulary-actions listening-controls">
             <button
               type="button"
               disabled={!speechSupported()}
               onClick={() => play(current)}
             >
-              {t('playListening')}
+              {playback === 'playing'
+                ? t('restartListening')
+                : t('playListening')}
             </button>
             <button
               type="button"
-              disabled={!speechSupported()}
-              onClick={pauseSpeech}
+              disabled={!speechSupported() || playback !== 'playing'}
+              onClick={() => {
+                pauseSpeech()
+                setPlayback('paused')
+              }}
             >
               {t('pauseListening')}
             </button>
             <button
               type="button"
-              disabled={!speechSupported()}
-              onClick={resumeSpeech}
+              disabled={!speechSupported() || playback !== 'paused'}
+              onClick={() => {
+                resumeSpeech()
+                setPlayback('playing')
+              }}
             >
               {t('resumeListening')}
             </button>
             <button
               type="button"
-              disabled={!speechSupported()}
-              onClick={stopSpeech}
+              disabled={
+                !speechSupported() ||
+                playback === 'idle' ||
+                playback === 'ended'
+              }
+              onClick={() => {
+                stopSpeech()
+                setPlayback('idle')
+                setElapsed(0)
+                setCharacterIndex(0)
+              }}
             >
               {t('stopListening')}
             </button>
+          </div>
+          <div className="listening-playback" aria-live="polite">
+            <div className="listening-playback-meta">
+              <span>{t(`listeningState_${playback}`)}</span>
+              <span>
+                {formatTime(elapsed)} / ~{formatTime(estimatedDuration)}
+              </span>
+            </div>
+            <progress
+              aria-label={t('listeningProgress')}
+              max={current.transcript.length || 1}
+              value={progressValue}
+            />
+            <small>{t('listeningProgressHelp')}</small>
           </div>
           <p>
             <button
@@ -297,6 +385,12 @@ export function Listening({
                 <div>
                   <h3>{item.title}</h3>
                   {item.custom && <small>{t('customListening')}</small>}
+                  {item.sourceConversationId && (
+                    <small>{t('listeningFromConversation')}</small>
+                  )}
+                  {item.reviewStatus === 'pending' && (
+                    <small>{t('listeningPendingReview')}</small>
+                  )}
                 </div>
                 <div className="vocabulary-actions">
                   <button

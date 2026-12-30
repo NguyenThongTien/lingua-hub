@@ -13,7 +13,7 @@ export function ContentGate({
   language: LearningLanguage
   children: ReactNode
   topicId?: string
-  scope?: 'all' | 'topics' | 'path'
+  scope?: 'all' | 'topics' | 'conversations' | 'listening' | 'path'
 }) {
   const { t } = useTranslation()
   const key = JSON.stringify([language, scope, topicId ?? null])

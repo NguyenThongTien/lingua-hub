@@ -20,6 +20,7 @@ export interface Conversation {
   language: LearningLanguage
   topicId: string
   title: Localized
+  category?: Localized
   lines: ConversationLine[]
 }
 
@@ -51,6 +52,7 @@ export function parseConversations(
       typeof item.topicId !== 'string' ||
       !topicIds.includes(item.topicId) ||
       !localized(item.title) ||
+      (item.category !== undefined && !localized(item.category)) ||
       !Array.isArray(item.lines) ||
       item.lines.length < 2 ||
       !item.lines.every((value: unknown) => {

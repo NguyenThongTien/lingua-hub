@@ -16,6 +16,7 @@ import { isDue } from './features/review/model'
 import { database, type LearningProgress } from './core/database/database'
 import { availableVoices, speechSupported } from './core/speech/speech'
 import { ContentGate } from './core/content/ContentGate'
+import { SearchLibrary } from './features/search/SearchLibrary'
 import {
   readSettings,
   writeSettings,
@@ -62,6 +63,10 @@ function App() {
   const [settings, setSettings] = useState(readSettings)
   const [page, setPage] = useState<Page>('dashboard')
   const [initialTopicId, setInitialTopicId] = useState<string | null>(null)
+  const [initialContent, setInitialContent] = useState<{
+    section: ContentSection
+    id: string
+  } | null>(null)
   const [topicsViewVersion, setTopicsViewVersion] = useState(0)
   const [progress, setProgress] = useState<LearningProgress[] | null>(null)
   const [progressError, setProgressError] = useState(false)
@@ -146,6 +151,7 @@ function App() {
         page={page}
         onNavigate={(next) => {
           setInitialTopicId(null)
+          setInitialContent(null)
           setTopicsViewVersion((version) => version + 1)
           setPage(next)
           window.scrollTo({ top: 0 })
@@ -192,7 +198,23 @@ function App() {
                   {t('saveError')}
                 </p>
               )}
-              {page === 'dashboard' ? (
+              {page === 'search' ? (
+                <ContentGate
+                  language={settings.learningLanguage}
+                  scope="topics"
+                >
+                  <SearchLibrary
+                    key={settings.learningLanguage}
+                    settings={settings}
+                    onOpen={(section, topicId, itemId) => {
+                      setInitialTopicId(topicId)
+                      setInitialContent({ section, id: itemId })
+                      setPage(section)
+                      window.scrollTo({ top: 0 })
+                    }}
+                  />
+                </ContentGate>
+              ) : page === 'dashboard' ? (
                 <>
                   <section className="hero">
                     <p className="eyebrow">
@@ -246,7 +268,13 @@ function App() {
                 contentSections.includes(page as ContentSection) ? (
                 <ContentGate
                   language={settings.learningLanguage}
-                  scope="topics"
+                  scope={
+                    page === 'conversations'
+                      ? 'conversations'
+                      : page === 'listening'
+                        ? 'listening'
+                        : 'topics'
+                  }
                 >
                   <Topics
                     key={topicsViewVersion}
@@ -255,6 +283,11 @@ function App() {
                       page === 'topics' ? undefined : (page as ContentSection)
                     }
                     initialTopicId={initialTopicId}
+                    initialContentId={
+                      initialContent?.section === page
+                        ? initialContent.id
+                        : undefined
+                    }
                     onBackToList={() => setInitialTopicId(null)}
                     onOpenSection={(section, id) => {
                       setInitialTopicId(id)

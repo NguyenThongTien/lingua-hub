@@ -28,5 +28,201 @@
         }
       }
     ]
+  },
+  {
+    "id": "zh-family-phase06-weekend-visit",
+    "language": "zh",
+    "topicId": "zh-family",
+    "title": {
+      "vi": "Thăm gia đình cuối tuần",
+      "en": "Visiting family at the weekend",
+      "zh": "周末去看家人"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "这个星期天我们去看奶奶，好吗？",
+        "translation": {
+          "vi": "Chủ nhật này mình đi thăm bà nhé?",
+          "en": "Shall we visit Grandma this Sunday?",
+          "zh": "这个星期天我们去看奶奶，好吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好啊。奶奶最近身体怎么样？",
+        "translation": {
+          "vi": "Được đó. Dạo này sức khỏe bà thế nào?",
+          "en": "Sure. How has Grandma been lately?",
+          "zh": "好啊。奶奶最近身体怎么样？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "她很好，还常常问你什么时候来。",
+        "translation": {
+          "vi": "Bà khỏe, còn thường hỏi bao giờ bạn đến.",
+          "en": "She’s well and often asks when you’ll come.",
+          "zh": "她很好，还常常问你什么时候来。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我也很想她。我们几点出发？",
+        "translation": {
+          "vi": "Mình cũng nhớ bà. Mấy giờ mình đi?",
+          "en": "I miss her too. What time shall we leave?",
+          "zh": "我也很想她。我们几点出发？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "上午十点吧，我们坐公共汽车去。",
+        "translation": {
+          "vi": "Mười giờ sáng nhé, mình đi xe buýt.",
+          "en": "Let’s go at ten in the morning and take the bus.",
+          "zh": "上午十点吧，我们坐公共汽车去。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我带一些水果，可以吗？",
+        "translation": {
+          "vi": "Mình mang ít trái cây được không?",
+          "en": "Can I bring some fruit?",
+          "zh": "我带一些水果，可以吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "可以，她最喜欢苹果。",
+        "translation": {
+          "vi": "Được, bà thích táo nhất.",
+          "en": "Of course. Apples are her favourite.",
+          "zh": "可以，她最喜欢苹果。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "那我准备好以后给你打电话。",
+        "translation": {
+          "vi": "Vậy chuẩn bị xong mình sẽ gọi cho bạn.",
+          "en": "Then I’ll call you when I’m ready.",
+          "zh": "那我准备好以后给你打电话。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    },
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    }
+  },
+  {
+    "id": "zh-family-phase06-chores",
+    "language": "zh",
+    "topicId": "zh-family",
+    "title": {
+      "vi": "Cùng nhau làm việc nhà",
+      "en": "Doing chores together",
+      "zh": "一起做家务"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "客厅需要打扫一下。你现在有时间吗？",
+        "translation": {
+          "vi": "Phòng khách cần dọn một chút. Bây giờ bạn có thời gian không?",
+          "en": "The living room needs cleaning. Do you have time now?",
+          "zh": "客厅需要打扫一下。你现在有时间吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "有。我先把桌子擦干净。",
+        "translation": {
+          "vi": "Có. Mình lau sạch bàn trước.",
+          "en": "Yes. I’ll wipe the table first.",
+          "zh": "有。我先把桌子擦干净。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "那我去扫地，再把垃圾拿出去。",
+        "translation": {
+          "vi": "Vậy mình quét nhà rồi mang rác ra ngoài.",
+          "en": "I’ll sweep the floor and take out the rubbish.",
+          "zh": "那我去扫地，再把垃圾拿出去。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好的。你能帮我把这些书放回去吗？",
+        "translation": {
+          "vi": "Được. Bạn giúp mình cất mấy quyển sách này nhé?",
+          "en": "Okay. Can you help me put these books away?",
+          "zh": "好的。你能帮我把这些书放回去吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "当然。书应该放在哪儿？",
+        "translation": {
+          "vi": "Tất nhiên. Sách nên để ở đâu?",
+          "en": "Sure. Where should they go?",
+          "zh": "当然。书应该放在哪儿？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "放在电视旁边的架子上。",
+        "translation": {
+          "vi": "Để lên kệ bên cạnh TV.",
+          "en": "On the shelf next to the television.",
+          "zh": "放在电视旁边的架子上。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "都收拾好了。我们现在做晚饭吧。",
+        "translation": {
+          "vi": "Dọn xong rồi. Giờ mình nấu bữa tối nhé.",
+          "en": "Everything is tidy. Let’s make dinner now.",
+          "zh": "都收拾好了。我们现在做晚饭吧。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好，今天我来洗菜。",
+        "translation": {
+          "vi": "Được, hôm nay mình rửa rau.",
+          "en": "All right. I’ll wash the vegetables today.",
+          "zh": "好，今天我来洗菜。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    },
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    }
   }
 ]

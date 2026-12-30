@@ -141,6 +141,39 @@ test('index validation rejects duplicate or malformed records', () => {
   )
 })
 
+test('conversation library can load all dialogue catalogs without vocabulary catalogs', () => {
+  const script = `
+    import assert from 'node:assert/strict';
+    import { loadLearningContent, getCatalogData } from './src/core/content/repository.ts';
+    await loadLearningContent('en', 'conversations');
+    assert.equal(getCatalogData('en', 'conversations').length, 21);
+    assert.throws(() => getCatalogData('en', 'vocabulary'));
+  `
+  assert.doesNotThrow(() =>
+    execFileSync(process.execPath, ['--input-type=module', '-e', script], {
+      cwd: process.cwd(),
+      stdio: 'pipe',
+    }),
+  )
+})
+
+test('listening library loads reused dialogues without vocabulary catalogs', () => {
+  const script = `
+    import assert from 'node:assert/strict';
+    import { loadLearningContent, getCatalogData } from './src/core/content/repository.ts';
+    await loadLearningContent('en', 'listening');
+    assert.equal(getCatalogData('en', 'listening').length, 21);
+    assert.equal(getCatalogData('en', 'conversations').length, 21);
+    assert.throws(() => getCatalogData('en', 'vocabulary'));
+  `
+  assert.doesNotThrow(() =>
+    execFileSync(process.execPath, ['--input-type=module', '-e', script], {
+      cwd: process.cwd(),
+      stdio: 'pipe',
+    }),
+  )
+})
+
 test('path works after loading only topics and index', () => {
   const script = `
     import assert from 'node:assert/strict';

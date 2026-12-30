@@ -28,5 +28,201 @@
         }
       }
     ]
+  },
+  {
+    "id": "zh-greetings-phase06-language-exchange",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "title": {
+      "vi": "Trao đổi ngôn ngữ",
+      "en": "Language exchange",
+      "zh": "参加语言交流"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "你好，你也是来参加语言交流的吗？",
+        "translation": {
+          "vi": "Chào bạn, bạn cũng đến tham gia buổi trao đổi ngôn ngữ à?",
+          "en": "Hi, are you here for the language exchange too?",
+          "zh": "你好，你也是来参加语言交流的吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "是的，我第一次来。",
+        "translation": {
+          "vi": "Đúng vậy, đây là lần đầu mình đến.",
+          "en": "Yes, it’s my first time here.",
+          "zh": "是的，我第一次来。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "你在学什么语言？",
+        "translation": {
+          "vi": "Bạn đang học ngôn ngữ nào?",
+          "en": "What language are you learning?",
+          "zh": "你在学什么语言？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我在学英语，也想认识新朋友。",
+        "translation": {
+          "vi": "Mình đang học tiếng Anh và cũng muốn làm quen bạn mới.",
+          "en": "I’m learning English and I’d also like to meet new people.",
+          "zh": "我在学英语，也想认识新朋友。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "太好了。我们可以先简单介绍一下自己。",
+        "translation": {
+          "vi": "Hay quá. Mình có thể giới thiệu bản thân trước.",
+          "en": "Great. We can introduce ourselves first.",
+          "zh": "太好了。我们可以先简单介绍一下自己。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好。我姓王，叫小王。你呢？",
+        "translation": {
+          "vi": "Được. Mình họ Vương, tên là Tiểu Vương. Còn bạn?",
+          "en": "Sure. My surname is Wang. I’m Xiaowang. What about you?",
+          "zh": "好。我姓王，叫小王。你呢？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我姓李。我在附近的学校学习。",
+        "translation": {
+          "vi": "Mình họ Lý. Mình học ở trường gần đây.",
+          "en": "My surname is Li. I study at a nearby school.",
+          "zh": "我姓李。我在附近的学校学习。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "认识你很高兴。下次我们再一起练习吧。",
+        "translation": {
+          "vi": "Rất vui được làm quen. Lần sau mình cùng luyện tập nhé.",
+          "en": "Nice to meet you. Let’s practise together next time.",
+          "zh": "认识你很高兴。下次我们再一起练习吧。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    },
+    "category": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    }
+  },
+  {
+    "id": "zh-greetings-phase06-ask-to-repeat",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "title": {
+      "vi": "Nhờ người khác nhắc lại",
+      "en": "Asking someone to repeat",
+      "zh": "请别人再说一遍"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "不好意思，你刚才说什么？",
+        "translation": {
+          "vi": "Xin lỗi, lúc nãy bạn nói gì vậy?",
+          "en": "Sorry, what did you just say?",
+          "zh": "不好意思，你刚才说什么？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我说我们在学校门口见面。",
+        "translation": {
+          "vi": "Mình nói chúng ta gặp nhau ở cổng trường.",
+          "en": "I said we would meet at the school gate.",
+          "zh": "我说我们在学校门口见面。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "是今天下午吗？",
+        "translation": {
+          "vi": "Là chiều nay phải không?",
+          "en": "Is that this afternoon?",
+          "zh": "是今天下午吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "对，下午三点。",
+        "translation": {
+          "vi": "Đúng, ba giờ chiều.",
+          "en": "Yes, at three in the afternoon.",
+          "zh": "对，下午三点。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "这里有点儿吵，请你说慢一点儿。",
+        "translation": {
+          "vi": "Ở đây hơi ồn, bạn nói chậm hơn một chút nhé.",
+          "en": "It’s a little noisy here. Please speak more slowly.",
+          "zh": "这里有点儿吵，请你说慢一点儿。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "没问题。今天下午三点，在学校门口。",
+        "translation": {
+          "vi": "Không sao. Ba giờ chiều nay, ở cổng trường.",
+          "en": "No problem. Today at three, at the school gate.",
+          "zh": "没问题。今天下午三点，在学校门口。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我听清楚了，谢谢你。",
+        "translation": {
+          "vi": "Mình nghe rõ rồi, cảm ơn bạn.",
+          "en": "I heard you clearly. Thank you.",
+          "zh": "我听清楚了，谢谢你。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "不客气，到时候见。",
+        "translation": {
+          "vi": "Không có gì, hẹn gặp bạn lúc đó.",
+          "en": "You’re welcome. See you then.",
+          "zh": "不客气，到时候见。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    },
+    "category": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    }
   }
 ]

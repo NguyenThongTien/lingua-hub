@@ -6,7 +6,9 @@ import { Vocabulary } from '../vocabulary/Vocabulary'
 import { Phrases } from '../phrases/Phrases'
 import { Grammar } from '../grammar/Grammar'
 import { Conversations } from '../conversation/Conversations'
+import { ConversationLibrary } from '../conversation/ConversationLibrary'
 import { Listening } from '../listening/Listening'
+import { ListeningLibrary } from '../listening/ListeningLibrary'
 import { Exercises } from '../exercises/Exercises'
 import { getLevels, getTopic, getTopics } from './catalog'
 import { visibleTopics } from './visibility'
@@ -17,12 +19,14 @@ import { contentSections, type ContentSection } from './sections'
 export function Topics({
   settings,
   initialTopicId,
+  initialContentId,
   onBackToList,
   section,
   onOpenSection,
 }: {
   settings: Settings
   initialTopicId?: string | null
+  initialContentId?: string
   onBackToList?: () => void
   section?: ContentSection
   onOpenSection?: (section: ContentSection, topicId: string) => void
@@ -40,6 +44,12 @@ export function Topics({
     en: settings.learningLanguage === 'en' ? (initialTopicId ?? null) : null,
     zh: settings.learningLanguage === 'zh' ? (initialTopicId ?? null) : null,
   }))
+  const [initialConversationId, setInitialConversationId] = useState<
+    string | null
+  >(section === 'conversations' ? (initialContentId ?? null) : null)
+  const [initialListeningId, setInitialListeningId] = useState<string | null>(
+    section === 'listening' ? (initialContentId ?? null) : null,
+  )
   const [openDetail, setOpenDetail] = useState<{
     topic: string
     section: ContentSection | undefined
@@ -60,8 +70,14 @@ export function Topics({
     )
   }
   if (topic) {
+    const initialDetail =
+      !!initialContentId &&
+      (section === 'chunks' ||
+        section === 'sentencePatterns' ||
+        section === 'grammar')
     const showingDetail =
-      openDetail?.topic === topic.id && openDetail.section === section
+      (openDetail?.topic === topic.id && openDetail.section === section) ||
+      initialDetail
     return (
       <section
         key="detail"
@@ -73,11 +89,17 @@ export function Topics({
             className="topic-back"
             onClick={() => {
               setSelected((current) => ({ ...current, [language]: null }))
+              setInitialConversationId(null)
+              setInitialListeningId(null)
               onBackToList?.()
               window.scrollTo({ top: 0 })
             }}
           >
-            {t('backToTopics')}
+            {section === 'conversations'
+              ? t('backToConversationCatalog')
+              : section === 'listening'
+                ? t('backToListeningCatalog')
+                : t('backToTopics')}
           </button>
         )}
         <div
@@ -125,6 +147,7 @@ export function Topics({
                   key={`${language}:${topic.id}`}
                   topicId={topic.id}
                   settings={settings}
+                  initialItemId={initialContentId}
                 />
               )}
               {(section === 'chunks' || section === 'sentencePatterns') && (
@@ -133,6 +156,7 @@ export function Topics({
                   topicId={topic.id}
                   settings={settings}
                   type={section === 'chunks' ? 'CHUNK' : 'SENTENCE_PATTERN'}
+                  initialItemId={initialContentId}
                   onDetailChange={(open) =>
                     setOpenDetail(open ? { topic: topic.id, section } : null)
                   }
@@ -143,6 +167,7 @@ export function Topics({
                   key={`${language}:${topic.id}`}
                   topicId={topic.id}
                   settings={settings}
+                  initialItemId={initialContentId}
                   onDetailChange={(open) =>
                     setOpenDetail(open ? { topic: topic.id, section } : null)
                   }
@@ -153,6 +178,7 @@ export function Topics({
                   key={`${language}:${topic.id}`}
                   topicId={topic.id}
                   settings={settings}
+                  initialConversationId={initialConversationId ?? undefined}
                 />
               )}
               {section === 'listening' && (
@@ -160,6 +186,7 @@ export function Topics({
                   key={`${language}:${topic.id}`}
                   topicId={topic.id}
                   settings={settings}
+                  initialListeningId={initialListeningId ?? undefined}
                 />
               )}
               {section === 'exercises' && (
@@ -175,6 +202,34 @@ export function Topics({
       </section>
     )
   }
+  if (section === 'conversations') {
+    return (
+      <ConversationLibrary
+        topics={topics}
+        settings={settings}
+        onOpen={(topicId, conversationId) => {
+          setSelected((current) => ({ ...current, [language]: topicId }))
+          setInitialConversationId(conversationId)
+          window.scrollTo({ top: 0 })
+        }}
+      />
+    )
+  }
+
+  if (section === 'listening') {
+    return (
+      <ListeningLibrary
+        topics={topics}
+        settings={settings}
+        onOpen={(topicId, listeningId) => {
+          setSelected((current) => ({ ...current, [language]: topicId }))
+          setInitialListeningId(listeningId)
+          window.scrollTo({ top: 0 })
+        }}
+      />
+    )
+  }
+
   return (
     <section key="list" aria-labelledby="topics-heading">
       <div className="topics-header">

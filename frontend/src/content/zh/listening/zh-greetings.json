@@ -14,5 +14,67 @@
       "en": "Hello! My name is Xiaolin. Nice to meet you.",
       "zh": "你好！我叫小林。很高兴认识你。"
     }
+  },
+  {
+    "id": "zh-greetings-phase06-language-exchange-listening",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "sourceConversationId": "zh-greetings-phase06-language-exchange",
+    "category": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    },
+    "title": {
+      "vi": "Trao đổi ngôn ngữ",
+      "en": "Language exchange",
+      "zh": "参加语言交流"
+    },
+    "transcript": "你好，你也是来参加语言交流的吗？\n是的，我第一次来。\n你在学什么语言？\n我在学英语，也想认识新朋友。\n太好了。我们可以先简单介绍一下自己。\n好。我姓王，叫小王。你呢？\n我姓李。我在附近的学校学习。\n认识你很高兴。下次我们再一起练习吧。",
+    "translation": {
+      "vi": "Chào bạn, bạn cũng đến tham gia buổi trao đổi ngôn ngữ à?\nĐúng vậy, đây là lần đầu mình đến.\nBạn đang học ngôn ngữ nào?\nMình đang học tiếng Anh và cũng muốn làm quen bạn mới.\nHay quá. Mình có thể giới thiệu bản thân trước.\nĐược. Mình họ Vương, tên là Tiểu Vương. Còn bạn?\nMình họ Lý. Mình học ở trường gần đây.\nRất vui được làm quen. Lần sau mình cùng luyện tập nhé.",
+      "en": "Hi, are you here for the language exchange too?\nYes, it’s my first time here.\nWhat language are you learning?\nI’m learning English and I’d also like to meet new people.\nGreat. We can introduce ourselves first.\nSure. My surname is Wang. I’m Xiaowang. What about you?\nMy surname is Li. I study at a nearby school.\nNice to meet you. Let’s practise together next time.",
+      "zh": "你好，你也是来参加语言交流的吗？\n是的，我第一次来。\n你在学什么语言？\n我在学英语，也想认识新朋友。\n太好了。我们可以先简单介绍一下自己。\n好。我姓王，叫小王。你呢？\n我姓李。我在附近的学校学习。\n认识你很高兴。下次我们再一起练习吧。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    }
+  },
+  {
+    "id": "zh-greetings-phase06-ask-to-repeat-listening",
+    "language": "zh",
+    "topicId": "zh-greetings",
+    "sourceConversationId": "zh-greetings-phase06-ask-to-repeat",
+    "category": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    },
+    "title": {
+      "vi": "Nhờ người khác nhắc lại",
+      "en": "Asking someone to repeat",
+      "zh": "请别人再说一遍"
+    },
+    "transcript": "不好意思，你刚才说什么？\n我说我们在学校门口见面。\n是今天下午吗？\n对，下午三点。\n这里有点儿吵，请你说慢一点儿。\n没问题。今天下午三点，在学校门口。\n我听清楚了，谢谢你。\n不客气，到时候见。",
+    "translation": {
+      "vi": "Xin lỗi, lúc nãy bạn nói gì vậy?\nMình nói chúng ta gặp nhau ở cổng trường.\nLà chiều nay phải không?\nĐúng, ba giờ chiều.\nỞ đây hơi ồn, bạn nói chậm hơn một chút nhé.\nKhông sao. Ba giờ chiều nay, ở cổng trường.\nMình nghe rõ rồi, cảm ơn bạn.\nKhông có gì, hẹn gặp bạn lúc đó.",
+      "en": "Sorry, what did you just say?\nI said we would meet at the school gate.\nIs that this afternoon?\nYes, at three in the afternoon.\nIt’s a little noisy here. Please speak more slowly.\nNo problem. Today at three, at the school gate.\nI heard you clearly. Thank you.\nYou’re welcome. See you then.",
+      "zh": "不好意思，你刚才说什么？\n我说我们在学校门口见面。\n是今天下午吗？\n对，下午三点。\n这里有点儿吵，请你说慢一点儿。\n没问题。今天下午三点，在学校门口。\n我听清楚了，谢谢你。\n不客气，到时候见。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    }
   }
 ]

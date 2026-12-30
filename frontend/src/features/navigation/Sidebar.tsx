@@ -4,6 +4,7 @@ import type { ContentSection } from '../topics/sections'
 export type Page =
   | 'dashboard'
   | 'topics'
+  | 'search'
   | 'learningPath'
   | 'reviewPage'
   | 'bookmarks'
@@ -25,6 +26,11 @@ const navigation: { page: Page; label: string; icon: string }[] = [
     page: 'topics',
     label: 'topics',
     icon: 'M3 7l9-4 9 4-9 4-9-4z M3 12l9 4 9-4 M3 17l9 4 9-4',
+  },
+  {
+    page: 'search',
+    label: 'search',
+    icon: 'M10.5 3a7.5 7.5 0 105.3 12.8L21 21 M16 10.5h-11 M10.5 5v11',
   },
   {
     page: 'vocabulary',

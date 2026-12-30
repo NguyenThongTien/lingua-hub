@@ -550,6 +550,47 @@ input[type='range'] {
   max-width: 300px;
   font-weight: 600;
 }
+.listening-controls button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.listening-playback {
+  display: grid;
+  gap: 7px;
+  margin: 14px 0 18px;
+  max-width: 560px;
+}
+.listening-playback-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+.listening-playback progress {
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: #e6eaf1;
+}
+.listening-playback progress::-webkit-progress-bar {
+  border-radius: 999px;
+  background: #e6eaf1;
+}
+.listening-playback progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: #4f46e5;
+  transition: width 180ms linear;
+}
+.listening-playback progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: #4f46e5;
+}
+.listening-playback small {
+  color: #687386;
+}
 .listening-transcript {
   border-left: 3px solid #4f46e5;
   padding-left: 16px;
@@ -558,6 +599,67 @@ input[type='range'] {
 .listening-transcript p {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+.search-controls {
+  display: grid;
+  grid-template-columns: minmax(240px, 2fr) repeat(2, minmax(150px, 1fr));
+  align-items: end;
+  gap: 12px;
+  margin: 18px 0;
+}
+.search-controls label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+.search-controls input,
+.search-controls select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #d6dce8;
+  border-radius: 8px;
+  color: inherit;
+  background: var(--surface, #fff);
+  font: inherit;
+}
+.search-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 12px;
+}
+.search-result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+.search-result h2,
+.search-result p {
+  margin: 0;
+}
+.search-result p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.search-result small {
+  color: #687386;
+}
+.search-result-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.search-result .topic-open {
+  margin-top: auto;
+}
+@media (max-width: 680px) {
+  .search-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .search-query {
+    grid-column: 1 / -1;
+  }
 }
 
 .exercise-card {

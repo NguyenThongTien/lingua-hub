@@ -14,5 +14,67 @@
       "en": "I would like rice and a glass of water.",
       "zh": "我想要米饭和一杯水。"
     }
+  },
+  {
+    "id": "zh-food-phase06-cafe-order-listening",
+    "language": "zh",
+    "topicId": "zh-food",
+    "sourceConversationId": "zh-food-phase06-cafe-order",
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    },
+    "title": {
+      "vi": "Gọi món ở quán cà phê",
+      "en": "Ordering at a café",
+      "zh": "在咖啡馆点餐"
+    },
+    "transcript": "你好，请问现在可以点餐吗？\n可以。这是菜单，你想喝点儿什么？\n我要一杯热茶，不要糖。\n好的。你想吃米饭还是面条？\n面条。里面有牛肉吗？\n有牛肉，也有青菜。\n听起来不错。请给我一碗。\n好的，请稍等一会儿。",
+    "translation": {
+      "vi": "Chào bạn, bây giờ mình gọi món được chưa?\nĐược. Đây là thực đơn, bạn muốn uống gì?\nCho mình một trà nóng, không đường.\nĐược. Bạn muốn ăn cơm hay mì?\nMì. Trong đó có thịt bò không?\nCó thịt bò và rau xanh.\nNghe ngon đấy. Cho mình một bát nhé.\nĐược, bạn đợi một lát nhé.",
+      "en": "Hello, may I order now?\nOf course. Here is the menu. What would you like to drink?\nI’d like a hot tea without sugar.\nSure. Would you like rice or noodles?\nNoodles. Does it contain beef?\nYes, it has beef and vegetables.\nThat sounds good. I’ll have a bowl, please.\nAll right. Please wait a moment.",
+      "zh": "你好，请问现在可以点餐吗？\n可以。这是菜单，你想喝点儿什么？\n我要一杯热茶，不要糖。\n好的。你想吃米饭还是面条？\n面条。里面有牛肉吗？\n有牛肉，也有青菜。\n听起来不错。请给我一碗。\n好的，请稍等一会儿。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
+  },
+  {
+    "id": "zh-food-phase06-dietary-question-listening",
+    "language": "zh",
+    "topicId": "zh-food",
+    "sourceConversationId": "zh-food-phase06-dietary-question",
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    },
+    "title": {
+      "vi": "Hỏi về thành phần món ăn",
+      "en": "Asking about food ingredients",
+      "zh": "询问食物成分"
+    },
+    "transcript": "请问这道菜辣不辣？\n有一点儿辣，不过可以做得不辣。\n太好了。我不太能吃辣。\n你对别的食物过敏吗？\n我不能吃花生。\n我去问一下厨房，确认这道菜里没有花生。\n谢谢你。我可以等一会儿。\n没问题，我马上回来告诉你。",
+    "translation": {
+      "vi": "Món này có cay không?\nHơi cay, nhưng có thể làm không cay.\nTốt quá. Mình không ăn cay giỏi lắm.\nBạn có dị ứng với thức ăn nào khác không?\nMình không ăn được đậu phộng.\nMình sẽ hỏi bếp để xác nhận món này không có đậu phộng.\nCảm ơn bạn. Mình có thể đợi một chút.\nKhông sao, mình sẽ quay lại báo bạn ngay.",
+      "en": "Is this dish spicy?\nIt’s a little spicy, but we can make it mild.\nGreat. I can’t eat much spicy food.\nAre you allergic to any other foods?\nI can’t eat peanuts.\nI’ll check with the kitchen to make sure there are no peanuts.\nThank you. I can wait.\nNo problem. I’ll be right back with the answer.",
+      "zh": "请问这道菜辣不辣？\n有一点儿辣，不过可以做得不辣。\n太好了。我不太能吃辣。\n你对别的食物过敏吗？\n我不能吃花生。\n我去问一下厨房，确认这道菜里没有花生。\n谢谢你。我可以等一会儿。\n没问题，我马上回来告诉你。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    }
   }
 ]

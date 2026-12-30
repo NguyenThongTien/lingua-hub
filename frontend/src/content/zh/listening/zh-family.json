@@ -14,5 +14,67 @@
       "en": "This is my older sister. We live with our mother.",
       "zh": "这是我的姐姐。我们和妈妈一起住。"
     }
+  },
+  {
+    "id": "zh-family-phase06-weekend-visit-listening",
+    "language": "zh",
+    "topicId": "zh-family",
+    "sourceConversationId": "zh-family-phase06-weekend-visit",
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    },
+    "title": {
+      "vi": "Thăm gia đình cuối tuần",
+      "en": "Visiting family at the weekend",
+      "zh": "周末去看家人"
+    },
+    "transcript": "这个星期天我们去看奶奶，好吗？\n好啊。奶奶最近身体怎么样？\n她很好，还常常问你什么时候来。\n我也很想她。我们几点出发？\n上午十点吧，我们坐公共汽车去。\n我带一些水果，可以吗？\n可以，她最喜欢苹果。\n那我准备好以后给你打电话。",
+    "translation": {
+      "vi": "Chủ nhật này mình đi thăm bà nhé?\nĐược đó. Dạo này sức khỏe bà thế nào?\nBà khỏe, còn thường hỏi bao giờ bạn đến.\nMình cũng nhớ bà. Mấy giờ mình đi?\nMười giờ sáng nhé, mình đi xe buýt.\nMình mang ít trái cây được không?\nĐược, bà thích táo nhất.\nVậy chuẩn bị xong mình sẽ gọi cho bạn.",
+      "en": "Shall we visit Grandma this Sunday?\nSure. How has Grandma been lately?\nShe’s well and often asks when you’ll come.\nI miss her too. What time shall we leave?\nLet’s go at ten in the morning and take the bus.\nCan I bring some fruit?\nOf course. Apples are her favourite.\nThen I’ll call you when I’m ready.",
+      "zh": "这个星期天我们去看奶奶，好吗？\n好啊。奶奶最近身体怎么样？\n她很好，还常常问你什么时候来。\n我也很想她。我们几点出发？\n上午十点吧，我们坐公共汽车去。\n我带一些水果，可以吗？\n可以，她最喜欢苹果。\n那我准备好以后给你打电话。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    }
+  },
+  {
+    "id": "zh-family-phase06-chores-listening",
+    "language": "zh",
+    "topicId": "zh-family",
+    "sourceConversationId": "zh-family-phase06-chores",
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    },
+    "title": {
+      "vi": "Cùng nhau làm việc nhà",
+      "en": "Doing chores together",
+      "zh": "一起做家务"
+    },
+    "transcript": "客厅需要打扫一下。你现在有时间吗？\n有。我先把桌子擦干净。\n那我去扫地，再把垃圾拿出去。\n好的。你能帮我把这些书放回去吗？\n当然。书应该放在哪儿？\n放在电视旁边的架子上。\n都收拾好了。我们现在做晚饭吧。\n好，今天我来洗菜。",
+    "translation": {
+      "vi": "Phòng khách cần dọn một chút. Bây giờ bạn có thời gian không?\nCó. Mình lau sạch bàn trước.\nVậy mình quét nhà rồi mang rác ra ngoài.\nĐược. Bạn giúp mình cất mấy quyển sách này nhé?\nTất nhiên. Sách nên để ở đâu?\nĐể lên kệ bên cạnh TV.\nDọn xong rồi. Giờ mình nấu bữa tối nhé.\nĐược, hôm nay mình rửa rau.",
+      "en": "The living room needs cleaning. Do you have time now?\nYes. I’ll wipe the table first.\nI’ll sweep the floor and take out the rubbish.\nOkay. Can you help me put these books away?\nSure. Where should they go?\nOn the shelf next to the television.\nEverything is tidy. Let’s make dinner now.\nAll right. I’ll wash the vegetables today.",
+      "zh": "客厅需要打扫一下。你现在有时间吗？\n有。我先把桌子擦干净。\n那我去扫地，再把垃圾拿出去。\n好的。你能帮我把这些书放回去吗？\n当然。书应该放在哪儿？\n放在电视旁边的架子上。\n都收拾好了。我们现在做晚饭吧。\n好，今天我来洗菜。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 1
+      }
+    }
   }
 ]

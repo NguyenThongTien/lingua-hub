@@ -28,5 +28,393 @@
         }
       }
     ]
+  },
+  {
+    "id": "en-greetings-phase06-language-exchange",
+    "language": "en",
+    "topicId": "en-greetings",
+    "title": {
+      "vi": "Trao đổi ngôn ngữ",
+      "en": "At a language exchange",
+      "zh": "语言交流"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Hi, is this your first language exchange?",
+        "translation": {
+          "vi": "Chào bạn, đây là buổi trao đổi ngôn ngữ đầu tiên của bạn à?",
+          "en": "Hi, is this your first language exchange?",
+          "zh": "你好，这是你第一次参加语言交流活动吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Yes. I’m a little nervous.",
+        "translation": {
+          "vi": "Ừ, mình hơi hồi hộp.",
+          "en": "Yes. I’m a little nervous.",
+          "zh": "是的，我有点儿紧张。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Don’t worry. What language are you learning?",
+        "translation": {
+          "vi": "Đừng lo. Bạn đang học ngôn ngữ nào?",
+          "en": "Don’t worry. What language are you learning?",
+          "zh": "别担心。你在学什么语言？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’m learning English. I can understand more than I can speak.",
+        "translation": {
+          "vi": "Mình đang học tiếng Anh. Mình nghe hiểu tốt hơn nói.",
+          "en": "I’m learning English. I can understand more than I can speak.",
+          "zh": "我在学英语。我听得比说得好。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That’s fine. We can speak slowly.",
+        "translation": {
+          "vi": "Không sao. Chúng ta có thể nói chậm.",
+          "en": "That’s fine. We can speak slowly.",
+          "zh": "没关系，我们可以说慢一点儿。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Great. What do you like doing in your free time?",
+        "translation": {
+          "vi": "Hay quá. Bạn thích làm gì lúc rảnh?",
+          "en": "Great. What do you like doing in your free time?",
+          "zh": "太好了。你空闲的时候喜欢做什么？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I like cooking and going for walks. How about you?",
+        "translation": {
+          "vi": "Mình thích nấu ăn và đi dạo. Còn bạn?",
+          "en": "I like cooking and going for walks. How about you?",
+          "zh": "我喜欢做饭和散步。你呢？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I enjoy reading. It was nice talking with you.",
+        "translation": {
+          "vi": "Mình thích đọc sách. Nói chuyện với bạn vui lắm.",
+          "en": "I enjoy reading. It was nice talking with you.",
+          "zh": "我喜欢看书。很高兴跟你聊天。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    },
+    "category": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    }
+  },
+  {
+    "id": "en-greetings-phase06-ask-to-repeat",
+    "language": "en",
+    "topicId": "en-greetings",
+    "title": {
+      "vi": "Nhờ người khác nhắc lại",
+      "en": "Asking someone to repeat",
+      "zh": "请别人再说一遍"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Excuse me, could you say that again?",
+        "translation": {
+          "vi": "Xin lỗi, bạn có thể nói lại được không?",
+          "en": "Excuse me, could you say that again?",
+          "zh": "不好意思，你能再说一遍吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Of course. I said the meeting starts at six.",
+        "translation": {
+          "vi": "Được chứ. Mình nói cuộc họp bắt đầu lúc sáu giờ.",
+          "en": "Of course. I said the meeting starts at six.",
+          "zh": "当然可以。我说会议六点开始。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Did you say six or seven?",
+        "translation": {
+          "vi": "Bạn nói sáu giờ hay bảy giờ?",
+          "en": "Did you say six or seven?",
+          "zh": "你说六点还是七点？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Six o’clock, in the main room.",
+        "translation": {
+          "vi": "Sáu giờ, ở phòng chính.",
+          "en": "Six o’clock, in the main room.",
+          "zh": "六点，在大厅。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Sorry, it’s noisy here. Could you speak a little louder?",
+        "translation": {
+          "vi": "Xin lỗi, ở đây ồn quá. Bạn nói to hơn một chút được không?",
+          "en": "Sorry, it’s noisy here. Could you speak a little louder?",
+          "zh": "不好意思，这里有点儿吵。你能说大声一点儿吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Sure. The meeting starts at six in the main room.",
+        "translation": {
+          "vi": "Được. Cuộc họp bắt đầu lúc sáu giờ ở phòng chính.",
+          "en": "Sure. The meeting starts at six in the main room.",
+          "zh": "可以。会议六点在大厅开始。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Thanks. I’ve got it now.",
+        "translation": {
+          "vi": "Cảm ơn, giờ mình hiểu rồi.",
+          "en": "Thanks. I’ve got it now.",
+          "zh": "谢谢，我现在明白了。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "No problem. See you there.",
+        "translation": {
+          "vi": "Không có gì. Gặp bạn ở đó nhé.",
+          "en": "No problem. See you there.",
+          "zh": "不客气，到时候见。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    },
+    "category": {
+      "vi": "Chào hỏi",
+      "en": "Greetings",
+      "zh": "问候"
+    }
+  },
+  {
+    "id": "en-greetings-phase06-conference-networking",
+    "language": "en",
+    "topicId": "en-greetings",
+    "category": {
+      "vi": "Kết nối tại hội nghị",
+      "en": "Networking at a conference",
+      "zh": "在会议上交流"
+    },
+    "title": {
+      "vi": "Làm quen tại hội nghị",
+      "en": "Meeting people at a conference",
+      "zh": "在会议上认识新朋友"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Hi, I don’t think we’ve met. I’m Maya from the design team.",
+        "translation": {
+          "vi": "Chào bạn, hình như chúng ta chưa gặp nhau. Mình là Maya ở nhóm thiết kế.",
+          "en": "Hi, I don’t think we’ve met. I’m Maya from the design team.",
+          "zh": "你好，我们好像还没见过。我是设计组的玛雅。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Nice to meet you. I’m Daniel, and I work on product research.",
+        "translation": {
+          "vi": "Rất vui được gặp bạn. Mình là Daniel, làm nghiên cứu sản phẩm.",
+          "en": "Nice to meet you. I’m Daniel, and I work on product research.",
+          "zh": "很高兴认识你。我叫丹尼尔，负责产品研究。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "What brought you to this conference?",
+        "translation": {
+          "vi": "Điều gì đưa bạn đến hội nghị này?",
+          "en": "What brought you to this conference?",
+          "zh": "你为什么来参加这次会议？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’m presenting our study on how people use language apps.",
+        "translation": {
+          "vi": "Mình sẽ trình bày nghiên cứu về cách mọi người dùng ứng dụng ngôn ngữ.",
+          "en": "I’m presenting our study on how people use language apps.",
+          "zh": "我要介绍一项关于人们如何使用语言学习软件的研究。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That sounds relevant to our work. Are you speaking today?",
+        "translation": {
+          "vi": "Nghe liên quan đến công việc của nhóm mình đấy. Hôm nay bạn trình bày à?",
+          "en": "That sounds relevant to our work. Are you speaking today?",
+          "zh": "这和我们的工作很相关。你今天要发言吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "At three. I’d be interested to hear how your team approaches the design side.",
+        "translation": {
+          "vi": "Lúc ba giờ. Mình cũng muốn nghe nhóm bạn tiếp cận phần thiết kế thế nào.",
+          "en": "At three. I’d be interested to hear how your team approaches the design side.",
+          "zh": "下午三点。我也很想了解你们团队如何处理设计方面的问题。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I can introduce you to our lead after the next session.",
+        "translation": {
+          "vi": "Sau phiên tiếp theo mình có thể giới thiệu bạn với trưởng nhóm.",
+          "en": "I can introduce you to our lead after the next session.",
+          "zh": "下一场结束后，我可以介绍你认识我们的负责人。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Thanks, I’d appreciate that. Let’s exchange details before we head in.",
+        "translation": {
+          "vi": "Cảm ơn, mình rất cảm kích. Mình trao đổi thông tin trước khi vào nhé.",
+          "en": "Thanks, I’d appreciate that. Let’s exchange details before we head in.",
+          "zh": "谢谢，我很感谢。我们进去之前交换一下联系方式吧。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-greetings-phase06-conference-panel-discussion",
+    "language": "en",
+    "topicId": "en-greetings",
+    "category": {
+      "vi": "Trao đổi chuyên môn",
+      "en": "Professional discussion",
+      "zh": "专业交流"
+    },
+    "title": {
+      "vi": "Thảo luận sau buổi tọa đàm",
+      "en": "Discussing a panel talk",
+      "zh": "讨论座谈会内容"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "The panel raised an interesting question about whether technology changes the way people learn.",
+        "translation": {
+          "vi": "Buổi tọa đàm nêu một câu hỏi thú vị: liệu công nghệ có làm thay đổi cách con người học hay không.",
+          "en": "The panel raised an interesting question about whether technology changes the way people learn.",
+          "zh": "座谈会提出了一个有意思的问题：科技是否改变了人们的学习方式。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I agree, although I thought the speakers treated access as a secondary issue.",
+        "translation": {
+          "vi": "Mình đồng ý, dù mình thấy các diễn giả xem khả năng tiếp cận như vấn đề thứ yếu.",
+          "en": "I agree, although I thought the speakers treated access as a secondary issue.",
+          "zh": "我同意，不过我觉得发言者把使用便利性当成了次要问题。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That was my impression too. The tools may be effective, but only if learners can actually use them.",
+        "translation": {
+          "vi": "Mình cũng có cảm giác đó. Công cụ có thể hiệu quả, nhưng chỉ khi người học thực sự sử dụng được.",
+          "en": "That was my impression too. The tools may be effective, but only if learners can actually use them.",
+          "zh": "我也有同感。工具也许有效，但前提是学习者确实能够使用。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Exactly. The discussion focused on outcomes without asking who was being left out.",
+        "translation": {
+          "vi": "Đúng vậy. Cuộc thảo luận tập trung vào kết quả mà chưa hỏi ai đang bị bỏ lại phía sau.",
+          "en": "Exactly. The discussion focused on outcomes without asking who was being left out.",
+          "zh": "正是如此。讨论只关注了结果，却没有追问哪些人被排除在外。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Still, the classroom examples were persuasive. They showed how feedback can be adjusted in real time.",
+        "translation": {
+          "vi": "Dù vậy, các ví dụ trong lớp học khá thuyết phục, cho thấy phản hồi có thể được điều chỉnh theo thời gian thực.",
+          "en": "Still, the classroom examples were persuasive. They showed how feedback can be adjusted in real time.",
+          "zh": "不过，课堂案例很有说服力，展示了如何实时调整反馈。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "They were. I’d like to see a longer study before drawing broader conclusions.",
+        "translation": {
+          "vi": "Đúng. Mình muốn thấy một nghiên cứu dài hạn hơn trước khi rút ra kết luận rộng hơn.",
+          "en": "They were. I’d like to see a longer study before drawing broader conclusions.",
+          "zh": "确实如此。在得出更广泛的结论之前，我希望能看到更长期的研究。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That seems fair. Perhaps we could compare notes after reading the paper.",
+        "translation": {
+          "vi": "Nghe hợp lý. Có lẽ sau khi đọc bài nghiên cứu, chúng ta trao đổi thêm nhé.",
+          "en": "That seems fair. Perhaps we could compare notes after reading the paper.",
+          "zh": "这很合理。也许读完论文以后，我们可以交流一下看法。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’d welcome that. Send me the link when you have a chance.",
+        "translation": {
+          "vi": "Mình rất sẵn lòng. Khi nào tiện bạn gửi mình đường dẫn nhé.",
+          "en": "I’d welcome that. Send me the link when you have a chance.",
+          "zh": "我很乐意。方便的时候把链接发给我吧。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C1"
+      }
+    }
   }
 ]

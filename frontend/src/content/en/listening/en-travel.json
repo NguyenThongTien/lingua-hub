@@ -14,5 +14,125 @@
       "en": "Where is the station? It is near the park.",
       "zh": "车站在哪里？它在公园附近。"
     }
+  },
+  {
+    "id": "en-travel-phase06-train-ticket-listening",
+    "language": "en",
+    "topicId": "en-travel",
+    "sourceConversationId": "en-travel-phase06-train-ticket",
+    "title": {
+      "vi": "Mua vé tàu",
+      "en": "Buying a train ticket",
+      "zh": "在火车站买票"
+    },
+    "transcript": "I’d like a ticket to Brighton for tomorrow morning.\nWould you prefer the 8:15 or the 9:00 train?\nThe earlier one, please. Does it stop anywhere on the way?\nIt stops once at Easton. The journey takes about an hour.\nCan I reserve a seat by the window?\nYes. There’s an extra charge of three pounds.\nThat’s fine. Is the return ticket valid all day?\nYes, you can take any return train after noon.",
+    "translation": {
+      "vi": "Tôi muốn mua vé đi Brighton vào sáng mai.\nBạn muốn đi chuyến 8 giờ 15 hay 9 giờ?\nCho tôi chuyến sớm hơn. Tàu có dừng ở ga nào dọc đường không?\nTàu dừng một lần ở Easton. Hành trình mất khoảng một giờ.\nTôi đặt chỗ cạnh cửa sổ được không?\nĐược. Phí thêm là ba bảng.\nĐược. Vé khứ hồi có hiệu lực cả ngày không?\nCó, bạn có thể đi bất kỳ chuyến về nào sau buổi trưa.",
+      "en": "I’d like a ticket to Brighton for tomorrow morning.\nWould you prefer the 8:15 or the 9:00 train?\nThe earlier one, please. Does it stop anywhere on the way?\nIt stops once at Easton. The journey takes about an hour.\nCan I reserve a seat by the window?\nYes. There’s an extra charge of three pounds.\nThat’s fine. Is the return ticket valid all day?\nYes, you can take any return train after noon.",
+      "zh": "我想买一张明天上午去布莱顿的票。\n你想坐八点十五分还是九点的火车？\n请给我早一点儿的。这趟车中途停车吗？\n它在伊斯顿停一次，全程大约一个小时。\n我可以预订靠窗的座位吗？\n可以，需要另外付三英镑。\n没问题。往返票全天有效吗？\n有效，中午以后你可以坐任何一班返程车。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    },
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    }
+  },
+  {
+    "id": "en-travel-phase06-hotel-checkin-listening",
+    "language": "en",
+    "topicId": "en-travel",
+    "sourceConversationId": "en-travel-phase06-hotel-checkin",
+    "title": {
+      "vi": "Nhận phòng khách sạn",
+      "en": "Checking into a hotel",
+      "zh": "在酒店办理入住"
+    },
+    "transcript": "Good evening. I have a reservation under the name Nguyen.\nYes, I’ve found it. You booked a double room for two nights.\nThat’s right. Is breakfast included?\nYes, it’s served from seven until ten on the first floor.\nCould you tell me how to connect to the Wi-Fi?\nThe network name and password are on your key card.\nThanks. Is there somewhere I can leave my luggage tomorrow?\nCertainly. We can keep it at reception until you leave.",
+    "translation": {
+      "vi": "Chào buổi tối. Tôi có đặt phòng tên Nguyen.\nVâng, tôi tìm thấy rồi. Bạn đặt phòng đôi hai đêm.\nĐúng vậy. Phòng có bao gồm bữa sáng không?\nCó, bữa sáng được phục vụ từ bảy đến mười giờ ở tầng một.\nBạn hướng dẫn tôi kết nối Wi-Fi được không?\nTên mạng và mật khẩu nằm trên thẻ phòng của bạn.\nCảm ơn. Ngày mai tôi có thể gửi hành lý ở đâu?\nĐược chứ. Chúng tôi có thể giữ ở quầy lễ tân đến khi bạn đi.",
+      "en": "Good evening. I have a reservation under the name Nguyen.\nYes, I’ve found it. You booked a double room for two nights.\nThat’s right. Is breakfast included?\nYes, it’s served from seven until ten on the first floor.\nCould you tell me how to connect to the Wi-Fi?\nThe network name and password are on your key card.\nThanks. Is there somewhere I can leave my luggage tomorrow?\nCertainly. We can keep it at reception until you leave.",
+      "zh": "晚上好。我用阮这个名字预订了房间。\n找到了。您订了一间双人房，住两晚。\n是的。房间包括早餐吗？\n包括。早餐在一楼供应，时间是七点到十点。\n请问怎么连接无线网？\n网络名称和密码写在房卡上。\n谢谢。明天我可以把行李寄存在什么地方？\n当然可以。我们可以把行李保管在前台，直到您离开。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    },
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    }
+  },
+  {
+    "id": "en-travel-phase06-flight-disruption-listening",
+    "language": "en",
+    "topicId": "en-travel",
+    "sourceConversationId": "en-travel-phase06-flight-disruption",
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    },
+    "title": {
+      "vi": "Xử lý chuyến bay bị hủy",
+      "en": "Rebooking after a cancelled flight",
+      "zh": "航班取消后改签"
+    },
+    "transcript": "I’ve just been told that my flight has been cancelled. What are my options?\nI’m sorry. We can rebook you on the flight tomorrow morning or arrange a refund.\nIf I take the morning flight, will the airline cover a hotel tonight?\nBecause the cancellation was caused by a technical issue, you’re entitled to accommodation.\nPlease rebook me, then. I have a connection later tomorrow.\nI’ll check whether the new arrival time gives you enough time to connect.\nCould you also provide written confirmation for my travel insurance?\nCertainly. I’ll print the confirmation and the hotel voucher for you.",
+    "translation": {
+      "vi": "Tôi vừa được báo chuyến bay bị hủy. Tôi có những lựa chọn nào?\nRất tiếc. Chúng tôi có thể đổi sang chuyến sáng mai hoặc hoàn tiền.\nNếu đi chuyến sáng mai, hãng có chi trả khách sạn tối nay không?\nVì chuyến bay bị hủy do sự cố kỹ thuật, bạn được hỗ trợ chỗ ở.\nVậy vui lòng đổi vé giúp tôi. Ngày mai tôi còn chuyến nối tiếp.\nTôi sẽ kiểm tra giờ đến mới có đủ thời gian để nối chuyến không.\nBạn cấp cho tôi xác nhận bằng văn bản để gửi bảo hiểm du lịch được không?\nĐược chứ. Tôi sẽ in xác nhận và phiếu khách sạn cho bạn.",
+      "en": "I’ve just been told that my flight has been cancelled. What are my options?\nI’m sorry. We can rebook you on the flight tomorrow morning or arrange a refund.\nIf I take the morning flight, will the airline cover a hotel tonight?\nBecause the cancellation was caused by a technical issue, you’re entitled to accommodation.\nPlease rebook me, then. I have a connection later tomorrow.\nI’ll check whether the new arrival time gives you enough time to connect.\nCould you also provide written confirmation for my travel insurance?\nCertainly. I’ll print the confirmation and the hotel voucher for you.",
+      "zh": "我刚刚得知航班取消了。现在有哪些处理办法？\n很抱歉。我们可以为您改签到明天上午的航班，也可以办理退款。\n如果我改乘明早的航班，航空公司会承担今晚的住宿吗？\n由于航班因技术问题取消，您有权获得住宿安排。\n那请帮我改签吧。我明天晚些时候还要转机。\n我会确认新的到达时间是否留出了足够的转机时间。\n您也可以提供书面证明，供我提交给旅行保险吗？\n当然可以。我会为您打印证明和酒店凭证。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-travel-phase06-responsible-tourism-listening",
+    "language": "en",
+    "topicId": "en-travel",
+    "sourceConversationId": "en-travel-phase06-responsible-tourism",
+    "category": {
+      "vi": "Du lịch có trách nhiệm",
+      "en": "Responsible tourism",
+      "zh": "负责任的旅行"
+    },
+    "title": {
+      "vi": "Trao đổi với công ty du lịch về chuyến đi",
+      "en": "Discussing a trip with a travel adviser",
+      "zh": "和旅行顾问讨论行程"
+    },
+    "transcript": "I’d like to see the region without contributing to overtourism in the smaller villages.\nWe can arrange a longer stay in one town and use local trains for day trips.\nThat would suit me. I’d also prefer guides who live in the communities we visit.\nI can recommend several locally owned operators. They keep more of the income in the area.\nCould you explain how the walking tour handles access for visitors with limited mobility?\nThe standard route has stairs, but there’s an accessible alternative with the same stops.\nPlease include that option and avoid activities that involve captive wildlife.\nUnderstood. I’ll send a revised itinerary with transport details and accessibility notes.",
+    "translation": {
+      "vi": "Tôi muốn khám phá vùng này mà không góp phần làm quá tải du lịch ở các làng nhỏ.\nChúng tôi có thể sắp xếp ở lâu hơn tại một thị trấn và đi tàu địa phương trong ngày.\nNhư vậy hợp với tôi. Tôi cũng muốn hướng dẫn viên là người sống tại cộng đồng mình ghé thăm.\nTôi có thể giới thiệu vài đơn vị do người địa phương sở hữu. Thu nhập sẽ ở lại địa phương nhiều hơn.\nBạn giải thích tour đi bộ hỗ trợ khách hạn chế vận động như thế nào được không?\nTuyến thường có cầu thang, nhưng có tuyến thay thế dễ tiếp cận với các điểm dừng tương tự.\nVui lòng đưa lựa chọn đó vào và tránh hoạt động liên quan đến động vật hoang dã bị nuôi nhốt.\nTôi hiểu. Tôi sẽ gửi lịch trình điều chỉnh, kèm thông tin di chuyển và khả năng tiếp cận.",
+      "en": "I’d like to see the region without contributing to overtourism in the smaller villages.\nWe can arrange a longer stay in one town and use local trains for day trips.\nThat would suit me. I’d also prefer guides who live in the communities we visit.\nI can recommend several locally owned operators. They keep more of the income in the area.\nCould you explain how the walking tour handles access for visitors with limited mobility?\nThe standard route has stairs, but there’s an accessible alternative with the same stops.\nPlease include that option and avoid activities that involve captive wildlife.\nUnderstood. I’ll send a revised itinerary with transport details and accessibility notes.",
+      "zh": "我想游览这一地区，同时避免加剧小村庄的过度旅游。\n我们可以安排您在一个小镇多住几天，再乘当地火车一日往返。\n这很适合我。我也希望导游来自我们将要探访的当地社区。\n我可以推荐几家由当地人经营的旅行社，这样更多收入会留在当地。\n请问步行团如何照顾行动不便的游客？\n常规路线有台阶，但也有一条停靠点相同、无障碍的替代路线。\n请把这个选择列入行程，也不要安排涉及圈养野生动物的活动。\n明白。我会发送修改后的行程，并附上交通和无障碍说明。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C1"
+      }
+    }
   }
 ]

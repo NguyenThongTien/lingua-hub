@@ -1,0 +1,198 @@
+[
+  {
+    "id": "zh-hsk30-2025-5-phase06-project-meeting",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-5",
+    "category": {
+      "vi": "Công việc và hợp tác",
+      "en": "Work and collaboration",
+      "zh": "工作与合作"
+    },
+    "title": {
+      "vi": "Điều phối tiến độ dự án",
+      "en": "Coordinating a project",
+      "zh": "协调项目进度"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "我们先确认一下本周的项目进度。",
+        "translation": {
+          "vi": "Trước tiên mình xác nhận tiến độ dự án tuần này nhé.",
+          "en": "Let’s first confirm the project’s progress this week.",
+          "zh": "我们先确认一下本周的项目进度。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "设计部分已经完成，但是测试比原计划慢了两天。",
+        "translation": {
+          "vi": "Phần thiết kế đã xong, nhưng kiểm thử chậm hơn kế hoạch hai ngày.",
+          "en": "The design is complete, but testing is two days behind schedule.",
+          "zh": "设计部分已经完成，但是测试比原计划慢了两天。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "主要问题是测试环境还没有准备好吗？",
+        "translation": {
+          "vi": "Vấn đề chính là môi trường kiểm thử chưa sẵn sàng phải không?",
+          "en": "Is the main issue that the testing environment isn’t ready yet?",
+          "zh": "主要问题是测试环境还没有准备好吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "对，技术组正在解决一个数据同步的问题。",
+        "translation": {
+          "vi": "Đúng vậy, nhóm kỹ thuật đang xử lý vấn đề đồng bộ dữ liệu.",
+          "en": "Yes. The technical team is resolving a data synchronization issue.",
+          "zh": "对，技术组正在解决一个数据同步的问题。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我们能不能先测试不受这个问题影响的功能？",
+        "translation": {
+          "vi": "Ta có thể kiểm thử trước những chức năng không bị ảnh hưởng không?",
+          "en": "Could we test the features that aren’t affected by this issue first?",
+          "zh": "我们能不能先测试不受这个问题影响的功能？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "可以。我会重新安排顺序，并告诉大家新的计划。",
+        "translation": {
+          "vi": "Được. Mình sẽ sắp xếp lại thứ tự và báo kế hoạch mới cho mọi người.",
+          "en": "Yes. I’ll reorder the tasks and share the updated plan.",
+          "zh": "可以。我会重新安排顺序，并告诉大家新的计划。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "如果周五以前还没解决，我们需要通知客户。",
+        "translation": {
+          "vi": "Nếu trước thứ Sáu vẫn chưa xử lý xong, ta cần báo khách hàng.",
+          "en": "If it isn’t resolved by Friday, we’ll need to inform the client.",
+          "zh": "如果周五以前还没解决，我们需要通知客户。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "明白。我今天下班以前给你一个准确的时间表。",
+        "translation": {
+          "vi": "Mình hiểu. Trước khi hết giờ hôm nay, mình sẽ gửi bạn lịch trình chính xác.",
+          "en": "Understood. I’ll send you a firm timeline before the end of today.",
+          "zh": "明白。我今天下班以前给你一个准确的时间表。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 5
+      }
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-5-phase06-job-interview",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-5",
+    "category": {
+      "vi": "Công việc và hợp tác",
+      "en": "Work and collaboration",
+      "zh": "工作与合作"
+    },
+    "title": {
+      "vi": "Tham gia phỏng vấn xin việc",
+      "en": "Taking part in a job interview",
+      "zh": "参加工作面试"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "请先简单介绍一下你自己。",
+        "translation": {
+          "vi": "Trước tiên bạn hãy giới thiệu ngắn gọn về bản thân.",
+          "en": "Could you briefly introduce yourself first?",
+          "zh": "请先简单介绍一下你自己。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我在大学学习市场营销，毕业以后做了三年项目管理。",
+        "translation": {
+          "vi": "Tôi học marketing ở đại học và đã làm quản lý dự án ba năm sau khi tốt nghiệp.",
+          "en": "I studied marketing at university and have worked in project management for three years.",
+          "zh": "我在大学学习市场营销，毕业以后做了三年项目管理。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "你为什么想来我们公司工作？",
+        "translation": {
+          "vi": "Vì sao bạn muốn làm việc ở công ty chúng tôi?",
+          "en": "Why would you like to work for our company?",
+          "zh": "你为什么想来我们公司工作？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我很认同贵公司的产品方向，也希望负责更完整的项目。",
+        "translation": {
+          "vi": "Tôi đồng tình với định hướng sản phẩm của quý công ty và muốn phụ trách dự án trọn vẹn hơn.",
+          "en": "I support your product direction and hope to take responsibility for more complete projects.",
+          "zh": "我很认同贵公司的产品方向，也希望负责更完整的项目。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "你遇到过最困难的工作问题是什么？",
+        "translation": {
+          "vi": "Khó khăn lớn nhất bạn từng gặp trong công việc là gì?",
+          "en": "What has been the most difficult challenge in your work?",
+          "zh": "你遇到过最困难的工作问题是什么？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "有一次项目时间很紧，我重新安排了任务，也及时和客户沟通。",
+        "translation": {
+          "vi": "Có lần thời gian dự án rất gấp, tôi sắp xếp lại công việc và trao đổi kịp thời với khách hàng.",
+          "en": "Once, a project had a tight deadline, so I reorganized tasks and communicated with the client promptly.",
+          "zh": "有一次项目时间很紧，我重新安排了任务，也及时和客户沟通。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "你从那次经历中学到了什么？",
+        "translation": {
+          "vi": "Bạn học được gì từ trải nghiệm đó?",
+          "en": "What did you learn from that experience?",
+          "zh": "你从那次经历中学到了什么？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我学会了早点发现风险，并且让团队及时了解变化。",
+        "translation": {
+          "vi": "Tôi học cách nhận ra rủi ro sớm và giúp cả nhóm nắm được thay đổi kịp thời.",
+          "en": "I learned to identify risks earlier and keep the team informed about changes.",
+          "zh": "我学会了早点发现风险，并且让团队及时了解变化。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 5
+      }
+    }
+  }
+]

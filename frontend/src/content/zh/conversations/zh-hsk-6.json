@@ -1,0 +1,198 @@
+[
+  {
+    "id": "zh-hsk30-2025-6-phase06-research-collaboration",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-6",
+    "category": {
+      "vi": "Học tập và nghiên cứu",
+      "en": "Study and research",
+      "zh": "学习与研究"
+    },
+    "title": {
+      "vi": "Thảo luận hợp tác nghiên cứu",
+      "en": "Discussing research collaboration",
+      "zh": "讨论研究合作"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "我看了你们最近发表的报告，里面的数据很有启发性。",
+        "translation": {
+          "vi": "Tôi đã đọc báo cáo gần đây của các bạn, số liệu trong đó rất gợi mở.",
+          "en": "I read your recent report, and the data was very thought-provoking.",
+          "zh": "我看了你们最近发表的报告，里面的数据很有启发性。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "谢谢。我们花了不少时间核对不同地区的样本。",
+        "translation": {
+          "vi": "Cảm ơn. Chúng tôi đã dành khá nhiều thời gian đối chiếu mẫu từ các khu vực khác nhau.",
+          "en": "Thank you. We spent a great deal of time comparing samples from different regions.",
+          "zh": "谢谢。我们花了不少时间核对不同地区的样本。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我尤其关注你们如何处理样本数量不平衡的问题。",
+        "translation": {
+          "vi": "Tôi đặc biệt quan tâm cách các bạn xử lý tình trạng số lượng mẫu không đồng đều.",
+          "en": "I’m particularly interested in how you handled the imbalance in sample sizes.",
+          "zh": "我尤其关注你们如何处理样本数量不平衡的问题。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我们采用了分层抽样，也把可能产生偏差的部分写进了限制说明。",
+        "translation": {
+          "vi": "Chúng tôi dùng phương pháp lấy mẫu phân tầng và nêu các khả năng sai lệch trong phần hạn chế.",
+          "en": "We used stratified sampling and documented potential sources of bias in the limitations.",
+          "zh": "我们采用了分层抽样，也把可能产生偏差的部分写进了限制说明。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "如果扩大到其他语言环境，方法还需要调整吗？",
+        "translation": {
+          "vi": "Nếu mở rộng sang môi trường ngôn ngữ khác, phương pháp có cần điều chỉnh không?",
+          "en": "Would the method need to change if it were expanded to other language contexts?",
+          "zh": "如果扩大到其他语言环境，方法还需要调整吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "需要。我们必须重新验证测量方式，不能直接假设结果可以比较。",
+        "translation": {
+          "vi": "Có. Chúng ta phải kiểm định lại cách đo, không thể mặc định kết quả so sánh được.",
+          "en": "Yes. We would need to validate the measures again rather than assume the results are directly comparable.",
+          "zh": "需要。我们必须重新验证测量方式，不能直接假设结果可以比较。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我们正在做相关项目，也许可以交换研究方案。",
+        "translation": {
+          "vi": "Nhóm tôi đang làm dự án liên quan, có lẽ hai bên có thể trao đổi đề cương nghiên cứu.",
+          "en": "We’re working on a related project; perhaps we could exchange research proposals.",
+          "zh": "我们正在做相关项目，也许可以交换研究方案。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "很欢迎。我们可以先讨论共同的问题，再决定是否合作收集数据。",
+        "translation": {
+          "vi": "Rất hoan nghênh. Ta có thể bàn về câu hỏi chung trước rồi quyết định có cùng thu thập dữ liệu không.",
+          "en": "We’d welcome that. We could discuss shared questions before deciding whether to collect data together.",
+          "zh": "很欢迎。我们可以先讨论共同的问题，再决定是否合作收集数据。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 6
+      }
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-6-phase06-community-volunteering",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-6",
+    "category": {
+      "vi": "Cộng đồng và dịch vụ công",
+      "en": "Community and public services",
+      "zh": "社区与公共服务"
+    },
+    "title": {
+      "vi": "Tổ chức hoạt động tình nguyện cộng đồng",
+      "en": "Organizing a community volunteer project",
+      "zh": "筹备社区志愿活动"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "社区调查显示，很多老人不知道附近有哪些公共服务。",
+        "translation": {
+          "vi": "Khảo sát cộng đồng cho thấy nhiều người cao tuổi không biết các dịch vụ công gần nhà.",
+          "en": "The community survey shows many older residents don’t know which public services are nearby.",
+          "zh": "社区调查显示，很多老人不知道附近有哪些公共服务。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我们可以先把信息整理成容易阅读的说明，再通过社区中心发放。",
+        "translation": {
+          "vi": "Ta có thể biên soạn thông tin thành hướng dẫn dễ đọc rồi phát qua trung tâm cộng đồng.",
+          "en": "We could make the information easier to read and distribute it through the community center.",
+          "zh": "我们可以先把信息整理成容易阅读的说明，再通过社区中心发放。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "还应该考虑视力不好或者不熟悉手机应用的人。",
+        "translation": {
+          "vi": "Cũng nên tính đến người thị lực kém hoặc không quen dùng ứng dụng điện thoại.",
+          "en": "We should also consider people with limited vision or little familiarity with phone apps.",
+          "zh": "还应该考虑视力不好或者不熟悉手机应用的人。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "同意。纸质版本和电话咨询都应该保留。",
+        "translation": {
+          "vi": "Đồng ý. Cần giữ cả bản giấy lẫn dịch vụ tư vấn qua điện thoại.",
+          "en": "Agreed. We should keep printed copies and a phone advice service.",
+          "zh": "同意。纸质版本和电话咨询都应该保留。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "志愿者培训时，怎样避免把复杂情况说得过于简单？",
+        "translation": {
+          "vi": "Khi huấn luyện tình nguyện viên, làm sao tránh giải thích tình huống phức tạp quá đơn giản?",
+          "en": "How can we avoid oversimplifying complex cases during volunteer training?",
+          "zh": "志愿者培训时，怎样避免把复杂情况说得过于简单？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "可以先练习倾听和转介，而不是要求志愿者立即给出答案。",
+        "translation": {
+          "vi": "Ta có thể luyện kỹ năng lắng nghe và chuyển tuyến, thay vì yêu cầu tình nguyện viên trả lời ngay.",
+          "en": "We can practise listening and referral instead of expecting volunteers to give immediate answers.",
+          "zh": "可以先练习倾听和转介，而不是要求志愿者立即给出答案。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "这个办法比较稳妥。我们还需要明确哪些信息不能公开。",
+        "translation": {
+          "vi": "Cách đó thận trọng hơn. Ta cũng cần xác định thông tin nào không được công khai.",
+          "en": "That is more responsible. We also need to clarify which information must remain private.",
+          "zh": "这个办法比较稳妥。我们还需要明确哪些信息不能公开。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我会把隐私原则写进培训材料，并请专业人员审核。",
+        "translation": {
+          "vi": "Tôi sẽ đưa nguyên tắc bảo mật vào tài liệu tập huấn và nhờ chuyên gia duyệt.",
+          "en": "I’ll include privacy principles in the training materials and ask a specialist to review them.",
+          "zh": "我会把隐私原则写进培训材料，并请专业人员审核。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 6
+      }
+    }
+  }
+]

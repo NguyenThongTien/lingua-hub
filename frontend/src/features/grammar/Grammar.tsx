@@ -18,10 +18,12 @@ import { getGrammar, type GrammarLesson } from './catalog'
 export function Grammar({
   topicId,
   settings,
+  initialItemId,
   onDetailChange,
 }: {
   topicId: string
   settings: Settings
+  initialItemId?: string
   onDetailChange?: (open: boolean) => void
 }) {
   const { t } = useTranslation()
@@ -32,7 +34,9 @@ export function Grammar({
   const [saveError, setSaveError] = useState(false)
   const [speechError, setSpeechError] = useState(false)
   const [saving, setSaving] = useState<string | null>(null)
-  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [selectedId, setSelectedId] = useState<string | null>(
+    initialItemId ?? null,
+  )
   const [query, setQuery] = useState('')
   const [page, setPage] = useState(0)
   const headingRef = useRef<HTMLHeadingElement>(null)
@@ -308,26 +312,28 @@ export function Grammar({
                   {selected.explanation.en ?? machine?.explanation.en}
                 </p>
               )}
-              {language === 'zh' && (selected.title.zh ||
-                vietnamese?.titleZh ||
-                machine?.title.zh) && (
-                <p>
-                  <strong>中文:</strong>{' '}
-                  {selected.title.zh ??
-                    vietnamese?.titleZh ??
-                    machine?.title.zh}
-                </p>
-              )}
-              {language === 'zh' && (selected.explanation.zh ||
-                vietnamese?.explanationZh ||
-                machine?.explanation.zh) && (
-                <p>
-                  <strong>中文 · {t('grammarExplanation')}:</strong>{' '}
-                  {selected.explanation.zh ??
-                    vietnamese?.explanationZh ??
-                    machine?.explanation.zh}
-                </p>
-              )}
+              {language === 'zh' &&
+                (selected.title.zh ||
+                  vietnamese?.titleZh ||
+                  machine?.title.zh) && (
+                  <p>
+                    <strong>中文:</strong>{' '}
+                    {selected.title.zh ??
+                      vietnamese?.titleZh ??
+                      machine?.title.zh}
+                  </p>
+                )}
+              {language === 'zh' &&
+                (selected.explanation.zh ||
+                  vietnamese?.explanationZh ||
+                  machine?.explanation.zh) && (
+                  <p>
+                    <strong>中文 · {t('grammarExplanation')}:</strong>{' '}
+                    {selected.explanation.zh ??
+                      vietnamese?.explanationZh ??
+                      machine?.explanation.zh}
+                  </p>
+                )}
               {(vietnamese || machine) && (
                 <small>{t('generatedTranslationPending')}</small>
               )}
@@ -469,14 +475,15 @@ export function Grammar({
                             automatic?.explanation.vi}
                         </p>
                       )}
-                      {language === 'zh' && (reference?.explanationZh ||
-                        automatic?.explanation.zh) && (
-                        <p>
-                          <strong>中文 · {t('grammarExplanation')}:</strong>{' '}
-                          {reference?.explanationZh ??
-                            automatic?.explanation.zh}
-                        </p>
-                      )}
+                      {language === 'zh' &&
+                        (reference?.explanationZh ||
+                          automatic?.explanation.zh) && (
+                          <p>
+                            <strong>中文 · {t('grammarExplanation')}:</strong>{' '}
+                            {reference?.explanationZh ??
+                              automatic?.explanation.zh}
+                          </p>
+                        )}
                       {(reference?.origin === 'generated' ||
                         reference?.zhOrigin === 'generated' ||
                         automatic) && (

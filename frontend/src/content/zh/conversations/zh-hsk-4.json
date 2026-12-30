@@ -1,0 +1,198 @@
+[
+  {
+    "id": "zh-hsk30-2025-4-phase06-clinic-appointment",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-4",
+    "category": {
+      "vi": "Sức khỏe và khám bệnh",
+      "en": "Health and appointments",
+      "zh": "健康与就医"
+    },
+    "title": {
+      "vi": "Đặt lịch khám",
+      "en": "Making a medical appointment",
+      "zh": "预约看病"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "您好，我想预约这周看医生。",
+        "translation": {
+          "vi": "Chào bạn, tôi muốn đặt lịch khám trong tuần này.",
+          "en": "Hello, I’d like to make a doctor’s appointment this week.",
+          "zh": "您好，我想预约这周看医生。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "您哪里不舒服？我们要安排合适的时间。",
+        "translation": {
+          "vi": "Bạn thấy không khỏe ở đâu? Chúng tôi sẽ sắp xếp thời gian phù hợp.",
+          "en": "What seems to be the problem? We can find an appropriate time.",
+          "zh": "您哪里不舒服？我们要安排合适的时间。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我最近一直咳嗽，晚上也睡不好。",
+        "translation": {
+          "vi": "Gần đây tôi ho liên tục và buổi tối ngủ không ngon.",
+          "en": "I’ve had a persistent cough and haven’t been sleeping well.",
+          "zh": "我最近一直咳嗽，晚上也睡不好。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "您有没有发烧或者呼吸困难？",
+        "translation": {
+          "vi": "Bạn có sốt hoặc khó thở không?",
+          "en": "Have you had a fever or any difficulty breathing?",
+          "zh": "您有没有发烧或者呼吸困难？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "没有发烧，不过运动以后有点儿喘。",
+        "translation": {
+          "vi": "Tôi không sốt, nhưng hơi hụt hơi sau khi vận động.",
+          "en": "No fever, but I get a little short of breath after exercise.",
+          "zh": "没有发烧，不过运动以后有点儿喘。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我可以给您安排明天下午两点。",
+        "translation": {
+          "vi": "Tôi có thể xếp lịch cho bạn lúc hai giờ chiều mai.",
+          "en": "I can book you for two tomorrow afternoon.",
+          "zh": "我可以给您安排明天下午两点。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "可以。看病以前需要带什么证件？",
+        "translation": {
+          "vi": "Được. Tôi cần mang giấy tờ gì khi đi khám?",
+          "en": "That works. What identification should I bring?",
+          "zh": "可以。看病以前需要带什么证件？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "请带上身份证和以前的检查结果。",
+        "translation": {
+          "vi": "Vui lòng mang theo căn cước và kết quả khám trước đây.",
+          "en": "Please bring your ID and any previous test results.",
+          "zh": "请带上身份证和以前的检查结果。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 4
+      }
+    }
+  },
+  {
+    "id": "zh-hsk30-2025-4-phase06-apartment-repair",
+    "language": "zh",
+    "topicId": "zh-hsk30-2025-4",
+    "category": {
+      "vi": "Nhà ở và sinh hoạt",
+      "en": "Housing and daily life",
+      "zh": "住房与生活"
+    },
+    "title": {
+      "vi": "Báo sự cố cần sửa chữa trong căn hộ",
+      "en": "Reporting a repair in an apartment",
+      "zh": "报告房间需要维修"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "您好，我住在三号楼五零二。厨房的水龙头漏水了。",
+        "translation": {
+          "vi": "Xin chào, tôi ở tòa số 3, phòng 502. Vòi nước bếp bị rò.",
+          "en": "Hello, I live at 502 in building 3. The kitchen tap is leaking.",
+          "zh": "您好，我住在三号楼五零二。厨房的水龙头漏水了。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "漏得很严重吗？地上有很多水吗？",
+        "translation": {
+          "vi": "Nó rò nhiều không? Sàn có nhiều nước không?",
+          "en": "Is it leaking badly? Is there a lot of water on the floor?",
+          "zh": "漏得很严重吗？地上有很多水吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "现在漏得不快，我已经在下面放了一个盆。",
+        "translation": {
+          "vi": "Hiện tại nước không rò nhanh, tôi đã đặt chậu bên dưới.",
+          "en": "It isn’t leaking quickly now. I’ve put a bowl underneath it.",
+          "zh": "现在漏得不快，我已经在下面放了一个盆。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好的，我今天下午请维修人员过去看看。",
+        "translation": {
+          "vi": "Được, chiều nay tôi sẽ nhờ nhân viên sửa chữa qua xem.",
+          "en": "All right. I’ll ask a repair person to come this afternoon.",
+          "zh": "好的，我今天下午请维修人员过去看看。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我三点以后在家。来以前可以给我打个电话吗？",
+        "translation": {
+          "vi": "Sau ba giờ tôi ở nhà. Trước khi đến, anh/chị gọi cho tôi được không?",
+          "en": "I’ll be home after three. Could you call me before you come?",
+          "zh": "我三点以后在家。来以前可以给我打个电话吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "没问题。请您把厨房的门打开。",
+        "translation": {
+          "vi": "Được. Vui lòng mở cửa bếp nhé.",
+          "en": "No problem. Please leave the kitchen door unlocked.",
+          "zh": "没问题。请您把厨房的门打开。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我会在家等。修理大概需要多长时间？",
+        "translation": {
+          "vi": "Tôi sẽ ở nhà chờ. Sửa chữa mất khoảng bao lâu?",
+          "en": "I’ll wait at home. About how long will the repair take?",
+          "zh": "我会在家等。修理大概需要多长时间？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "如果只是换水龙头，半个小时左右就够了。",
+        "translation": {
+          "vi": "Nếu chỉ thay vòi nước thì khoảng nửa tiếng là đủ.",
+          "en": "If it’s only a tap replacement, about half an hour should be enough.",
+          "zh": "如果只是换水龙头，半个小时左右就够了。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 4
+      }
+    }
+  }
+]

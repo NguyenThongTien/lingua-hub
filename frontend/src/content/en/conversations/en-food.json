@@ -28,5 +28,393 @@
         }
       }
     ]
+  },
+  {
+    "id": "en-food-phase06-cafe-order",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Gọi món ở quán cà phê",
+      "en": "Ordering at a café",
+      "zh": "在咖啡馆点餐"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Hi. Could I see the menu, please?",
+        "translation": {
+          "vi": "Chào bạn. Cho mình xem thực đơn được không?",
+          "en": "Hi. Could I see the menu, please?",
+          "zh": "你好，可以给我看一下菜单吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Certainly. Would you like something to drink first?",
+        "translation": {
+          "vi": "Được chứ. Bạn muốn gọi đồ uống trước không?",
+          "en": "Certainly. Would you like something to drink first?",
+          "zh": "当然可以。你想先点喝的吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I’ll have an iced coffee, please.",
+        "translation": {
+          "vi": "Cho mình một cà phê đá.",
+          "en": "I’ll have an iced coffee, please.",
+          "zh": "请给我一杯冰咖啡。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Would you like milk or sugar with that?",
+        "translation": {
+          "vi": "Bạn có muốn thêm sữa hay đường không?",
+          "en": "Would you like milk or sugar with that?",
+          "zh": "你要加牛奶还是糖？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "A little milk, but no sugar. And I’d like the vegetable sandwich.",
+        "translation": {
+          "vi": "Cho mình một chút sữa, không đường. Mình gọi sandwich rau củ nữa.",
+          "en": "A little milk, but no sugar. And I’d like the vegetable sandwich.",
+          "zh": "加一点儿牛奶，不加糖。我还要一个蔬菜三明治。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "The sandwich comes with a side salad. Is that all right?",
+        "translation": {
+          "vi": "Sandwich có kèm salad. Như vậy được chứ?",
+          "en": "The sandwich comes with a side salad. Is that all right?",
+          "zh": "三明治配一份沙拉，可以吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That sounds good. How long will it take?",
+        "translation": {
+          "vi": "Nghe được đấy. Bao lâu thì có món?",
+          "en": "That sounds good. How long will it take?",
+          "zh": "听起来不错。要等多长时间？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "About ten minutes. I’ll bring it to your table.",
+        "translation": {
+          "vi": "Khoảng mười phút. Mình sẽ mang ra bàn cho bạn.",
+          "en": "About ten minutes. I’ll bring it to your table.",
+          "zh": "大约十分钟。我会给你送到桌上。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A2"
+      }
+    },
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    }
+  },
+  {
+    "id": "en-food-phase06-dietary-question",
+    "language": "en",
+    "topicId": "en-food",
+    "title": {
+      "vi": "Hỏi về thành phần món ăn",
+      "en": "Checking food ingredients",
+      "zh": "询问食物成分"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Does this soup contain peanuts?",
+        "translation": {
+          "vi": "Món súp này có đậu phộng không?",
+          "en": "Does this soup contain peanuts?",
+          "zh": "这个汤里有花生吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Let me check with the kitchen. Do you have an allergy?",
+        "translation": {
+          "vi": "Để mình hỏi bếp nhé. Bạn bị dị ứng à?",
+          "en": "Let me check with the kitchen. Do you have an allergy?",
+          "zh": "我问一下厨房。你对花生过敏吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Yes, even a small amount is a problem.",
+        "translation": {
+          "vi": "Đúng vậy, dù chỉ một lượng nhỏ cũng nguy hiểm.",
+          "en": "Yes, even a small amount is a problem.",
+          "zh": "是的，哪怕一点儿也不行。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Thanks for telling me. The soup is made with peanut oil.",
+        "translation": {
+          "vi": "Cảm ơn bạn đã báo. Món súp có dùng dầu đậu phộng.",
+          "en": "Thanks for telling me. The soup is made with peanut oil.",
+          "zh": "谢谢你告诉我。这道汤用了花生油。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Then I’ll choose something else. Is the rice dish safe?",
+        "translation": {
+          "vi": "Vậy mình chọn món khác. Món cơm có an toàn không?",
+          "en": "Then I’ll choose something else. Is the rice dish safe?",
+          "zh": "那我换一道菜。米饭里没有花生吧？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "It doesn’t contain peanuts, but I’ll ask them to use clean utensils.",
+        "translation": {
+          "vi": "Món đó không có đậu phộng, nhưng mình sẽ nhờ họ dùng dụng cụ sạch.",
+          "en": "It doesn’t contain peanuts, but I’ll ask them to use clean utensils.",
+          "zh": "没有花生，不过我会请他们用干净的餐具。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I appreciate that. Could I have the rice dish, please?",
+        "translation": {
+          "vi": "Cảm ơn bạn. Cho mình gọi món cơm nhé.",
+          "en": "I appreciate that. Could I have the rice dish, please?",
+          "zh": "谢谢你。请给我那道米饭。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Of course. I’ll make sure the kitchen knows about your allergy.",
+        "translation": {
+          "vi": "Được chứ. Mình sẽ chắc chắn bếp biết bạn bị dị ứng.",
+          "en": "Of course. I’ll make sure the kitchen knows about your allergy.",
+          "zh": "好的。我会提醒厨房注意你的过敏情况。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A2"
+      }
+    },
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    }
+  },
+  {
+    "id": "en-food-phase06-polite-complaint",
+    "language": "en",
+    "topicId": "en-food",
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    },
+    "title": {
+      "vi": "Góp ý lịch sự về món ăn",
+      "en": "Raising a concern about a meal",
+      "zh": "礼貌地反映菜品问题"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Excuse me, I’m afraid this dish is much colder than expected.",
+        "translation": {
+          "vi": "Xin lỗi, món này nguội hơn mình tưởng khá nhiều.",
+          "en": "Excuse me, I’m afraid this dish is much colder than expected.",
+          "zh": "不好意思，这道菜比我想象的凉很多。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’m sorry about that. Would you like me to have the kitchen warm it up?",
+        "translation": {
+          "vi": "Mình xin lỗi. Bạn muốn mình nhờ bếp hâm nóng lại không?",
+          "en": "I’m sorry about that. Would you like me to have the kitchen warm it up?",
+          "zh": "很抱歉。您希望我请厨房重新加热吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That would be helpful, thank you. I also ordered it without onions.",
+        "translation": {
+          "vi": "Như vậy thì tốt quá, cảm ơn. Mình cũng gọi món không hành.",
+          "en": "That would be helpful, thank you. I also ordered it without onions.",
+          "zh": "那太好了，谢谢。我点的是不加洋葱的。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "You’re right; I can see some onions in it. I’ll replace the dish.",
+        "translation": {
+          "vi": "Bạn nói đúng, mình thấy có hành trong món. Mình sẽ đổi món khác.",
+          "en": "You’re right; I can see some onions in it. I’ll replace the dish.",
+          "zh": "您说得对，里面确实有洋葱。我给您换一份。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I appreciate it. I don’t want to cause trouble; I just can’t eat onions.",
+        "translation": {
+          "vi": "Cảm ơn bạn. Mình không muốn làm khó, chỉ là mình không ăn được hành.",
+          "en": "I appreciate it. I don’t want to cause trouble; I just can’t eat onions.",
+          "zh": "谢谢。我不是想为难你，只是我不能吃洋葱。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "No trouble at all. I’ll make sure the kitchen prepares it correctly.",
+        "translation": {
+          "vi": "Không có gì phiền cả. Mình sẽ nhắc bếp làm đúng yêu cầu.",
+          "en": "No trouble at all. I’ll make sure the kitchen prepares it correctly.",
+          "zh": "完全没问题。我会确认厨房按要求重新准备。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Could you also bring some water while I wait?",
+        "translation": {
+          "vi": "Trong lúc chờ bạn mang giúp mình ít nước được không?",
+          "en": "Could you also bring some water while I wait?",
+          "zh": "我等的时候，可以给我拿点儿水吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Certainly. I’ll be back shortly.",
+        "translation": {
+          "vi": "Được chứ. Mình sẽ quay lại ngay.",
+          "en": "Certainly. I’ll be back shortly.",
+          "zh": "当然可以。我马上回来。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    }
+  },
+  {
+    "id": "en-food-phase06-sustainable-menu",
+    "language": "en",
+    "topicId": "en-food",
+    "category": {
+      "vi": "Ẩm thực và lựa chọn bền vững",
+      "en": "Food and sustainability",
+      "zh": "饮食与可持续生活"
+    },
+    "title": {
+      "vi": "Trao đổi về thực đơn chay",
+      "en": "Discussing vegetarian options",
+      "zh": "讨论素食选择"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I’m looking for a vegetarian option that’s filling, not just a side salad.",
+        "translation": {
+          "vi": "Mình muốn món chay đủ no, chứ không chỉ là salad ăn kèm.",
+          "en": "I’m looking for a vegetarian option that’s filling, not just a side salad.",
+          "zh": "我想找一道能吃饱的素食，而不只是配菜沙拉。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "The lentil stew is popular, and it comes with rice.",
+        "translation": {
+          "vi": "Món đậu lăng hầm được nhiều người gọi, ăn kèm cơm.",
+          "en": "The lentil stew is popular, and it comes with rice.",
+          "zh": "扁豆炖菜很受欢迎，还配米饭。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Is it made with vegetable stock? I avoid meat products entirely.",
+        "translation": {
+          "vi": "Món đó dùng nước dùng rau củ chứ? Mình hoàn toàn tránh sản phẩm từ thịt.",
+          "en": "Is it made with vegetable stock? I avoid meat products entirely.",
+          "zh": "它是用蔬菜高汤做的吗？我完全不吃肉类制品。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’ll confirm that with the kitchen. We can also check whether the bread contains dairy.",
+        "translation": {
+          "vi": "Để mình xác nhận với bếp. Mình cũng có thể hỏi bánh mì có thành phần sữa không.",
+          "en": "I’ll confirm that with the kitchen. We can also check whether the bread contains dairy.",
+          "zh": "我会向厨房确认。我们也可以问问面包里是否含有乳制品。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Thanks. I’m trying to make choices that are better for the environment as well.",
+        "translation": {
+          "vi": "Cảm ơn. Mình cũng đang cố chọn những món thân thiện với môi trường hơn.",
+          "en": "Thanks. I’m trying to make choices that are better for the environment as well.",
+          "zh": "谢谢。我也在尽量选择更环保的食物。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "In that case, the bean dish uses locally grown ingredients.",
+        "translation": {
+          "vi": "Vậy món đậu dùng nguyên liệu được trồng tại địa phương.",
+          "en": "In that case, the bean dish uses locally grown ingredients.",
+          "zh": "那样的话，豆类菜品使用的是本地种植的食材。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That sounds ideal. Could I have it with extra vegetables instead of bread?",
+        "translation": {
+          "vi": "Nghe hợp với mình đấy. Cho mình thêm rau thay bánh mì được không?",
+          "en": "That sounds ideal. Could I have it with extra vegetables instead of bread?",
+          "zh": "听起来很合适。可以多加蔬菜，不要面包吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Absolutely. I’ll note both requests and check the ingredients for you.",
+        "translation": {
+          "vi": "Được chứ. Mình sẽ ghi lại cả hai yêu cầu và kiểm tra thành phần.",
+          "en": "Absolutely. I’ll note both requests and check the ingredients for you.",
+          "zh": "当然可以。我会记下这两项要求，并为您确认食材。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
   }
 ]

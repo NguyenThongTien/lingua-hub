@@ -28,5 +28,393 @@
         }
       }
     ]
+  },
+  {
+    "id": "en-travel-phase06-train-ticket",
+    "language": "en",
+    "topicId": "en-travel",
+    "title": {
+      "vi": "Mua vé tàu",
+      "en": "Buying a train ticket",
+      "zh": "在火车站买票"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I’d like a ticket to Brighton for tomorrow morning.",
+        "translation": {
+          "vi": "Tôi muốn mua vé đi Brighton vào sáng mai.",
+          "en": "I’d like a ticket to Brighton for tomorrow morning.",
+          "zh": "我想买一张明天上午去布莱顿的票。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Would you prefer the 8:15 or the 9:00 train?",
+        "translation": {
+          "vi": "Bạn muốn đi chuyến 8 giờ 15 hay 9 giờ?",
+          "en": "Would you prefer the 8:15 or the 9:00 train?",
+          "zh": "你想坐八点十五分还是九点的火车？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "The earlier one, please. Does it stop anywhere on the way?",
+        "translation": {
+          "vi": "Cho tôi chuyến sớm hơn. Tàu có dừng ở ga nào dọc đường không?",
+          "en": "The earlier one, please. Does it stop anywhere on the way?",
+          "zh": "请给我早一点儿的。这趟车中途停车吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "It stops once at Easton. The journey takes about an hour.",
+        "translation": {
+          "vi": "Tàu dừng một lần ở Easton. Hành trình mất khoảng một giờ.",
+          "en": "It stops once at Easton. The journey takes about an hour.",
+          "zh": "它在伊斯顿停一次，全程大约一个小时。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Can I reserve a seat by the window?",
+        "translation": {
+          "vi": "Tôi đặt chỗ cạnh cửa sổ được không?",
+          "en": "Can I reserve a seat by the window?",
+          "zh": "我可以预订靠窗的座位吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Yes. There’s an extra charge of three pounds.",
+        "translation": {
+          "vi": "Được. Phí thêm là ba bảng.",
+          "en": "Yes. There’s an extra charge of three pounds.",
+          "zh": "可以，需要另外付三英镑。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That’s fine. Is the return ticket valid all day?",
+        "translation": {
+          "vi": "Được. Vé khứ hồi có hiệu lực cả ngày không?",
+          "en": "That’s fine. Is the return ticket valid all day?",
+          "zh": "没问题。往返票全天有效吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Yes, you can take any return train after noon.",
+        "translation": {
+          "vi": "Có, bạn có thể đi bất kỳ chuyến về nào sau buổi trưa.",
+          "en": "Yes, you can take any return train after noon.",
+          "zh": "有效，中午以后你可以坐任何一班返程车。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    },
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    }
+  },
+  {
+    "id": "en-travel-phase06-hotel-checkin",
+    "language": "en",
+    "topicId": "en-travel",
+    "title": {
+      "vi": "Nhận phòng khách sạn",
+      "en": "Checking into a hotel",
+      "zh": "在酒店办理入住"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Good evening. I have a reservation under the name Nguyen.",
+        "translation": {
+          "vi": "Chào buổi tối. Tôi có đặt phòng tên Nguyen.",
+          "en": "Good evening. I have a reservation under the name Nguyen.",
+          "zh": "晚上好。我用阮这个名字预订了房间。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Yes, I’ve found it. You booked a double room for two nights.",
+        "translation": {
+          "vi": "Vâng, tôi tìm thấy rồi. Bạn đặt phòng đôi hai đêm.",
+          "en": "Yes, I’ve found it. You booked a double room for two nights.",
+          "zh": "找到了。您订了一间双人房，住两晚。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That’s right. Is breakfast included?",
+        "translation": {
+          "vi": "Đúng vậy. Phòng có bao gồm bữa sáng không?",
+          "en": "That’s right. Is breakfast included?",
+          "zh": "是的。房间包括早餐吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Yes, it’s served from seven until ten on the first floor.",
+        "translation": {
+          "vi": "Có, bữa sáng được phục vụ từ bảy đến mười giờ ở tầng một.",
+          "en": "Yes, it’s served from seven until ten on the first floor.",
+          "zh": "包括。早餐在一楼供应，时间是七点到十点。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Could you tell me how to connect to the Wi-Fi?",
+        "translation": {
+          "vi": "Bạn hướng dẫn tôi kết nối Wi-Fi được không?",
+          "en": "Could you tell me how to connect to the Wi-Fi?",
+          "zh": "请问怎么连接无线网？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "The network name and password are on your key card.",
+        "translation": {
+          "vi": "Tên mạng và mật khẩu nằm trên thẻ phòng của bạn.",
+          "en": "The network name and password are on your key card.",
+          "zh": "网络名称和密码写在房卡上。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Thanks. Is there somewhere I can leave my luggage tomorrow?",
+        "translation": {
+          "vi": "Cảm ơn. Ngày mai tôi có thể gửi hành lý ở đâu?",
+          "en": "Thanks. Is there somewhere I can leave my luggage tomorrow?",
+          "zh": "谢谢。明天我可以把行李寄存在什么地方？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Certainly. We can keep it at reception until you leave.",
+        "translation": {
+          "vi": "Được chứ. Chúng tôi có thể giữ ở quầy lễ tân đến khi bạn đi.",
+          "en": "Certainly. We can keep it at reception until you leave.",
+          "zh": "当然可以。我们可以把行李保管在前台，直到您离开。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    },
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    }
+  },
+  {
+    "id": "en-travel-phase06-flight-disruption",
+    "language": "en",
+    "topicId": "en-travel",
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    },
+    "title": {
+      "vi": "Xử lý chuyến bay bị hủy",
+      "en": "Rebooking after a cancelled flight",
+      "zh": "航班取消后改签"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I’ve just been told that my flight has been cancelled. What are my options?",
+        "translation": {
+          "vi": "Tôi vừa được báo chuyến bay bị hủy. Tôi có những lựa chọn nào?",
+          "en": "I’ve just been told that my flight has been cancelled. What are my options?",
+          "zh": "我刚刚得知航班取消了。现在有哪些处理办法？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’m sorry. We can rebook you on the flight tomorrow morning or arrange a refund.",
+        "translation": {
+          "vi": "Rất tiếc. Chúng tôi có thể đổi sang chuyến sáng mai hoặc hoàn tiền.",
+          "en": "I’m sorry. We can rebook you on the flight tomorrow morning or arrange a refund.",
+          "zh": "很抱歉。我们可以为您改签到明天上午的航班，也可以办理退款。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "If I take the morning flight, will the airline cover a hotel tonight?",
+        "translation": {
+          "vi": "Nếu đi chuyến sáng mai, hãng có chi trả khách sạn tối nay không?",
+          "en": "If I take the morning flight, will the airline cover a hotel tonight?",
+          "zh": "如果我改乘明早的航班，航空公司会承担今晚的住宿吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Because the cancellation was caused by a technical issue, you’re entitled to accommodation.",
+        "translation": {
+          "vi": "Vì chuyến bay bị hủy do sự cố kỹ thuật, bạn được hỗ trợ chỗ ở.",
+          "en": "Because the cancellation was caused by a technical issue, you’re entitled to accommodation.",
+          "zh": "由于航班因技术问题取消，您有权获得住宿安排。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Please rebook me, then. I have a connection later tomorrow.",
+        "translation": {
+          "vi": "Vậy vui lòng đổi vé giúp tôi. Ngày mai tôi còn chuyến nối tiếp.",
+          "en": "Please rebook me, then. I have a connection later tomorrow.",
+          "zh": "那请帮我改签吧。我明天晚些时候还要转机。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’ll check whether the new arrival time gives you enough time to connect.",
+        "translation": {
+          "vi": "Tôi sẽ kiểm tra giờ đến mới có đủ thời gian để nối chuyến không.",
+          "en": "I’ll check whether the new arrival time gives you enough time to connect.",
+          "zh": "我会确认新的到达时间是否留出了足够的转机时间。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Could you also provide written confirmation for my travel insurance?",
+        "translation": {
+          "vi": "Bạn cấp cho tôi xác nhận bằng văn bản để gửi bảo hiểm du lịch được không?",
+          "en": "Could you also provide written confirmation for my travel insurance?",
+          "zh": "您也可以提供书面证明，供我提交给旅行保险吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Certainly. I’ll print the confirmation and the hotel voucher for you.",
+        "translation": {
+          "vi": "Được chứ. Tôi sẽ in xác nhận và phiếu khách sạn cho bạn.",
+          "en": "Certainly. I’ll print the confirmation and the hotel voucher for you.",
+          "zh": "当然可以。我会为您打印证明和酒店凭证。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B2"
+      }
+    }
+  },
+  {
+    "id": "en-travel-phase06-responsible-tourism",
+    "language": "en",
+    "topicId": "en-travel",
+    "category": {
+      "vi": "Du lịch có trách nhiệm",
+      "en": "Responsible tourism",
+      "zh": "负责任的旅行"
+    },
+    "title": {
+      "vi": "Trao đổi với công ty du lịch về chuyến đi",
+      "en": "Discussing a trip with a travel adviser",
+      "zh": "和旅行顾问讨论行程"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I’d like to see the region without contributing to overtourism in the smaller villages.",
+        "translation": {
+          "vi": "Tôi muốn khám phá vùng này mà không góp phần làm quá tải du lịch ở các làng nhỏ.",
+          "en": "I’d like to see the region without contributing to overtourism in the smaller villages.",
+          "zh": "我想游览这一地区，同时避免加剧小村庄的过度旅游。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "We can arrange a longer stay in one town and use local trains for day trips.",
+        "translation": {
+          "vi": "Chúng tôi có thể sắp xếp ở lâu hơn tại một thị trấn và đi tàu địa phương trong ngày.",
+          "en": "We can arrange a longer stay in one town and use local trains for day trips.",
+          "zh": "我们可以安排您在一个小镇多住几天，再乘当地火车一日往返。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That would suit me. I’d also prefer guides who live in the communities we visit.",
+        "translation": {
+          "vi": "Như vậy hợp với tôi. Tôi cũng muốn hướng dẫn viên là người sống tại cộng đồng mình ghé thăm.",
+          "en": "That would suit me. I’d also prefer guides who live in the communities we visit.",
+          "zh": "这很适合我。我也希望导游来自我们将要探访的当地社区。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I can recommend several locally owned operators. They keep more of the income in the area.",
+        "translation": {
+          "vi": "Tôi có thể giới thiệu vài đơn vị do người địa phương sở hữu. Thu nhập sẽ ở lại địa phương nhiều hơn.",
+          "en": "I can recommend several locally owned operators. They keep more of the income in the area.",
+          "zh": "我可以推荐几家由当地人经营的旅行社，这样更多收入会留在当地。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Could you explain how the walking tour handles access for visitors with limited mobility?",
+        "translation": {
+          "vi": "Bạn giải thích tour đi bộ hỗ trợ khách hạn chế vận động như thế nào được không?",
+          "en": "Could you explain how the walking tour handles access for visitors with limited mobility?",
+          "zh": "请问步行团如何照顾行动不便的游客？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "The standard route has stairs, but there’s an accessible alternative with the same stops.",
+        "translation": {
+          "vi": "Tuyến thường có cầu thang, nhưng có tuyến thay thế dễ tiếp cận với các điểm dừng tương tự.",
+          "en": "The standard route has stairs, but there’s an accessible alternative with the same stops.",
+          "zh": "常规路线有台阶，但也有一条停靠点相同、无障碍的替代路线。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Please include that option and avoid activities that involve captive wildlife.",
+        "translation": {
+          "vi": "Vui lòng đưa lựa chọn đó vào và tránh hoạt động liên quan đến động vật hoang dã bị nuôi nhốt.",
+          "en": "Please include that option and avoid activities that involve captive wildlife.",
+          "zh": "请把这个选择列入行程，也不要安排涉及圈养野生动物的活动。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Understood. I’ll send a revised itinerary with transport details and accessibility notes.",
+        "translation": {
+          "vi": "Tôi hiểu. Tôi sẽ gửi lịch trình điều chỉnh, kèm thông tin di chuyển và khả năng tiếp cận.",
+          "en": "Understood. I’ll send a revised itinerary with transport details and accessibility notes.",
+          "zh": "明白。我会发送修改后的行程，并附上交通和无障碍说明。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C1"
+      }
+    }
   }
 ]

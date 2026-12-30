@@ -5,7 +5,7 @@
       "language": "en",
       "type": "conversations",
       "path": "src/content/en/conversations/en-family.json",
-      "count": 1,
+      "count": 6,
       "topicIds": [
         "en-family"
       ],
@@ -18,7 +18,7 @@
       "language": "en",
       "type": "conversations",
       "path": "src/content/en/conversations/en-food.json",
-      "count": 1,
+      "count": 5,
       "topicIds": [
         "en-food"
       ],
@@ -31,7 +31,7 @@
       "language": "en",
       "type": "conversations",
       "path": "src/content/en/conversations/en-greetings.json",
-      "count": 1,
+      "count": 5,
       "topicIds": [
         "en-greetings"
       ],
@@ -44,7 +44,7 @@
       "language": "en",
       "type": "conversations",
       "path": "src/content/en/conversations/en-travel.json",
-      "count": 1,
+      "count": 5,
       "topicIds": [
         "en-travel"
       ],
@@ -187,7 +187,7 @@
       "language": "en",
       "type": "listening",
       "path": "src/content/en/listening/en-family.json",
-      "count": 1,
+      "count": 6,
       "topicIds": [
         "en-family"
       ],
@@ -200,7 +200,7 @@
       "language": "en",
       "type": "listening",
       "path": "src/content/en/listening/en-food.json",
-      "count": 1,
+      "count": 5,
       "topicIds": [
         "en-food"
       ],
@@ -213,7 +213,7 @@
       "language": "en",
       "type": "listening",
       "path": "src/content/en/listening/en-greetings.json",
-      "count": 1,
+      "count": 5,
       "topicIds": [
         "en-greetings"
       ],
@@ -226,7 +226,7 @@
       "language": "en",
       "type": "listening",
       "path": "src/content/en/listening/en-travel.json",
-      "count": 1,
+      "count": 5,
       "topicIds": [
         "en-travel"
       ],
@@ -916,7 +916,7 @@
       "language": "zh",
       "type": "conversations",
       "path": "src/content/zh/conversations/zh-family.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-family"
       ],
@@ -929,7 +929,7 @@
       "language": "zh",
       "type": "conversations",
       "path": "src/content/zh/conversations/zh-food.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-food"
       ],
@@ -942,7 +942,7 @@
       "language": "zh",
       "type": "conversations",
       "path": "src/content/zh/conversations/zh-greetings.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-greetings"
       ],
@@ -954,8 +954,47 @@
     {
       "language": "zh",
       "type": "conversations",
+      "path": "src/content/zh/conversations/zh-hsk-4.json",
+      "count": 2,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
+      "path": "src/content/zh/conversations/zh-hsk-5.json",
+      "count": 2,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
+      "path": "src/content/zh/conversations/zh-hsk-6.json",
+      "count": 2,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "conversations",
       "path": "src/content/zh/conversations/zh-travel.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-travel"
       ],
@@ -1176,7 +1215,7 @@
       "language": "zh",
       "type": "listening",
       "path": "src/content/zh/listening/zh-family.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-family"
       ],
@@ -1189,7 +1228,7 @@
       "language": "zh",
       "type": "listening",
       "path": "src/content/zh/listening/zh-food.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-food"
       ],
@@ -1202,7 +1241,7 @@
       "language": "zh",
       "type": "listening",
       "path": "src/content/zh/listening/zh-greetings.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-greetings"
       ],
@@ -1214,8 +1253,47 @@
     {
       "language": "zh",
       "type": "listening",
+      "path": "src/content/zh/listening/zh-hsk30-2025-4.json",
+      "count": 2,
+      "topicIds": [
+        "zh-hsk30-2025-4"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK4"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
+      "path": "src/content/zh/listening/zh-hsk30-2025-5.json",
+      "count": 2,
+      "topicIds": [
+        "zh-hsk30-2025-5"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK5"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
+      "path": "src/content/zh/listening/zh-hsk30-2025-6.json",
+      "count": 2,
+      "topicIds": [
+        "zh-hsk30-2025-6"
+      ],
+      "global": false,
+      "topicLevels": [
+        "HSK6"
+      ]
+    },
+    {
+      "language": "zh",
+      "type": "listening",
       "path": "src/content/zh/listening/zh-travel.json",
-      "count": 1,
+      "count": 3,
       "topicIds": [
         "zh-travel"
       ],

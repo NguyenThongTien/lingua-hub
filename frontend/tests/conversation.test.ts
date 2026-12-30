@@ -35,6 +35,68 @@ test('each legacy topic has a localized conversation for both roles', () => {
   }
 })
 
+test('Phase 6 adds multi-turn situation dialogues with explicit level and review state', () => {
+  const scenarios = [
+    ['en-greetings', 'CEFR'],
+    ['en-family', 'CEFR'],
+    ['en-food', 'CEFR'],
+    ['en-travel', 'CEFR'],
+    ['zh-greetings', 'HSK'],
+    ['zh-family', 'HSK'],
+    ['zh-food', 'HSK'],
+    ['zh-travel', 'HSK'],
+    ['zh-hsk30-2025-4', 'HSK'],
+    ['zh-hsk30-2025-5', 'HSK'],
+    ['zh-hsk30-2025-6', 'HSK'],
+  ] as const
+  const seenLevels = new Set<string>()
+  for (const [topicId, system] of scenarios) {
+    const language = topicId.startsWith('en-') ? 'en' : 'zh'
+    const dialogs = getConversations(language, topicId)
+    assert.ok(dialogs.length >= 2, `${topicId} should have multiple scenarios`)
+    const added = dialogs.filter((item) => item.id.includes('-phase06-'))
+    assert.ok(added.length >= 2)
+    for (const dialog of added) {
+      assert.ok(dialog.lines.length >= 8)
+      assert.ok(dialog.category?.vi)
+      assert.ok(dialog.category?.en)
+      assert.ok(dialog.category?.zh)
+      assert.doesNotMatch(dialog.title.vi, /[\u3400-\u9fff]/)
+      assert.equal(dialog.metadata?.origin, 'generated')
+      assert.equal(dialog.metadata?.reviewStatus, 'pending')
+      assert.equal(dialog.metadata?.level?.system, system)
+      assert.ok(
+        dialog.metadata?.level &&
+          dialog.metadata.level.system !== 'unclassified',
+      )
+      const level = dialog.metadata.level.level
+      seenLevels.add(system === 'HSK' ? `HSK${level}` : String(level))
+      if (system === 'CEFR')
+        assert.ok(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(String(level)))
+      else assert.ok([1, 2, 3, 4, 5, 6].includes(Number(level)))
+      assert.ok(dialog.lines.some((line) => line.role === 'A'))
+      assert.ok(dialog.lines.some((line) => line.role === 'B'))
+      assert.ok(dialog.lines.every((line) => line.translation.vi.trim()))
+      assert.ok(
+        dialog.lines.every(
+          (line) => !/[\u3400-\u9fff]/.test(line.translation.vi),
+        ),
+      )
+      assert.ok(dialog.lines.every((line) => line.translation.en.trim()))
+      assert.ok(dialog.lines.every((line) => line.translation.zh.trim()))
+    }
+  }
+  for (const level of ['B2', 'C1', 'C2', 'HSK4', 'HSK5', 'HSK6'])
+    assert.ok(seenLevels.has(level), `Missing advanced dialogue level ${level}`)
+  const totals = (language: 'en' | 'zh') =>
+    getTopics(language).reduce(
+      (total, topic) => total + getConversations(language, topic.id).length,
+      0,
+    )
+  assert.equal(totals('en'), 21)
+  assert.equal(totals('zh'), 18)
+})
+
 test('invalid catalogs, duplicate IDs, invalid topics and missing roles are rejected', () => {
   const dialog = getConversations('en', 'en-greetings')[0]
   const topics = ['en-greetings']

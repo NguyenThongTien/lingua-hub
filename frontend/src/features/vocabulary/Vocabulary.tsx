@@ -15,9 +15,11 @@ import { loadVocabularyProgress, saveVocabularyStudy } from './repository'
 export function Vocabulary({
   topicId,
   settings,
+  initialItemId,
 }: {
   topicId: string
   settings: Settings
+  initialItemId?: string
 }) {
   const { t } = useTranslation()
   const [progress, setProgress] = useState<LearningProgress[] | null>(null)
@@ -31,7 +33,9 @@ export function Vocabulary({
     Record<string, string[][]>
   >({})
   const [classificationError, setClassificationError] = useState(false)
-  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [selectedId, setSelectedId] = useState<string | null>(
+    initialItemId ?? null,
+  )
   const dialogRef = useRef<HTMLDialogElement>(null)
   const subjectRef = useRef<HTMLDetailsElement>(null)
   const triggerRef = useRef<HTMLButtonElement | null>(null)

@@ -14,5 +14,67 @@
       "en": "Where is the station? It is near the park.",
       "zh": "车站在哪里？车站在公园附近。"
     }
+  },
+  {
+    "id": "zh-travel-phase06-train-ticket-listening",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "sourceConversationId": "zh-travel-phase06-train-ticket",
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    },
+    "title": {
+      "vi": "Mua vé tàu",
+      "en": "Buying a train ticket",
+      "zh": "在火车站买票"
+    },
+    "transcript": "你好，我想买一张去上海的火车票。\n你想买哪一天的？\n明天上午的。最早的一班几点出发？\n七点二十分。到上海大约要两个小时。\n中间需要换车吗？\n不用，这是直达车。\n请问还有靠窗的座位吗？\n有，我帮你选一个靠窗的位置。",
+    "translation": {
+      "vi": "Chào bạn, tôi muốn mua một vé tàu đi Thượng Hải.\nBạn muốn mua vé ngày nào?\nChuyến sáng mai. Chuyến sớm nhất khởi hành lúc mấy giờ?\nBảy giờ hai mươi. Đến Thượng Hải mất khoảng hai tiếng.\nGiữa đường có cần đổi tàu không?\nKhông cần, đây là chuyến đi thẳng.\nCho hỏi còn ghế cạnh cửa sổ không?\nCòn, tôi sẽ chọn cho bạn một chỗ cạnh cửa sổ.",
+      "en": "Hello, I’d like to buy a train ticket to Shanghai.\nFor which day?\nFor tomorrow morning. What time does the earliest train leave?\nAt 7:20. It takes about two hours to reach Shanghai.\nDo I need to change trains on the way?\nNo, it’s a direct train.\nAre there any window seats left?\nYes. I’ll choose a window seat for you.",
+      "zh": "你好，我想买一张去上海的火车票。\n你想买哪一天的？\n明天上午的。最早的一班几点出发？\n七点二十分。到上海大约要两个小时。\n中间需要换车吗？\n不用，这是直达车。\n请问还有靠窗的座位吗？\n有，我帮你选一个靠窗的位置。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    }
+  },
+  {
+    "id": "zh-travel-phase06-hotel-checkin-listening",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "sourceConversationId": "zh-travel-phase06-hotel-checkin",
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    },
+    "title": {
+      "vi": "Nhận phòng khách sạn",
+      "en": "Checking into a hotel",
+      "zh": "在酒店办理入住"
+    },
+    "transcript": "你好，我预订了一个房间，姓陈。\n我查到了。您订了两晚的双人房。\n对。房间里有无线网吗？\n有，密码在房卡上。早餐在一楼。\n早餐几点开始？\n早上七点到十点。\n谢谢。退房以后可以把行李放在这里吗？\n当然可以，我们可以帮您保管到下午。",
+    "translation": {
+      "vi": "Xin chào, tôi đã đặt một phòng, họ Trần.\nTôi tìm thấy rồi. Bạn đặt phòng đôi hai đêm.\nĐúng vậy. Trong phòng có Wi-Fi không?\nCó, mật khẩu ở trên thẻ phòng. Bữa sáng ở tầng một.\nBữa sáng bắt đầu lúc mấy giờ?\nTừ bảy đến mười giờ sáng.\nCảm ơn. Sau khi trả phòng tôi gửi hành lý ở đây được không?\nTất nhiên, chúng tôi có thể giữ giúp đến buổi chiều.",
+      "en": "Hello, I booked a room under the surname Chen.\nI found it. You booked a double room for two nights.\nThat’s right. Is there Wi-Fi in the room?\nYes. The password is on the key card. Breakfast is on the first floor.\nWhat time does breakfast start?\nFrom seven to ten in the morning.\nThank you. Can I leave my luggage here after checkout?\nCertainly. We can keep it for you until the afternoon.",
+      "zh": "你好，我预订了一个房间，姓陈。\n我查到了。您订了两晚的双人房。\n对。房间里有无线网吗？\n有，密码在房卡上。早餐在一楼。\n早餐几点开始？\n早上七点到十点。\n谢谢。退房以后可以把行李放在这里吗？\n当然可以，我们可以帮您保管到下午。"
+    },
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    }
   }
 ]

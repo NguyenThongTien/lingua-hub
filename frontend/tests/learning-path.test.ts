@@ -39,9 +39,9 @@ test('path is ordered by level and progress counts only completed items for the 
     ),
   )
   const topic = items.find((item) => item.topic.id === 'en-greetings')!
-  assert.equal(topic.total, 8)
+  assert.equal(topic.total, 16)
   assert.equal(topic.completed, 1)
-  assert.equal(topic.percent, 13)
+  assert.equal(topic.percent, 6)
   assert.equal(
     getLearningPath('zh', [first]).every((item) => item.completed === 0),
     true,

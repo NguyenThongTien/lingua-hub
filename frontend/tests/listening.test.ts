@@ -10,6 +10,7 @@ import {
   validateCustomListening,
 } from '../src/features/listening/custom.ts'
 import { getTopics } from '../src/features/topics/catalog.ts'
+import { getConversations } from '../src/features/conversation/catalog.ts'
 import {
   pauseSpeech,
   resumeSpeech,
@@ -45,6 +46,35 @@ test('each legacy topic has listening with transcript and localized content', ()
   }
 })
 
+test('Phase 7 listening lessons reuse Phase 6 dialogue text and translations', () => {
+  let reused = 0
+  for (const language of ['en', 'zh'] as const) {
+    for (const topic of getTopics(language)) {
+      const conversations = new Map(
+        getConversations(language, topic.id).map((item) => [item.id, item]),
+      )
+      for (const item of getListening(language, topic.id)) {
+        if (!item.sourceConversationId) continue
+        const source = conversations.get(item.sourceConversationId)
+        assert.ok(source, `Missing source dialogue for ${item.id}`)
+        assert.equal(
+          item.transcript,
+          source.lines.map((line) => line.text).join('\n'),
+        )
+        for (const locale of ['vi', 'en', 'zh'] as const)
+          assert.equal(
+            item.translation[locale],
+            source.lines.map((line) => line.translation[locale]).join('\n'),
+          )
+        assert.equal(item.metadata?.reviewStatus, 'pending')
+        assert.deepEqual(item.metadata?.level, source.metadata?.level)
+        reused++
+      }
+    }
+  }
+  assert.equal(reused, 31)
+})
+
 test('catalog rejects malformed entries, duplicates and mismatched language or topic', () => {
   const item = getListening('en', 'en-greetings')[0]
   assert.throws(() => parseListening({}, 'en', ['en-greetings']))
@@ -60,6 +90,11 @@ test('catalog rejects malformed entries, duplicates and mismatched language or t
       'en',
       ['en-greetings'],
     ),
+  )
+  assert.throws(() =>
+    parseListening([{ ...item, sourceConversationId: 'zh-other' }], 'en', [
+      'en-greetings',
+    ]),
   )
 })
 
@@ -105,11 +140,19 @@ test('listening progress is independent of other types and languages', () => {
 test('speech uses selected language and speed and exposes playback controls', () => {
   const events: string[] = []
   let spoken: { lang: string; rate: number; text: string } | undefined
+  const playbackStates: string[] = []
+  const characterPositions: number[] = []
   class MockUtterance {
     lang = ''
     rate = 1
     voice = null
     text: string
+    onstart?: () => void
+    onpause?: () => void
+    onresume?: () => void
+    onend?: () => void
+    onerror?: () => void
+    onboundary?: (event: { charIndex: number }) => void
     constructor(text: string) {
       this.text = text
     }
@@ -133,7 +176,20 @@ test('speech uses selected language and speed and exposes playback controls', ()
   }
   root.SpeechSynthesisUtterance = MockUtterance
   try {
-    speak('你好', { language: 'zh', rate: listeningRate(1.3) })
+    speak('你好', {
+      language: 'zh',
+      rate: listeningRate(1.3),
+      onStateChange: (state) => playbackStates.push(state),
+      onProgress: (position) => characterPositions.push(position),
+    })
+    if (spoken) {
+      const utterance = spoken as unknown as MockUtterance
+      utterance.onstart?.()
+      utterance.onboundary?.({ charIndex: 1 })
+      utterance.onpause?.()
+      utterance.onresume?.()
+      utterance.onend?.()
+    }
     pauseSpeech()
     resumeSpeech()
     stopSpeech()
@@ -141,6 +197,17 @@ test('speech uses selected language and speed and exposes playback controls', ()
     assert.equal(spoken?.lang, 'zh-CN')
     assert.equal(spoken?.rate, 1.3)
     assert.deepEqual(events, ['cancel', 'speak', 'pause', 'resume', 'cancel'])
+    assert.deepEqual(playbackStates, ['playing', 'paused', 'playing', 'ended'])
+    assert.deepEqual(characterPositions, [1])
+
+    speak('again', {
+      language: 'zh',
+      onStateChange: (state) => playbackStates.push(state),
+    })
+    const canceled = spoken as unknown as MockUtterance
+    stopSpeech()
+    canceled.onerror?.()
+    assert.deepEqual(playbackStates, ['playing', 'paused', 'playing', 'ended'])
   } finally {
     if (originalWindow === undefined) delete root.window
     else root.window = originalWindow

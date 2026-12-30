@@ -28,5 +28,201 @@
         }
       }
     ]
+  },
+  {
+    "id": "zh-food-phase06-cafe-order",
+    "language": "zh",
+    "topicId": "zh-food",
+    "title": {
+      "vi": "Gọi món ở quán cà phê",
+      "en": "Ordering at a café",
+      "zh": "在咖啡馆点餐"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "你好，请问现在可以点餐吗？",
+        "translation": {
+          "vi": "Chào bạn, bây giờ mình gọi món được chưa?",
+          "en": "Hello, may I order now?",
+          "zh": "你好，请问现在可以点餐吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "可以。这是菜单，你想喝点儿什么？",
+        "translation": {
+          "vi": "Được. Đây là thực đơn, bạn muốn uống gì?",
+          "en": "Of course. Here is the menu. What would you like to drink?",
+          "zh": "可以。这是菜单，你想喝点儿什么？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我要一杯热茶，不要糖。",
+        "translation": {
+          "vi": "Cho mình một trà nóng, không đường.",
+          "en": "I’d like a hot tea without sugar.",
+          "zh": "我要一杯热茶，不要糖。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好的。你想吃米饭还是面条？",
+        "translation": {
+          "vi": "Được. Bạn muốn ăn cơm hay mì?",
+          "en": "Sure. Would you like rice or noodles?",
+          "zh": "好的。你想吃米饭还是面条？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "面条。里面有牛肉吗？",
+        "translation": {
+          "vi": "Mì. Trong đó có thịt bò không?",
+          "en": "Noodles. Does it contain beef?",
+          "zh": "面条。里面有牛肉吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "有牛肉，也有青菜。",
+        "translation": {
+          "vi": "Có thịt bò và rau xanh.",
+          "en": "Yes, it has beef and vegetables.",
+          "zh": "有牛肉，也有青菜。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "听起来不错。请给我一碗。",
+        "translation": {
+          "vi": "Nghe ngon đấy. Cho mình một bát nhé.",
+          "en": "That sounds good. I’ll have a bowl, please.",
+          "zh": "听起来不错。请给我一碗。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "好的，请稍等一会儿。",
+        "translation": {
+          "vi": "Được, bạn đợi một lát nhé.",
+          "en": "All right. Please wait a moment.",
+          "zh": "好的，请稍等一会儿。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    },
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    }
+  },
+  {
+    "id": "zh-food-phase06-dietary-question",
+    "language": "zh",
+    "topicId": "zh-food",
+    "title": {
+      "vi": "Hỏi về thành phần món ăn",
+      "en": "Asking about food ingredients",
+      "zh": "询问食物成分"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "请问这道菜辣不辣？",
+        "translation": {
+          "vi": "Món này có cay không?",
+          "en": "Is this dish spicy?",
+          "zh": "请问这道菜辣不辣？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "有一点儿辣，不过可以做得不辣。",
+        "translation": {
+          "vi": "Hơi cay, nhưng có thể làm không cay.",
+          "en": "It’s a little spicy, but we can make it mild.",
+          "zh": "有一点儿辣，不过可以做得不辣。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "太好了。我不太能吃辣。",
+        "translation": {
+          "vi": "Tốt quá. Mình không ăn cay giỏi lắm.",
+          "en": "Great. I can’t eat much spicy food.",
+          "zh": "太好了。我不太能吃辣。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "你对别的食物过敏吗？",
+        "translation": {
+          "vi": "Bạn có dị ứng với thức ăn nào khác không?",
+          "en": "Are you allergic to any other foods?",
+          "zh": "你对别的食物过敏吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "我不能吃花生。",
+        "translation": {
+          "vi": "Mình không ăn được đậu phộng.",
+          "en": "I can’t eat peanuts.",
+          "zh": "我不能吃花生。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我去问一下厨房，确认这道菜里没有花生。",
+        "translation": {
+          "vi": "Mình sẽ hỏi bếp để xác nhận món này không có đậu phộng.",
+          "en": "I’ll check with the kitchen to make sure there are no peanuts.",
+          "zh": "我去问一下厨房，确认这道菜里没有花生。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "谢谢你。我可以等一会儿。",
+        "translation": {
+          "vi": "Cảm ơn bạn. Mình có thể đợi một chút.",
+          "en": "Thank you. I can wait.",
+          "zh": "谢谢你。我可以等一会儿。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "没问题，我马上回来告诉你。",
+        "translation": {
+          "vi": "Không sao, mình sẽ quay lại báo bạn ngay.",
+          "en": "No problem. I’ll be right back with the answer.",
+          "zh": "没问题，我马上回来告诉你。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 2
+      }
+    },
+    "category": {
+      "vi": "Ăn uống",
+      "en": "Food and dining",
+      "zh": "餐饮"
+    }
   }
 ]

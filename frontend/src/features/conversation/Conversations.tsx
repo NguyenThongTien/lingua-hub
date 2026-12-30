@@ -21,14 +21,17 @@ type DisplayConversation = {
   title: string
   lines: { role: Role; text: string; translation?: string }[]
   custom: boolean
+  reviewStatus?: 'pending' | 'reviewed' | 'rejected'
 }
 
 export function Conversations({
   topicId,
   settings,
+  initialConversationId,
 }: {
   topicId: string
   settings: Settings
+  initialConversationId?: string
 }) {
   const { t } = useTranslation()
   const language = settings.learningLanguage
@@ -40,7 +43,9 @@ export function Conversations({
   const [busy, setBusy] = useState(false)
   const [title, setTitle] = useState('')
   const [input, setInput] = useState('')
-  const [selected, setSelected] = useState<string | null>(null)
+  const [selected, setSelected] = useState<string | null>(
+    initialConversationId ?? null,
+  )
   const [role, setRole] = useState<Role | ''>('')
   const [revealed, setRevealed] = useState<number[]>([])
 
@@ -79,6 +84,7 @@ export function Conversations({
       id: item.id,
       title: item.title[settings.interfaceLanguage],
       custom: false,
+      reviewStatus: item.metadata?.reviewStatus,
       lines: item.lines.map((line) => ({
         ...line,
         translation: line.translation[settings.interfaceLanguage],
@@ -199,6 +205,9 @@ export function Conversations({
             {t('backToConversations')}
           </button>
           <h3>{current.title}</h3>
+          {current.reviewStatus === 'pending' && (
+            <p className="footnote">{t('conversationPendingReview')}</p>
+          )}
           <label>
             {t('practiceRole')}{' '}
             <select
@@ -278,6 +287,9 @@ export function Conversations({
                 <div>
                   <h3>{item.title}</h3>
                   {item.custom && <small>{t('customConversation')}</small>}
+                  {item.reviewStatus === 'pending' && (
+                    <small>{t('conversationPendingReview')}</small>
+                  )}
                 </div>
                 <div className="vocabulary-actions">
                   <button

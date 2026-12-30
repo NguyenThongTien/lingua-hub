@@ -9,7 +9,8 @@ type CatalogType =
   | 'conversations'
   | 'listening'
 type CatalogModule = { default: unknown }
-export type ContentScope = 'all' | 'topics' | { topicId: string }
+export type ContentScope =
+  'all' | 'topics' | 'conversations' | 'listening' | { topicId: string }
 const types: CatalogType[] = [
   'topics',
   'vocabulary',
@@ -31,7 +32,10 @@ function entriesFor(language: LearningLanguage, scope: ContentScope) {
       item.language === language &&
       (scope === 'all' ||
         item.type === 'topics' ||
-        (scope !== 'topics' &&
+        (scope === 'conversations' && item.type === 'conversations') ||
+        (scope === 'listening' &&
+          (item.type === 'listening' || item.type === 'conversations')) ||
+        (typeof scope === 'object' &&
           (item.global || item.topicIds.includes(scope.topicId)))),
   )
 }

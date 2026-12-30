@@ -28,5 +28,490 @@
         }
       }
     ]
+  },
+  {
+    "id": "en-family-phase06-weekend-visit",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Lên kế hoạch thăm gia đình",
+      "en": "Planning a family visit",
+      "zh": "安排周末看望家人"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Are you free this Saturday?",
+        "translation": {
+          "vi": "Thứ Bảy này bạn rảnh không?",
+          "en": "Are you free this Saturday?",
+          "zh": "你这个星期六有空吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I think so. Why?",
+        "translation": {
+          "vi": "Chắc là có. Sao vậy?",
+          "en": "I think so. Why?",
+          "zh": "应该有。怎么了？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I’m visiting my grandparents. Would you like to come with me?",
+        "translation": {
+          "vi": "Mình định thăm ông bà. Bạn đi cùng mình nhé?",
+          "en": "I’m visiting my grandparents. Would you like to come with me?",
+          "zh": "我打算去看爷爷奶奶。你想跟我一起去吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I’d love to. What time are we leaving?",
+        "translation": {
+          "vi": "Mình thích lắm. Mấy giờ mình đi?",
+          "en": "I’d love to. What time are we leaving?",
+          "zh": "好啊。我们几点出发？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Around ten in the morning. We can take the bus.",
+        "translation": {
+          "vi": "Khoảng mười giờ sáng. Mình đi xe buýt nhé.",
+          "en": "Around ten in the morning. We can take the bus.",
+          "zh": "上午十点左右。我们可以坐公共汽车。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Should I bring anything?",
+        "translation": {
+          "vi": "Mình có cần mang gì không?",
+          "en": "Should I bring anything?",
+          "zh": "我需要带什么吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Maybe some fruit. Grandma likes oranges.",
+        "translation": {
+          "vi": "Có lẽ mang ít trái cây. Bà thích cam.",
+          "en": "Maybe some fruit. Grandma likes oranges.",
+          "zh": "带点儿水果吧。奶奶喜欢橙子。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "All right. I’ll meet you at the bus stop.",
+        "translation": {
+          "vi": "Được. Mình gặp nhau ở trạm xe buýt nhé.",
+          "en": "All right. I’ll meet you at the bus stop.",
+          "zh": "好。我在公共汽车站跟你见面。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    },
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    }
+  },
+  {
+    "id": "en-family-phase06-chores",
+    "language": "en",
+    "topicId": "en-family",
+    "title": {
+      "vi": "Phân chia việc nhà",
+      "en": "Talking about household chores",
+      "zh": "商量做家务"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "The kitchen is a bit messy. Can we clean it together?",
+        "translation": {
+          "vi": "Bếp hơi bừa bộn. Mình cùng dọn nhé?",
+          "en": "The kitchen is a bit messy. Can we clean it together?",
+          "zh": "厨房有点儿乱。我们一起打扫好吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Sure. I’ll wash the dishes.",
+        "translation": {
+          "vi": "Được. Mình sẽ rửa bát.",
+          "en": "Sure. I’ll wash the dishes.",
+          "zh": "好，我来洗碗。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Thanks. I can wipe the table and sweep the floor.",
+        "translation": {
+          "vi": "Cảm ơn. Mình lau bàn và quét nhà nhé.",
+          "en": "Thanks. I can wipe the table and sweep the floor.",
+          "zh": "谢谢。我来擦桌子、扫地。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Could you also take out the rubbish?",
+        "translation": {
+          "vi": "Bạn mang rác đi đổ luôn được không?",
+          "en": "Could you also take out the rubbish?",
+          "zh": "你还可以把垃圾拿出去吗？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Of course. Is there anything else?",
+        "translation": {
+          "vi": "Tất nhiên. Còn việc gì nữa không?",
+          "en": "Of course. Is there anything else?",
+          "zh": "当然可以。还有别的事吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "That’s everything. Then we can make dinner.",
+        "translation": {
+          "vi": "Hết rồi. Sau đó mình nấu bữa tối nhé.",
+          "en": "That’s everything. Then we can make dinner.",
+          "zh": "没有了。然后我们可以做晚饭。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "What should we cook?",
+        "translation": {
+          "vi": "Mình nấu món gì đây?",
+          "en": "What should we cook?",
+          "zh": "我们做什么菜呢？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Let’s make noodles. They’re quick and easy.",
+        "translation": {
+          "vi": "Nấu mì nhé. Nhanh mà dễ làm.",
+          "en": "Let’s make noodles. They’re quick and easy.",
+          "zh": "我们做面条吧，又快又简单。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A1"
+      }
+    },
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    }
+  },
+  {
+    "id": "en-family-phase06-celebration-planning",
+    "language": "en",
+    "topicId": "en-family",
+    "category": {
+      "vi": "Gia đình",
+      "en": "Family",
+      "zh": "家庭"
+    },
+    "title": {
+      "vi": "Chuẩn bị buổi họp mặt gia đình",
+      "en": "Planning a family celebration",
+      "zh": "筹备家庭聚会"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Mum’s birthday is next month. Should we plan something together?",
+        "translation": {
+          "vi": "Tháng sau là sinh nhật mẹ. Mình cùng lên kế hoạch nhé?",
+          "en": "Mum’s birthday is next month. Should we plan something together?",
+          "zh": "妈妈下个月过生日。我们一起安排一下吧？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Good idea. She said she’d rather have a quiet dinner than a big party.",
+        "translation": {
+          "vi": "Ý hay đấy. Mẹ nói thích bữa tối ấm cúng hơn tiệc lớn.",
+          "en": "Good idea. She said she’d rather have a quiet dinner than a big party.",
+          "zh": "好主意。她说比起大型聚会，更想安静地吃顿晚饭。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Let’s book a table at her favourite restaurant.",
+        "translation": {
+          "vi": "Mình đặt bàn ở nhà hàng mẹ thích nhé.",
+          "en": "Let’s book a table at her favourite restaurant.",
+          "zh": "我们去她最喜欢的餐厅订一桌吧。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I can call them. How many people are we inviting?",
+        "translation": {
+          "vi": "Để mình gọi. Mình mời bao nhiêu người?",
+          "en": "I can call them. How many people are we inviting?",
+          "zh": "我可以打电话。我们要请多少人？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Just the family, so about eight.",
+        "translation": {
+          "vi": "Chỉ người nhà thôi, khoảng tám người.",
+          "en": "Just the family, so about eight.",
+          "zh": "只请家里人，大概八位。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Should I ask my brother to bring the cake?",
+        "translation": {
+          "vi": "Mình nhờ anh/em trai mang bánh nhé?",
+          "en": "Should I ask my brother to bring the cake?",
+          "zh": "要不要请我弟弟带蛋糕来？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Yes, and I’ll make a photo book for her.",
+        "translation": {
+          "vi": "Ừ, còn mình làm album ảnh tặng mẹ.",
+          "en": "Yes, and I’ll make a photo book for her.",
+          "zh": "好，我给她做一本照片集。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "She’ll love that. Let’s keep it a surprise.",
+        "translation": {
+          "vi": "Mẹ sẽ thích lắm. Mình giữ bí mật nhé.",
+          "en": "She’ll love that. Let’s keep it a surprise.",
+          "zh": "她一定会喜欢。我们先保密吧。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "A2"
+      }
+    }
+  },
+  {
+    "id": "en-family-phase06-moving-away-talk",
+    "language": "en",
+    "topicId": "en-family",
+    "category": {
+      "vi": "Gia đình và các mối quan hệ",
+      "en": "Family and relationships",
+      "zh": "家庭与人际关系"
+    },
+    "title": {
+      "vi": "Trao đổi về việc chuyển đi nơi khác",
+      "en": "Talking about moving away",
+      "zh": "讨论搬到外地"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "I wanted to tell you that I’ve been offered a job in another city.",
+        "translation": {
+          "vi": "Mình muốn nói với bạn là mình được mời làm việc ở một thành phố khác.",
+          "en": "I wanted to tell you that I’ve been offered a job in another city.",
+          "zh": "我想告诉你，我收到了一份外地的工作邀请。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "That’s exciting, but I imagine it’s a big decision.",
+        "translation": {
+          "vi": "Tin vui đấy, nhưng chắc đây là quyết định lớn.",
+          "en": "That’s exciting, but I imagine it’s a big decision.",
+          "zh": "这真是个好消息，不过我想这也是个重要的决定。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "It is. I’m looking forward to the work, but I’m worried about being far from everyone.",
+        "translation": {
+          "vi": "Đúng vậy. Mình mong chờ công việc, nhưng lo phải xa mọi người.",
+          "en": "It is. I’m looking forward to the work, but I’m worried about being far from everyone.",
+          "zh": "确实。我很期待这份工作，但也担心离大家太远。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "We’ll miss you, but moving doesn’t mean we’ll lose touch.",
+        "translation": {
+          "vi": "Mọi người sẽ nhớ bạn, nhưng chuyển đi không có nghĩa là mất liên lạc.",
+          "en": "We’ll miss you, but moving doesn’t mean we’ll lose touch.",
+          "zh": "我们会想你的，不过搬走并不意味着我们会失去联系。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I know. I’m trying to work out how often I can come back.",
+        "translation": {
+          "vi": "Mình biết. Mình đang tính xem có thể về thăm thường xuyên thế nào.",
+          "en": "I know. I’m trying to work out how often I can come back.",
+          "zh": "我知道。我正在考虑自己多久能回来一次。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Maybe we can take turns visiting, especially during holidays.",
+        "translation": {
+          "vi": "Có lẽ chúng ta thay phiên nhau đến thăm, nhất là vào dịp nghỉ lễ.",
+          "en": "Maybe we can take turns visiting, especially during holidays.",
+          "zh": "也许我们可以轮流去看你，尤其是假期的时候。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "That would help. I haven’t told Mum yet because I don’t want her to worry.",
+        "translation": {
+          "vi": "Như vậy sẽ đỡ hơn. Mình chưa nói với mẹ vì không muốn mẹ lo.",
+          "en": "That would help. I haven’t told Mum yet because I don’t want her to worry.",
+          "zh": "那样会好一些。我还没告诉妈妈，因为不想让她担心。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Let’s tell her together and give her time to get used to the idea.",
+        "translation": {
+          "vi": "Mình cùng nói với mẹ và cho mẹ thời gian làm quen với ý định này nhé.",
+          "en": "Let’s tell her together and give her time to get used to the idea.",
+          "zh": "我们一起告诉她，也给她一些时间慢慢接受这个想法。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "B1"
+      }
+    }
+  },
+  {
+    "id": "en-family-phase06-care-arrangements",
+    "language": "en",
+    "topicId": "en-family",
+    "category": {
+      "vi": "Gia đình và sự quan tâm",
+      "en": "Family care",
+      "zh": "家庭照护"
+    },
+    "title": {
+      "vi": "Thống nhất việc chăm sóc người thân",
+      "en": "Coordinating family care",
+      "zh": "商量照顾家人"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "Dad has been managing on his own, but the recent fall makes me think we should revisit the arrangements.",
+        "translation": {
+          "vi": "Bố vẫn tự xoay xở được, nhưng lần bị ngã vừa rồi khiến mình nghĩ ta nên xem lại cách chăm sóc.",
+          "en": "Dad has been managing on his own, but the recent fall makes me think we should revisit the arrangements.",
+          "zh": "爸爸一直能照顾自己，但最近那次摔倒让我觉得我们应该重新安排照护。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "I agree we should review them, though I don’t want him to feel that we’re taking away his independence.",
+        "translation": {
+          "vi": "Mình đồng ý cần xem lại, nhưng không muốn bố cảm thấy chúng ta định tước đi sự tự chủ của bố.",
+          "en": "I agree we should review them, though I don’t want him to feel that we’re taking away his independence.",
+          "zh": "我同意应该重新考虑，但我不希望他觉得我们要剥夺他的自主权。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "Perhaps we can begin by asking what support he would actually welcome.",
+        "translation": {
+          "vi": "Có lẽ trước hết ta nên hỏi bố thực sự mong muốn được hỗ trợ điều gì.",
+          "en": "Perhaps we can begin by asking what support he would actually welcome.",
+          "zh": "也许我们可以先问问他真正愿意接受什么帮助。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "That makes sense. We could also arrange a home-safety assessment without committing to major changes.",
+        "translation": {
+          "vi": "Hợp lý. Ta cũng có thể mời người đánh giá an toàn trong nhà mà chưa cần quyết định thay đổi lớn.",
+          "en": "That makes sense. We could also arrange a home-safety assessment without committing to major changes.",
+          "zh": "有道理。我们也可以先安排一次居家安全评估，不必马上做重大调整。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "I’m concerned about the stairs, especially when he’s carrying things.",
+        "translation": {
+          "vi": "Mình lo cầu thang không an toàn, nhất là khi bố đang mang đồ.",
+          "en": "I’m concerned about the stairs, especially when he’s carrying things.",
+          "zh": "我担心楼梯不安全，尤其是他拿东西的时候。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "Then let’s raise that as a practical concern, rather than making it sound like a judgement about his ability.",
+        "translation": {
+          "vi": "Vậy ta nêu đây là mối lo thực tế, tránh khiến bố nghĩ ta đang đánh giá khả năng của bố.",
+          "en": "Then let’s raise that as a practical concern, rather than making it sound like a judgement about his ability.",
+          "zh": "那我们就把它作为实际安全问题提出，不要让他觉得我们在评价他的能力。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "We should split the visits more evenly too. I’ve been handling most appointments.",
+        "translation": {
+          "vi": "Ta cũng nên chia đều việc thăm nom. Dạo này mình lo hầu hết các buổi hẹn.",
+          "en": "We should split the visits more evenly too. I’ve been handling most appointments.",
+          "zh": "我们也应该更平均地分担探望和陪诊。我最近负责了大部分预约。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "You’re right. I can take over the appointments on Tuesdays and manage the medication list.",
+        "translation": {
+          "vi": "Bạn nói đúng. Mình có thể phụ trách các buổi hẹn thứ Ba và quản lý danh sách thuốc.",
+          "en": "You’re right. I can take over the appointments on Tuesdays and manage the medication list.",
+          "zh": "你说得对。我可以负责周二的预约，也可以整理药物清单。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "CEFR",
+        "level": "C2"
+      }
+    }
   }
 ]

@@ -27,7 +27,10 @@ const tokenLoaders: Record<string, () => Promise<{ default: unknown }>> = {
   '5': () => import('../../content/phrase-tokens/hsk5.json'),
   '6': () => import('../../content/phrase-tokens/hsk6.json'),
 }
-const glossLoaders: Record<string, () => Promise<{ default: { glosses: Record<string, string> } }>> = {
+const glossLoaders: Record<
+  string,
+  () => Promise<{ default: { glosses: Record<string, string> } }>
+> = {
   '1': () => import('../../content/phrase-token-translations/hsk1.json'),
   '2': () => import('../../content/phrase-token-translations/hsk2.json'),
   '3': () => import('../../content/phrase-token-translations/hsk3.json'),
@@ -40,11 +43,13 @@ export function Phrases({
   topicId,
   settings,
   type,
+  initialItemId,
   onDetailChange,
 }: {
   topicId: string
   settings: Settings
   type?: PhraseType
+  initialItemId?: string
   onDetailChange?: (open: boolean) => void
 }) {
   const { t } = useTranslation()
@@ -62,13 +67,18 @@ export function Phrases({
   const [subject, setSubject] = useState('all')
   const [query, setQuery] = useState('')
   const [page, setPage] = useState(0)
-  const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [selectedId, setSelectedId] = useState<string | null>(
+    initialItemId ?? null,
+  )
   const [tokenState, setTokenState] = useState<{
     id: string
     tokens: SourceToken[]
     failed: boolean
   } | null>(null)
-  const [glossState, setGlossState] = useState<{ level: string; glosses: Record<string, string> } | null>(null)
+  const [glossState, setGlossState] = useState<{
+    level: string
+    glosses: Record<string, string>
+  } | null>(null)
   const detailHeading = useRef<HTMLHeadingElement>(null)
 
   useEffect(() => {
@@ -142,12 +152,15 @@ export function Phrases({
     let active = true
     void glossLoaders[match[1]]()
       .then((module) => {
-        if (active) setGlossState({ level: match[1], glosses: module.default.glosses })
+        if (active)
+          setGlossState({ level: match[1], glosses: module.default.glosses })
       })
       .catch(() => {
         if (active) setGlossState({ level: match[1], glosses: {} })
       })
-    return () => { active = false }
+    return () => {
+      active = false
+    }
   }, [selectedId])
   useEffect(() => {
     if (selectedId) detailHeading.current?.focus()
@@ -390,9 +403,9 @@ export function Phrases({
     ? selected.examples
     : selected?.type === 'SENTENCE_PATTERN' && selected.example
       ? [selected.example]
-    : selected?.example && selected.example !== selected.text
-      ? [selected.example]
-      : []
+      : selected?.example && selected.example !== selected.text
+        ? [selected.example]
+        : []
   const machine = selected ? generated.data?.phrases[selected.id] : undefined
   const record = selected
     ? byId.get(JSON.stringify([selected.type, selected.id]))
@@ -521,11 +534,11 @@ export function Phrases({
                     )}
                     {language === 'zh' &&
                       (ref?.explanationZh || machine?.meaning.zh) && (
-                      <p>
-                        <strong>中文 · {t('grammarExplanation')}:</strong>{' '}
-                        {ref?.explanationZh ?? machine?.meaning.zh}
-                      </p>
-                    )}
+                        <p>
+                          <strong>中文 · {t('grammarExplanation')}:</strong>{' '}
+                          {ref?.explanationZh ?? machine?.meaning.zh}
+                        </p>
+                      )}
                     {(ref?.origin === 'generated' ||
                       ref?.zhOrigin === 'generated' ||
                       machine) && (
@@ -589,7 +602,9 @@ export function Phrases({
                         const exampleTranslation =
                           exampleRef?.vi ??
                           automatic?.vi ??
-                          (example === selected.text ? machine?.text.vi : undefined)
+                          (example === selected.text
+                            ? machine?.text.vi
+                            : undefined)
                         return (
                           <li key={`${selected.id}-example-${index}`}>
                             <p lang={language}>{example}</p>
@@ -597,15 +612,16 @@ export function Phrases({
                               <>
                                 {exampleTranslation ? (
                                   <p>
-                                    <strong>VI:</strong>{' '}
-                                    {exampleTranslation}
+                                    <strong>VI:</strong> {exampleTranslation}
                                   </p>
                                 ) : (
                                   <small>{t('exampleVietnameseMissing')}</small>
                                 )}
                                 {(exampleRef?.origin === 'generated' ||
                                   automatic?.vi) && (
-                                  <small>{t('generatedTranslationPending')}</small>
+                                  <small>
+                                    {t('generatedTranslationPending')}
+                                  </small>
                                 )}
                                 {exampleRef?.attribution && (
                                   <small>
@@ -662,7 +678,16 @@ export function Phrases({
                               <strong lang="zh">{token.word}</strong>
                               <span>{token.pinyin}</span>
                               <small>EN: {token.gloss}</small>
-                              <small>VI: {glossState?.level === selected.id.match(/^zh-hsk-example-hsk([1-6])-/)?.[1] ? glossState.glosses[token.gloss] ?? t('vietnameseMissing') : t('contentLoading')}</small>
+                              <small>
+                                VI:{' '}
+                                {glossState?.level ===
+                                selected.id.match(
+                                  /^zh-hsk-example-hsk([1-6])-/,
+                                )?.[1]
+                                  ? (glossState.glosses[token.gloss] ??
+                                    t('vietnameseMissing'))
+                                  : t('contentLoading')}
+                              </small>
                             </li>
                           ))}
                         </ul>
@@ -720,7 +745,9 @@ export function Phrases({
                               auto?.explanation.vi ??
                               lesson.explanation[interfaceLanguage] ??
                               lesson.explanation.en ??
-                              (language === 'zh' ? lesson.explanation.zh : '') ??
+                              (language === 'zh'
+                                ? lesson.explanation.zh
+                                : '') ??
                               lesson.explanation.vi}
                           </p>
                           {(translated || auto) && (
@@ -793,7 +820,11 @@ export function Phrases({
                 <button
                   type="button"
                   onClick={() =>
-                    play(selected.examples?.[0] ?? selected.example ?? selected.text)
+                    play(
+                      selected.examples?.[0] ??
+                        selected.example ??
+                        selected.text,
+                    )
                   }
                   disabled={!speechSupported()}
                 >

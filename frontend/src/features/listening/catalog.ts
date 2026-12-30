@@ -6,6 +6,7 @@ import {
 import type { LearningLanguage } from '../../core/database/database.ts'
 import type { InterfaceLanguage } from '../../core/storage/settings.ts'
 import { getTopics } from '../topics/catalog.ts'
+import { getConversations } from '../conversation/catalog.ts'
 
 type Localized = Record<InterfaceLanguage, string>
 export interface ListeningItem {
@@ -14,6 +15,8 @@ export interface ListeningItem {
   language: LearningLanguage
   topicId: string
   title: Localized
+  category?: Localized
+  sourceConversationId?: string
   transcript: string
   translation: Localized
 }
@@ -44,6 +47,10 @@ export function parseListening(
       typeof item.topicId !== 'string' ||
       !topicIds.includes(item.topicId) ||
       !localized(item.title) ||
+      (item.category !== undefined && !localized(item.category)) ||
+      (item.sourceConversationId !== undefined &&
+        (typeof item.sourceConversationId !== 'string' ||
+          !item.sourceConversationId.startsWith(`${language}-`))) ||
       typeof item.transcript !== 'string' ||
       !item.transcript.trim() ||
       !localized(item.translation)
@@ -68,6 +75,17 @@ export function getListening(
     language,
     getTopics(language).map((topic) => topic.id),
   )
+  const conversationIds = new Set(
+    getConversations(language, topicId).map((conversation) => conversation.id),
+  )
+  if (
+    items.some(
+      (item) =>
+        item.sourceConversationId &&
+        !conversationIds.has(item.sourceConversationId),
+    )
+  )
+    throw new Error('Invalid listening source conversation link')
   catalogCache.set(cacheKey, items)
   return items.filter((item) => item.topicId === topicId)
 }

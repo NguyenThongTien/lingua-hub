@@ -28,5 +28,201 @@
         }
       }
     ]
+  },
+  {
+    "id": "zh-travel-phase06-train-ticket",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "title": {
+      "vi": "Mua vé tàu",
+      "en": "Buying a train ticket",
+      "zh": "在火车站买票"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "你好，我想买一张去上海的火车票。",
+        "translation": {
+          "vi": "Chào bạn, tôi muốn mua một vé tàu đi Thượng Hải.",
+          "en": "Hello, I’d like to buy a train ticket to Shanghai.",
+          "zh": "你好，我想买一张去上海的火车票。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "你想买哪一天的？",
+        "translation": {
+          "vi": "Bạn muốn mua vé ngày nào?",
+          "en": "For which day?",
+          "zh": "你想买哪一天的？"
+        }
+      },
+      {
+        "role": "A",
+        "text": "明天上午的。最早的一班几点出发？",
+        "translation": {
+          "vi": "Chuyến sáng mai. Chuyến sớm nhất khởi hành lúc mấy giờ?",
+          "en": "For tomorrow morning. What time does the earliest train leave?",
+          "zh": "明天上午的。最早的一班几点出发？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "七点二十分。到上海大约要两个小时。",
+        "translation": {
+          "vi": "Bảy giờ hai mươi. Đến Thượng Hải mất khoảng hai tiếng.",
+          "en": "At 7:20. It takes about two hours to reach Shanghai.",
+          "zh": "七点二十分。到上海大约要两个小时。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "中间需要换车吗？",
+        "translation": {
+          "vi": "Giữa đường có cần đổi tàu không?",
+          "en": "Do I need to change trains on the way?",
+          "zh": "中间需要换车吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "不用，这是直达车。",
+        "translation": {
+          "vi": "Không cần, đây là chuyến đi thẳng.",
+          "en": "No, it’s a direct train.",
+          "zh": "不用，这是直达车。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "请问还有靠窗的座位吗？",
+        "translation": {
+          "vi": "Cho hỏi còn ghế cạnh cửa sổ không?",
+          "en": "Are there any window seats left?",
+          "zh": "请问还有靠窗的座位吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "有，我帮你选一个靠窗的位置。",
+        "translation": {
+          "vi": "Còn, tôi sẽ chọn cho bạn một chỗ cạnh cửa sổ.",
+          "en": "Yes. I’ll choose a window seat for you.",
+          "zh": "有，我帮你选一个靠窗的位置。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    }
+  },
+  {
+    "id": "zh-travel-phase06-hotel-checkin",
+    "language": "zh",
+    "topicId": "zh-travel",
+    "title": {
+      "vi": "Nhận phòng khách sạn",
+      "en": "Checking into a hotel",
+      "zh": "在酒店办理入住"
+    },
+    "lines": [
+      {
+        "role": "A",
+        "text": "你好，我预订了一个房间，姓陈。",
+        "translation": {
+          "vi": "Xin chào, tôi đã đặt một phòng, họ Trần.",
+          "en": "Hello, I booked a room under the surname Chen.",
+          "zh": "你好，我预订了一个房间，姓陈。"
+        }
+      },
+      {
+        "role": "B",
+        "text": "我查到了。您订了两晚的双人房。",
+        "translation": {
+          "vi": "Tôi tìm thấy rồi. Bạn đặt phòng đôi hai đêm.",
+          "en": "I found it. You booked a double room for two nights.",
+          "zh": "我查到了。您订了两晚的双人房。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "对。房间里有无线网吗？",
+        "translation": {
+          "vi": "Đúng vậy. Trong phòng có Wi-Fi không?",
+          "en": "That’s right. Is there Wi-Fi in the room?",
+          "zh": "对。房间里有无线网吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "有，密码在房卡上。早餐在一楼。",
+        "translation": {
+          "vi": "Có, mật khẩu ở trên thẻ phòng. Bữa sáng ở tầng một.",
+          "en": "Yes. The password is on the key card. Breakfast is on the first floor.",
+          "zh": "有，密码在房卡上。早餐在一楼。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "早餐几点开始？",
+        "translation": {
+          "vi": "Bữa sáng bắt đầu lúc mấy giờ?",
+          "en": "What time does breakfast start?",
+          "zh": "早餐几点开始？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "早上七点到十点。",
+        "translation": {
+          "vi": "Từ bảy đến mười giờ sáng.",
+          "en": "From seven to ten in the morning.",
+          "zh": "早上七点到十点。"
+        }
+      },
+      {
+        "role": "A",
+        "text": "谢谢。退房以后可以把行李放在这里吗？",
+        "translation": {
+          "vi": "Cảm ơn. Sau khi trả phòng tôi gửi hành lý ở đây được không?",
+          "en": "Thank you. Can I leave my luggage here after checkout?",
+          "zh": "谢谢。退房以后可以把行李放在这里吗？"
+        }
+      },
+      {
+        "role": "B",
+        "text": "当然可以，我们可以帮您保管到下午。",
+        "translation": {
+          "vi": "Tất nhiên, chúng tôi có thể giữ giúp đến buổi chiều.",
+          "en": "Certainly. We can keep it for you until the afternoon.",
+          "zh": "当然可以，我们可以帮您保管到下午。"
+        }
+      }
+    ],
+    "metadata": {
+      "origin": "generated",
+      "reviewStatus": "pending",
+      "level": {
+        "system": "HSK",
+        "version": "3.0",
+        "level": 3
+      }
+    },
+    "category": {
+      "vi": "Du lịch",
+      "en": "Travel",
+      "zh": "旅行"
+    }
   }
 ]

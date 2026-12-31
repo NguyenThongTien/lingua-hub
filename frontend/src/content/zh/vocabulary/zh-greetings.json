@@ -9,6 +9,21 @@
       "vi": "xin chào",
       "en": "hello",
       "zh": "问候语"
+    },
+    "meanings": {
+      "vi": [
+        "xin chào",
+        "chào"
+      ]
+    },
+    "metadata": {
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
+      }
     }
   },
   {
@@ -21,6 +36,21 @@
       "vi": "tạm biệt",
       "en": "goodbye",
       "zh": "告别语"
+    },
+    "meanings": {
+      "vi": [
+        "tạm biệt",
+        "gặp lại sau"
+      ]
+    },
+    "metadata": {
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
+      }
     }
   },
   {
@@ -33,6 +63,21 @@
       "vi": "tên",
       "en": "name",
       "zh": "人的名称"
+    },
+    "meanings": {
+      "vi": [
+        "tên (của người hoặc vật)",
+        "LT:個|个[ge4]"
+      ]
+    },
+    "metadata": {
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
+      }
     }
   }
 ]

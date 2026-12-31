@@ -146,7 +146,8 @@
     "language": "en",
     "word": "follower",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4404,
     "frequencyRankKind": "source-order",
@@ -909,7 +910,8 @@
     "language": "en",
     "word": "fitness",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3244,
     "frequencyRankKind": "source-order",
@@ -1307,7 +1309,8 @@
     "language": "en",
     "word": "ancestor",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4056,
     "frequencyRankKind": "source-order",
@@ -1352,7 +1355,8 @@
     "language": "en",
     "word": "cheer",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3088,
     "frequencyRankKind": "source-order",
@@ -2791,7 +2795,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "bị ràng buộc; hướng đến"
+      ]
     }
   },
   {
@@ -3925,7 +3941,8 @@
     "language": "en",
     "word": "boil",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3116,
     "frequencyRankKind": "source-order",
@@ -4366,7 +4383,8 @@
     "language": "en",
     "word": "candle",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3760,
     "frequencyRankKind": "source-order",
@@ -4494,7 +4512,8 @@
     "language": "en",
     "word": "bee",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3930,
     "frequencyRankKind": "source-order",
@@ -5034,7 +5053,8 @@
     "language": "en",
     "word": "bargain",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 2966,
     "frequencyRankKind": "source-order",
@@ -5120,7 +5140,8 @@
     "language": "en",
     "word": "unprecedented",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4636,
     "frequencyRankKind": "source-order",
@@ -6947,7 +6968,8 @@
     "language": "en",
     "word": "mainstream",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3632,
     "frequencyRankKind": "source-order",
@@ -8595,7 +8617,8 @@
     "language": "en",
     "word": "stadium",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3853,
     "frequencyRankKind": "source-order",
@@ -8674,7 +8697,8 @@
     "language": "en",
     "word": "grandchild",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4371,
     "frequencyRankKind": "source-order",
@@ -9554,7 +9578,8 @@
     "language": "en",
     "word": "scandal",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3039,
     "frequencyRankKind": "source-order",
@@ -10888,7 +10913,8 @@
     "language": "en",
     "word": "grandfather",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3175,
     "frequencyRankKind": "source-order",
@@ -10998,7 +11024,8 @@
     "language": "en",
     "word": "breakthrough",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4668,
     "frequencyRankKind": "source-order",

@@ -2384,7 +2384,8 @@
     "language": "en",
     "word": "retailer",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3337,
     "frequencyRankKind": "source-order",
@@ -2635,7 +2636,8 @@
     "language": "en",
     "word": "departure",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 2933,
     "frequencyRankKind": "source-order",
@@ -3128,7 +3130,8 @@
     "language": "en",
     "word": "uncertain",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3672,
     "frequencyRankKind": "source-order",
@@ -3401,7 +3404,8 @@
     "language": "en",
     "word": "toast",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4053,
     "frequencyRankKind": "source-order",
@@ -4170,7 +4174,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "về mặt cảm xúc; một cách xúc động"
+      ]
     }
   },
   {
@@ -4273,7 +4289,8 @@
     "language": "en",
     "word": "zoo",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3038,
     "frequencyRankKind": "source-order",
@@ -4741,7 +4758,8 @@
     "language": "en",
     "word": "brave",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3466,
     "frequencyRankKind": "source-order",
@@ -4821,7 +4839,8 @@
     "language": "en",
     "word": "playground",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4236,
     "frequencyRankKind": "source-order",
@@ -4948,7 +4967,8 @@
     "language": "en",
     "word": "passport",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4394,
     "frequencyRankKind": "source-order",
@@ -5288,7 +5308,8 @@
     "language": "en",
     "word": "costume",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3516,
     "frequencyRankKind": "source-order",
@@ -5643,7 +5664,8 @@
     "language": "en",
     "word": "rude",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4401,
     "frequencyRankKind": "source-order",
@@ -8416,7 +8438,8 @@
     "language": "en",
     "word": "evoke",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4722,
     "frequencyRankKind": "source-order",
@@ -8578,7 +8601,7 @@
           "id": "vi-telescope-en-verb-iIFjPcBI",
           "partOfSpeech": "verb",
           "glosses": [
-            "Đâm vào nhau, húc lồng vào nhau (xe lửa)."
+            "Đâm vào nhau, húc lồng vào nhau (tàu hỏa)."
           ],
           "examples": []
         },
@@ -9802,7 +9825,7 @@
           "id": "vi-stack-en-noun-7xrQtiLw",
           "partOfSpeech": "noun",
           "glosses": [
-            "Ống khói (nhà máy, xe lửa... ); đám ống khói (trong nhà máy)."
+            "Ống khói (nhà máy, tàu hỏa... ); đám ống khói (trong nhà máy)."
           ],
           "examples": []
         },
@@ -10317,7 +10340,8 @@
     "language": "en",
     "word": "celebrity",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3193,
     "frequencyRankKind": "source-order",
@@ -11301,7 +11325,8 @@
     "language": "en",
     "word": "landlord",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3759,
     "frequencyRankKind": "source-order",
@@ -11962,7 +11987,8 @@
     "language": "en",
     "word": "fashionable",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4625,
     "frequencyRankKind": "source-order",

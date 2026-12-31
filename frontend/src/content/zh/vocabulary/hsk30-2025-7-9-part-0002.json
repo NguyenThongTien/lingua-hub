@@ -1150,7 +1150,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "so tài; thi đấu; thử sức"
+      ]
     }
   },
   {
@@ -3525,12 +3537,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "identifying mark, sign, label etc",
         "to mark or label for identification"
+      ],
+      "vi": [
+        "dấu hiệu nhận diện; ký hiệu; nhãn",
+        "đánh dấu; dán nhãn để nhận diện"
       ]
     }
   },
@@ -4440,7 +4463,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "kem que; kem đá"
+      ]
     }
   },
   {

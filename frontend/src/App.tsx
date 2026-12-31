@@ -66,6 +66,7 @@ function App() {
   const { t, i18n } = useTranslation()
   const [settings, setSettings] = useState(readSettings)
   const [page, setPage] = useState<Page>('dashboard')
+  const [searchQuery, setSearchQuery] = useState('')
   const [initialTopicId, setInitialTopicId] = useState<string | null>(null)
   const [initialContent, setInitialContent] = useState<{
     section: ContentSection
@@ -105,6 +106,7 @@ function App() {
       .then((items: LearningProgress[]) => {
         if (active) {
           setProgress(items)
+          setProgressError(false)
           setReferenceTime(Date.now())
         }
       })
@@ -172,6 +174,42 @@ function App() {
                   : page,
             )}
           </span>
+          <form
+            className="global-search"
+            role="search"
+            onSubmit={(event) => {
+              event.preventDefault()
+              setInitialTopicId(null)
+              setInitialContent(null)
+              setPage('search')
+              window.scrollTo({ top: 0 })
+            }}
+          >
+            <label className="visually-hidden" htmlFor="global-search-input">
+              {t('search')}
+            </label>
+            <input
+              id="global-search-input"
+              type="search"
+              value={searchQuery}
+              onChange={(event) => setSearchQuery(event.target.value)}
+              placeholder={t('searchPlaceholder')}
+              autoComplete="off"
+            />
+            <button type="submit" aria-label={t('searchSubmit')}>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+              >
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m16 16 5 5" />
+              </svg>
+            </button>
+          </form>
           <label className="language-switch">
             {t('language')}
             <select
@@ -210,6 +248,9 @@ function App() {
                   <SearchLibrary
                     key={settings.learningLanguage}
                     settings={settings}
+                    query={searchQuery}
+                    progress={progress}
+                    progressError={progressError}
                     onOpen={(section, topicId, itemId) => {
                       setInitialTopicId(topicId)
                       setInitialContent({ section, id: itemId })

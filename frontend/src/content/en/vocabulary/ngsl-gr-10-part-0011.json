@@ -4,7 +4,8 @@
     "language": "en",
     "word": "sibling",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4462,
     "frequencyRankKind": "source-order",
@@ -65,7 +66,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "theo lời cáo buộc; được cho là"
+      ]
     }
   },
   {
@@ -1282,7 +1295,8 @@
     "language": "en",
     "word": "purse",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4603,
     "frequencyRankKind": "source-order",
@@ -3315,7 +3329,8 @@
     "language": "en",
     "word": "photography",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4081,
     "frequencyRankKind": "source-order",
@@ -6288,7 +6303,8 @@
     "language": "en",
     "word": "ethical",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3833,
     "frequencyRankKind": "source-order",
@@ -6772,7 +6788,8 @@
     "language": "en",
     "word": "girlfriend",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3028,
     "frequencyRankKind": "source-order",
@@ -8080,7 +8097,8 @@
     "language": "en",
     "word": "downstairs",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3906,
     "frequencyRankKind": "source-order",
@@ -8257,7 +8275,8 @@
     "language": "en",
     "word": "outfit",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3986,
     "frequencyRankKind": "source-order",
@@ -8480,7 +8499,8 @@
     "language": "en",
     "word": "flavor",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3248,
     "frequencyRankKind": "source-order",
@@ -8913,7 +8933,8 @@
     "language": "en",
     "word": "feast",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4646,
     "frequencyRankKind": "source-order",
@@ -9907,7 +9928,9 @@
     "language": "en",
     "word": "wildlife",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4154,
     "frequencyRankKind": "source-order",
@@ -10213,7 +10236,8 @@
     "language": "en",
     "word": "engagement",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3247,
     "frequencyRankKind": "source-order",
@@ -10929,7 +10953,8 @@
     "language": "en",
     "word": "appetite",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4798,
     "frequencyRankKind": "source-order",
@@ -11241,7 +11266,8 @@
     "language": "en",
     "word": "assignment",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3113,
     "frequencyRankKind": "source-order",
@@ -11388,7 +11414,8 @@
     "language": "en",
     "word": "workshop",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 2912,
     "frequencyRankKind": "source-order",
@@ -11815,7 +11842,8 @@
     "language": "en",
     "word": "conservation",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3631,
     "frequencyRankKind": "source-order",

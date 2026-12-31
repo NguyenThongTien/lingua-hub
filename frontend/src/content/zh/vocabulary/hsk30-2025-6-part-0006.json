@@ -3880,13 +3880,18 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "hạt",
-        "nhỏ",
-        "lượng từ cho những vật nhỏ tròn (như hạt đậu, viên đạn, đậu phộng, viên thuốc, hạt gạo, v.v.)"
+        "lượng từ dùng cho vật nhỏ, tròn (như hạt lạc, viên đạn, viên thuốc, hạt gạo, v.v.)"
       ],
       "en": [
         "grain; granule; pellet; particle",
@@ -4213,7 +4218,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "vật liệu; nguyên liệu"
+      ]
     }
   },
   {
@@ -4242,7 +4259,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "đoán; dự liệu; cho rằng"
+      ]
     }
   },
   {
@@ -4967,7 +4996,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "sương; để lộ; lộ ra"
+      ]
     }
   },
   {

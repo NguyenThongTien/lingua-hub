@@ -25,7 +25,20 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "nhất quán; nhất trí; đồng thuận",
+        "cùng nhau; đồng loạt"
+      ]
     }
   },
   {
@@ -4955,13 +4968,20 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "sân ga (ở nhà ga xe lửa)",
-        "(Trung Hoa Dân Quốc) (người có ảnh hưởng) công khai ủng hộ (ví dụ: cho một ứng cử viên)",
-        "(Trung Hoa Dân Quốc) trang web"
+        "sân ga (ở nhà ga tàu hỏa)",
+        "(Đài Loan) công khai ủng hộ hoặc vận động cho (một ứng cử viên)",
+        "(Đài Loan, cũ) trang web"
       ],
       "en": [
         "platform (at a railway station)",
@@ -6137,7 +6157,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "cành; nhánh; cây (lượng từ cho vật dài, bút hoặc đội ngũ)"
+      ]
     }
   },
   {

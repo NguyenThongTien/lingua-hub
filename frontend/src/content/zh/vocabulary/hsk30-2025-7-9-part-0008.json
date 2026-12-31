@@ -4526,7 +4526,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "dặn dò; sai bảo; căn dặn"
+      ]
     }
   },
   {
@@ -4718,7 +4730,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "người hâm mộ; fan"
+      ]
     }
   },
   {
@@ -4746,7 +4770,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "miến; bún tàu"
+      ]
     }
   },
   {
@@ -4811,11 +4847,21 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "(food) portion size"
+      ],
+      "vi": [
+        "khẩu phần; lượng thức ăn"
       ]
     }
   },

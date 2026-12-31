@@ -91,7 +91,6 @@ export function Vocabulary({
       </p>
     )
   }
-
   const search = query.normalize('NFKC').trim().toLocaleLowerCase()
   const referencesOf = (item: VocabularyItem) =>
     referenceClassifications(item, classification)
@@ -145,6 +144,10 @@ export function Vocabulary({
   )
   const pageWords = filteredWords.slice(0, visibleCount)
   const selected = words.find((item) => item.id === selectedId)
+  const selectedHasAnyDefinition =
+    Boolean(selected) &&
+    (Object.values(selected.meaning).some(Boolean) ||
+      Boolean(selected.dictionaryReference?.senses.length))
   const progressById = new Map(
     progress?.map((item) => [item.contentId, item]) ?? [],
   )
@@ -182,10 +185,11 @@ export function Vocabulary({
   return (
     <section className="vocabulary" aria-labelledby="vocabulary-heading">
       <h2 id="vocabulary-heading">{t('vocabulary')}</h2>
-      <label>
+      <label className="vocabulary-search">
         {t('searchVocabulary')}{' '}
         <input
           type="search"
+          aria-label={t('searchVocabulary')}
           value={query}
           onChange={(event) => {
             setQuery(event.target.value)
@@ -481,6 +485,9 @@ export function Vocabulary({
                 .flatMap((sense) => sense.glosses)
                 .slice(0, 2)
                 .join('; ')
+            const hasAnyDefinition =
+              Object.values(item.meaning).some(Boolean) ||
+              Boolean(item.dictionaryReference?.senses.length)
             const phonetic =
               item.phonetic ?? item.dictionaryReference?.ipa.join(', ')
             return (
@@ -498,7 +505,14 @@ export function Vocabulary({
                     <span className="vocabulary-phonetic">{phonetic}</span>
                   )}
                   {settings.showTranslation && (
-                    <span>{vietnamese || t('meaningUnavailable')}</span>
+                    <span>
+                      {vietnamese ||
+                        t(
+                          hasAnyDefinition
+                            ? 'vietnameseMissing'
+                            : 'vocabularySourceMeaningMissing',
+                        )}
+                    </span>
                   )}
                 </button>
                 <button
@@ -565,6 +579,19 @@ export function Vocabulary({
               </button>
             </div>
             <div className="vocabulary-dialog-content">
+              {settings.showTranslation && (
+                <p>
+                  {selected.meaning[settings.interfaceLanguage] ??
+                    (settings.interfaceLanguage === 'vi' &&
+                    selected.dictionaryReference?.senses.length
+                      ? t('seeVietnameseReference')
+                      : t(
+                          selectedHasAnyDefinition
+                            ? 'vocabularyTranslationMissing'
+                            : 'vocabularySourceMeaningMissing',
+                        ))}
+                </p>
+              )}
               {settings.showPhonetic && selected.phonetic && (
                 <p className="vocabulary-phonetic">{selected.phonetic}</p>
               )}
@@ -575,15 +602,6 @@ export function Vocabulary({
                   {selected.dictionaryReference.ipa.join(', ')}
                 </p>
               ) : null}
-              {settings.showTranslation && (
-                <p>
-                  {selected.meaning[settings.interfaceLanguage] ??
-                    (settings.interfaceLanguage === 'vi' &&
-                    selected.dictionaryReference?.senses.length
-                      ? t('seeVietnameseReference')
-                      : t('meaningUnavailable'))}
-                </p>
-              )}
               {settings.showTranslation &&
                 settings.interfaceLanguage !== 'en' &&
                 selected.meaning.en && (

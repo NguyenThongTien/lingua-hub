@@ -1238,7 +1238,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tải xuống"
+      ]
     }
   },
   {
@@ -2839,7 +2851,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "cô; cô gái trẻ (cách xưng hô)"
+      ]
     }
   },
   {
@@ -4957,12 +4981,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "ah (used to express surprise)",
         "(onom.) creaking"
+      ],
+      "vi": [
+        "à (thán từ ngạc nhiên)",
+        "cót két"
       ]
     }
   },
@@ -5794,7 +5829,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "nếu không phải vì; nếu không có"
+      ]
     }
   },
   {
@@ -5985,7 +6032,22 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "một lần",
+        "một lần duy nhất",
+        "sử dụng một lần",
+        "dùng một lần (hàng hóa)"
+      ]
     }
   },
   {
@@ -6014,7 +6076,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "thế hệ"
+      ]
     }
   },
   {
@@ -6043,7 +6117,24 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "trong trường hợp (điều gì đó xảy ra)",
+        "nếu",
+        "một khi (điều gì đó xảy ra, thì...)",
+        "khi",
+        "trong thời gian ngắn",
+        "trong một ngày"
+      ]
     }
   },
   {
@@ -6072,7 +6163,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "cả chặng đường",
+        "suốt dọc đường",
+        "đi cùng đường",
+        "đi cùng hướng",
+        "cùng loại"
+      ]
     }
   },
   {

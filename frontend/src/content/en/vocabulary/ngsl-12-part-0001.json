@@ -4,7 +4,8 @@
     "language": "en",
     "word": "involvement",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -23,7 +24,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -93,11 +107,15 @@
     "language": "en",
     "word": "miss",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to be too late to ride on something (e.g., train or bus)"
+      ],
+      "vi": [
+        "lỡ; bỏ lỡ; không kịp chuyến"
       ]
     },
     "frequencyRank": 645,
@@ -112,7 +130,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -205,7 +243,7 @@
           "examples": [
             {
               "text": "to miss the train",
-              "translation": "lỡ chuyến xe lửa"
+              "translation": "lỡ chuyến tàu hỏa"
             }
           ]
         },
@@ -293,11 +331,15 @@
     "language": "en",
     "word": "few",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "not many; small in number"
+      ],
+      "vi": [
+        "ít; một vài; một số ít"
       ]
     },
     "frequencyRank": 195,
@@ -312,7 +354,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -387,7 +449,8 @@
     "language": "en",
     "word": "charm",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -406,7 +469,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -494,7 +570,8 @@
     "language": "en",
     "word": "chain",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -513,7 +590,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -615,11 +705,15 @@
     "language": "en",
     "word": "large",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "big; of great size; broad, tall, wide, long, or fat"
+      ],
+      "vi": [
+        "lớn; to; rộng"
       ]
     },
     "frequencyRank": 210,
@@ -634,7 +728,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -775,11 +889,15 @@
     "language": "en",
     "word": "happen",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to take place or occur"
+      ],
+      "vi": [
+        "xảy ra; tình cờ xảy đến"
       ]
     },
     "frequencyRank": 236,
@@ -794,7 +912,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -847,7 +985,8 @@
     "language": "en",
     "word": "clause",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -866,7 +1005,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -917,7 +1069,8 @@
     "language": "en",
     "word": "minor",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -936,7 +1089,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1027,11 +1193,15 @@
     "language": "en",
     "word": "check",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to confirm the details of something are correct"
+      ],
+      "vi": [
+        "kiểm tra; xác nhận; xem lại"
       ]
     },
     "frequencyRank": 580,
@@ -1046,7 +1216,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1254,7 +1444,8 @@
     "language": "en",
     "word": "lucky",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -1273,7 +1464,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1352,7 +1556,8 @@
     "language": "en",
     "word": "constant",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -1371,7 +1576,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1457,7 +1675,8 @@
     "language": "en",
     "word": "friendly",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -1476,7 +1695,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1542,7 +1774,8 @@
     "language": "en",
     "word": "driver",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -1561,7 +1794,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1599,7 +1845,8 @@
     "language": "en",
     "word": "distinguish",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -1618,7 +1865,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1693,7 +1953,8 @@
     "language": "en",
     "word": "switch",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -1712,7 +1973,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1807,7 +2081,7 @@
           "id": "vi-switch-en-verb-EuTnobLt",
           "partOfSpeech": "verb",
           "glosses": [
-            "Bẻ ghi chuyển (xe lửa) sang đường khác."
+            "Bẻ ghi chuyển (tàu hỏa) sang đường khác."
           ],
           "examples": []
         },
@@ -1843,7 +2117,8 @@
     "language": "en",
     "word": "ethnic",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -1862,7 +2137,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1900,7 +2188,8 @@
     "language": "en",
     "word": "heavily",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -1919,7 +2208,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -1960,11 +2262,15 @@
     "language": "en",
     "word": "form",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "visible shape or style; type; kind"
+      ],
+      "vi": [
+        "hình dạng; hình thức; biểu mẫu; thành lập"
       ]
     },
     "frequencyRank": 257,
@@ -1979,7 +2285,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2166,7 +2492,7 @@
           "id": "vi-form-en-noun-RTqRe7jU",
           "partOfSpeech": "noun",
           "glosses": [
-            "Sự ghép, sự thiết lập (đoàn toa xe lửa)."
+            "Sự ghép, sự thiết lập (đoàn toa tàu hỏa)."
           ],
           "examples": []
         },
@@ -2278,7 +2604,7 @@
           "id": "vi-form-en-verb-bJhkWrVK",
           "partOfSpeech": "verb",
           "glosses": [
-            "Ghép, thiết lập (đoàn toa xe lửa)."
+            "Ghép, thiết lập (đoàn toa tàu hỏa)."
           ],
           "examples": []
         },
@@ -2306,11 +2632,15 @@
     "language": "en",
     "word": "now",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "at the present time or moment"
+      ],
+      "vi": [
+        "bây giờ; hiện nay"
       ]
     },
     "frequencyRank": 70,
@@ -2325,7 +2655,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2469,11 +2819,15 @@
     "language": "en",
     "word": "here",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "in, at, or to this position or place"
+      ],
+      "vi": [
+        "đây; ở đây"
       ]
     },
     "frequencyRank": 98,
@@ -2488,7 +2842,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2558,7 +2932,8 @@
     "language": "en",
     "word": "discussion",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -2577,7 +2952,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2622,11 +3010,15 @@
     "language": "en",
     "word": "age",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "number of years a person has lived (also of things)"
+      ],
+      "vi": [
+        "tuổi; thời đại; thời kỳ"
       ]
     },
     "frequencyRank": 282,
@@ -2641,7 +3033,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2766,7 +3178,8 @@
     "language": "en",
     "word": "analyst",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -2785,7 +3198,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2825,7 +3251,8 @@
     "language": "en",
     "word": "tip",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -2844,7 +3271,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2932,11 +3372,15 @@
     "language": "en",
     "word": "due",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
         "when something is required or expected"
+      ],
+      "vi": [
+        "đến hạn; phải trả; dự kiến"
       ]
     },
     "frequencyRank": 574,
@@ -2951,7 +3395,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3084,11 +3548,11 @@
           "examples": [
             {
               "text": "the train is due at two o'clock",
-              "translation": "xe lửa phải đến vào lúc hai giờ"
+              "translation": "tàu hỏa phải đến vào lúc hai giờ"
             },
             {
               "text": "the train is due and overdue",
-              "translation": "xe lửa đáng lẽ phải đến và phải đến từ lâu rồi"
+              "translation": "tàu hỏa đáng lẽ phải đến và phải đến từ lâu rồi"
             },
             {
               "text": "he is due to speak at the meeting tonight",
@@ -3121,7 +3585,8 @@
     "language": "en",
     "word": "tone",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -3140,7 +3605,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3265,7 +3743,8 @@
     "language": "en",
     "word": "devote",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -3284,7 +3763,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3329,7 +3821,8 @@
     "language": "en",
     "word": "precise",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -3348,7 +3841,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3393,7 +3899,8 @@
     "language": "en",
     "word": "positive",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -3412,7 +3919,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3563,7 +4083,8 @@
     "language": "en",
     "word": "retire",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -3582,7 +4103,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3712,7 +4246,8 @@
     "language": "en",
     "word": "remind",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -3731,7 +4266,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3761,7 +4309,8 @@
     "language": "en",
     "word": "shape",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -3780,7 +4329,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -3966,7 +4528,8 @@
     "language": "en",
     "word": "statistic",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -3985,7 +4548,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4015,7 +4591,8 @@
     "language": "en",
     "word": "crucial",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -4034,7 +4611,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4082,7 +4672,8 @@
     "language": "en",
     "word": "actual",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -4101,7 +4692,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4159,7 +4763,8 @@
     "language": "en",
     "word": "traditional",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -4178,7 +4783,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4216,11 +4834,15 @@
     "language": "en",
     "word": "lie",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to say something that you know is not true"
+      ],
+      "vi": [
+        "nói dối; lời nói dối"
       ]
     },
     "frequencyRank": 582,
@@ -4235,7 +4857,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4339,7 +4981,8 @@
     "language": "en",
     "word": "fan",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -4358,7 +5001,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4486,7 +5142,8 @@
     "language": "en",
     "word": "civilian",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -4505,7 +5162,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4554,7 +5224,8 @@
     "language": "en",
     "word": "stem",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -4573,7 +5244,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4722,7 +5406,8 @@
     "language": "en",
     "word": "oil",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -4741,7 +5426,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4855,7 +5553,8 @@
     "language": "en",
     "word": "brilliant",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -4874,7 +5573,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -4940,7 +5652,8 @@
     "language": "en",
     "word": "cheese",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -4959,7 +5672,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5042,7 +5768,8 @@
     "language": "en",
     "word": "fragment",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -5061,7 +5788,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5107,11 +5847,15 @@
     "language": "en",
     "word": "might",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "used to express that something could happen"
+      ],
+      "vi": [
+        "có thể; có lẽ; sức mạnh"
       ]
     },
     "frequencyRank": 159,
@@ -5126,7 +5870,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5221,11 +5985,15 @@
     "language": "en",
     "word": "further",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "extra; in addition"
+      ],
+      "vi": [
+        "thêm; xa hơn; sâu hơn"
       ]
     },
     "frequencyRank": 400,
@@ -5240,7 +6008,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5336,7 +6124,8 @@
     "language": "en",
     "word": "committee",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -5355,7 +6144,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5404,7 +6206,8 @@
     "language": "en",
     "word": "volume",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -5423,7 +6226,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5487,7 +6303,8 @@
     "language": "en",
     "word": "bother",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -5506,7 +6323,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5587,11 +6417,15 @@
     "language": "en",
     "word": "kid",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "informal child or young person"
+      ],
+      "vi": [
+        "trẻ con; đứa trẻ; con dê non"
       ]
     },
     "frequencyRank": 529,
@@ -5606,7 +6440,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5694,7 +6548,8 @@
     "language": "en",
     "word": "wood",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -5713,7 +6568,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5838,7 +6706,8 @@
     "language": "en",
     "word": "contest",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -5857,7 +6726,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -5971,7 +6853,8 @@
     "language": "en",
     "word": "defeat",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -5990,7 +6873,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -6120,11 +7016,15 @@
     "language": "en",
     "word": "good",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "excellent; high quality"
+      ],
+      "vi": [
+        "tốt; hay; có chất lượng tốt"
       ]
     },
     "frequencyRank": 56,
@@ -6139,7 +7039,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -6351,7 +7271,8 @@
     "language": "en",
     "word": "expensive",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -6370,7 +7291,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -6411,7 +7345,8 @@
     "language": "en",
     "word": "asset",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -6430,7 +7365,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -6492,11 +7440,15 @@
     "language": "en",
     "word": "see",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to use your eyes to look at something"
+      ],
+      "vi": [
+        "nhìn; thấy; gặp"
       ]
     },
     "frequencyRank": 50,
@@ -6511,7 +7463,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -6804,7 +7776,8 @@
     "language": "en",
     "word": "element",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -6823,7 +7796,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -6937,7 +7923,8 @@
     "language": "en",
     "word": "preserve",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -6956,7 +7943,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7049,11 +8049,15 @@
     "language": "en",
     "word": "available",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "present and able to be used"
+      ],
+      "vi": [
+        "có sẵn; sẵn dùng; có thể tiếp cận"
       ]
     },
     "frequencyRank": 459,
@@ -7068,7 +8072,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7143,7 +8167,8 @@
     "language": "en",
     "word": "pregnant",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -7162,7 +8187,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7227,7 +8265,8 @@
     "language": "en",
     "word": "whisper",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -7246,7 +8285,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7326,7 +8378,8 @@
     "language": "en",
     "word": "direction",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -7345,7 +8398,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7419,7 +8485,8 @@
     "language": "en",
     "word": "intense",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -7438,7 +8505,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7507,7 +8587,8 @@
     "language": "en",
     "word": "stable",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -7526,7 +8607,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7630,11 +8724,15 @@
     "language": "en",
     "word": "teacher",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "person who teaches others, especially in a school"
+      ],
+      "vi": [
+        "giáo viên; người dạy học"
       ]
     },
     "frequencyRank": 496,
@@ -7649,7 +8747,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7682,11 +8800,15 @@
     "language": "en",
     "word": "likely",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "referring to the chance that something will actually happen"
+      ],
+      "vi": [
+        "có khả năng; có lẽ"
       ]
     },
     "frequencyRank": 535,
@@ -7701,7 +8823,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7790,7 +8932,8 @@
     "language": "en",
     "word": "private",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -7809,7 +8952,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -7944,7 +9100,8 @@
     "language": "en",
     "word": "pile",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -7963,7 +9120,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8169,7 +9339,8 @@
     "language": "en",
     "word": "childhood",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -8188,7 +9359,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8220,7 +9404,8 @@
     "language": "en",
     "word": "fair",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -8239,7 +9424,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8462,7 +9660,8 @@
     "language": "en",
     "word": "inspire",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -8481,7 +9680,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8535,7 +9747,8 @@
     "language": "en",
     "word": "proof",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -8554,7 +9767,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8706,7 +9932,8 @@
     "language": "en",
     "word": "deposit",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -8725,7 +9952,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8836,11 +10076,15 @@
     "language": "en",
     "word": "complete",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to finish or reach the end of doing something"
+      ],
+      "vi": [
+        "hoàn thành; đầy đủ; trọn vẹn"
       ]
     },
     "frequencyRank": 581,
@@ -8855,7 +10099,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -8935,7 +10199,8 @@
     "language": "en",
     "word": "tension",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -8954,7 +10219,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9021,7 +10299,8 @@
     "language": "en",
     "word": "mouse",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -9040,7 +10319,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9133,7 +10425,8 @@
     "language": "en",
     "word": "necessarily",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -9152,7 +10445,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9189,11 +10495,15 @@
     "language": "en",
     "word": "high",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "rising upward a great distance"
+      ],
+      "vi": [
+        "cao; ở trên cao"
       ]
     },
     "frequencyRank": 148,
@@ -9208,7 +10518,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9542,11 +10872,15 @@
     "language": "en",
     "word": "baby",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "very young child, who cannot yet speak"
+      ],
+      "vi": [
+        "em bé; trẻ sơ sinh"
       ]
     },
     "frequencyRank": 871,
@@ -9561,7 +10895,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9584,7 +10938,8 @@
     "language": "en",
     "word": "proper",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -9603,7 +10958,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9756,7 +11124,8 @@
     "language": "en",
     "word": "website",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -9775,7 +11144,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9813,7 +11195,8 @@
     "language": "en",
     "word": "pocket",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -9832,7 +11215,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -9999,7 +11395,8 @@
     "language": "en",
     "word": "shake",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -10018,7 +11415,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10196,11 +11606,15 @@
     "language": "en",
     "word": "girl",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "a female child"
+      ],
+      "vi": [
+        "cô bé; cô gái"
       ]
     },
     "frequencyRank": 463,
@@ -10215,7 +11629,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10263,11 +11697,15 @@
     "language": "en",
     "word": "measure",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
         "to calculate size, weight or temperature of"
+      ],
+      "vi": [
+        "đo; biện pháp; kích thước"
       ]
     },
     "frequencyRank": 532,
@@ -10282,7 +11720,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10487,11 +11945,15 @@
     "language": "en",
     "word": "end",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "a point that marks the limit of something; finish"
+      ],
+      "vi": [
+        "kết thúc; cuối; đầu mút"
       ]
     },
     "frequencyRank": 152,
@@ -10506,7 +11968,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10568,11 +12050,15 @@
     "language": "en",
     "word": "will",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "used with verbs to express the future"
+      ],
+      "vi": [
+        "sẽ; trợ động từ diễn tả tương lai"
       ]
     },
     "frequencyRank": 28,
@@ -10587,7 +12073,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10842,7 +12348,8 @@
     "language": "en",
     "word": "carpet",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -10861,7 +12368,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10922,7 +12442,8 @@
     "language": "en",
     "word": "dramatically",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -10941,7 +12462,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -10971,7 +12505,8 @@
     "language": "en",
     "word": "stir",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -10990,7 +12525,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11161,7 +12709,8 @@
     "language": "en",
     "word": "lay",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -11180,7 +12729,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11406,11 +12968,15 @@
     "language": "en",
     "word": "practice",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to do something many times to improve a skill"
+      ],
+      "vi": [
+        "luyện tập; thực hành; việc luyện tập"
       ]
     },
     "frequencyRank": 484,
@@ -11425,7 +12991,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11560,7 +13146,8 @@
     "language": "en",
     "word": "percentage",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -11579,7 +13166,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11624,11 +13224,15 @@
     "language": "en",
     "word": "quite",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "very; in a complete or total manner"
+      ],
+      "vi": [
+        "khá; tương đối; hoàn toàn"
       ]
     },
     "frequencyRank": 277,
@@ -11643,7 +13247,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11727,11 +13351,15 @@
     "language": "en",
     "word": "food",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "what people and animals eat to live"
+      ],
+      "vi": [
+        "thức ăn; thực phẩm"
       ]
     },
     "frequencyRank": 367,
@@ -11746,7 +13374,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11808,7 +13456,8 @@
     "language": "en",
     "word": "component",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -11827,7 +13476,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11870,7 +13532,8 @@
     "language": "en",
     "word": "succeed",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -11889,7 +13552,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -11947,7 +13623,8 @@
     "language": "en",
     "word": "differently",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -11966,7 +13643,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12003,7 +13693,8 @@
     "language": "en",
     "word": "bottom",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -12022,7 +13713,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12211,11 +13915,15 @@
     "language": "en",
     "word": "after",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "later than another time, or behind something"
+      ],
+      "vi": [
+        "sau; phía sau"
       ]
     },
     "frequencyRank": 84,
@@ -12230,7 +13938,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12405,7 +14133,8 @@
     "language": "en",
     "word": "presidential",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -12424,7 +14153,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12463,7 +14205,8 @@
     "language": "en",
     "word": "divorce",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -12482,7 +14225,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12541,7 +14297,8 @@
     "language": "en",
     "word": "chart",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -12560,7 +14317,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12629,7 +14399,8 @@
     "language": "en",
     "word": "track",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -12648,7 +14419,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12770,7 +14554,8 @@
     "language": "en",
     "word": "neighborhood",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -12789,7 +14574,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12829,7 +14627,8 @@
     "language": "en",
     "word": "apparently",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -12848,7 +14647,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -12885,7 +14697,8 @@
     "language": "en",
     "word": "pen",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -12904,7 +14717,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13013,7 +14839,8 @@
     "language": "en",
     "word": "encourage",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -13032,7 +14859,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13080,11 +14920,15 @@
     "language": "en",
     "word": "past",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "the time that existed before now (e.g., long ago)"
+      ],
+      "vi": [
+        "quá khứ; đã qua; qua khỏi"
       ]
     },
     "frequencyRank": 330,
@@ -13099,7 +14943,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13194,7 +15058,7 @@
           "examples": [
             {
               "text": "the train is past due",
-              "translation": "xe lửa quá giờ rồi mà chưa đến"
+              "translation": "tàu hỏa quá giờ rồi mà chưa đến"
             }
           ]
         },
@@ -13240,7 +15104,8 @@
     "language": "en",
     "word": "access",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -13259,7 +15124,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13372,7 +15250,8 @@
     "language": "en",
     "word": "count",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -13391,7 +15270,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13520,11 +15412,15 @@
     "language": "en",
     "word": "sound",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "waves traveling in air or water that can be heard"
+      ],
+      "vi": [
+        "âm thanh; nghe có vẻ; khỏe mạnh"
       ]
     },
     "frequencyRank": 390,
@@ -13539,7 +15435,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13793,7 +15709,7 @@
           "id": "vi-sound-en-verb-1fG2-edp",
           "partOfSpeech": "verb",
           "glosses": [
-            "Gõ để kiểm tra (bánh xe lửa)."
+            "Gõ để kiểm tra (bánh tàu hỏa)."
           ],
           "examples": []
         },
@@ -13862,11 +15778,15 @@
     "language": "en",
     "word": "foreign",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "being of a different place or country"
+      ],
+      "vi": [
+        "nước ngoài; ngoại quốc; xa lạ"
       ]
     },
     "frequencyRank": 633,
@@ -13881,7 +15801,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -13968,11 +15908,15 @@
     "language": "en",
     "word": "show",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to explain or teach how something is done"
+      ],
+      "vi": [
+        "cho xem; chỉ ra; trình bày; chương trình"
       ]
     },
     "frequencyRank": 110,
@@ -13987,7 +15931,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -14197,7 +16161,8 @@
     "language": "en",
     "word": "eventually",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -14216,7 +16181,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -14246,7 +16224,8 @@
     "language": "en",
     "word": "voluntary",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -14265,7 +16244,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -14393,7 +16385,8 @@
     "language": "en",
     "word": "ring",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -14412,7 +16405,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -14810,7 +16816,8 @@
     "language": "en",
     "word": "partly",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -14829,7 +16836,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -14861,7 +16881,8 @@
     "language": "en",
     "word": "fool",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -14880,7 +16901,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15002,7 +17036,8 @@
     "language": "en",
     "word": "serious",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -15021,7 +17056,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15125,7 +17173,8 @@
     "language": "en",
     "word": "situate",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -15144,7 +17193,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15182,7 +17244,8 @@
     "language": "en",
     "word": "glance",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -15201,7 +17264,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15359,11 +17435,15 @@
     "language": "en",
     "word": "human",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "a person; a man, woman or child"
+      ],
+      "vi": [
+        "con người; thuộc về con người"
       ]
     },
     "frequencyRank": 428,
@@ -15378,7 +17458,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15435,7 +17535,8 @@
     "language": "en",
     "word": "gold",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -15454,7 +17555,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15552,7 +17666,8 @@
     "language": "en",
     "word": "critical",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -15571,7 +17686,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15649,7 +17777,8 @@
     "language": "en",
     "word": "producer",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -15668,7 +17797,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15722,7 +17864,8 @@
     "language": "en",
     "word": "substitute",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -15741,7 +17884,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15789,7 +17945,8 @@
     "language": "en",
     "word": "abortion",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -15808,7 +17965,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -15864,7 +18034,8 @@
     "language": "en",
     "word": "circle",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -15883,7 +18054,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16034,7 +18218,8 @@
     "language": "en",
     "word": "handle",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -16053,7 +18238,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16174,11 +18372,15 @@
     "language": "en",
     "word": "win",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to succeed in a game or contest"
+      ],
+      "vi": [
+        "thắng; giành được"
       ]
     },
     "frequencyRank": 377,
@@ -16193,7 +18395,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16330,7 +18552,8 @@
     "language": "en",
     "word": "behavior",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -16349,7 +18572,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16387,7 +18623,8 @@
     "language": "en",
     "word": "audience",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
@@ -16406,7 +18643,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16472,11 +18722,15 @@
     "language": "en",
     "word": "cost",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "price you pay for something"
+      ],
+      "vi": [
+        "giá; chi phí; có giá là"
       ]
     },
     "frequencyRank": 252,
@@ -16491,7 +18745,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16606,11 +18880,15 @@
     "language": "en",
     "word": "opportunity",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a2"
     ],
     "meanings": {
       "en": [
         "time/situation when a thing might be done; chance"
+      ],
+      "vi": [
+        "cơ hội; dịp thuận lợi"
       ]
     },
     "frequencyRank": 520,
@@ -16625,7 +18903,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A2"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16674,11 +18972,15 @@
     "language": "en",
     "word": "can",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "to be able to; have the skill to; have the time to"
+      ],
+      "vi": [
+        "có thể; biết; có khả năng"
       ]
     },
     "frequencyRank": 38,
@@ -16693,7 +18995,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16841,7 +19163,8 @@
     "language": "en",
     "word": "stare",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -16860,7 +19183,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -16944,7 +19280,8 @@
     "language": "en",
     "word": "fuel",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -16963,7 +19300,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17022,7 +19372,8 @@
     "language": "en",
     "word": "zone",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -17041,7 +19392,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17126,7 +19490,8 @@
     "language": "en",
     "word": "breakfast",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -17145,7 +19510,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17193,7 +19571,8 @@
     "language": "en",
     "word": "environmental",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -17212,7 +19591,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17242,7 +19634,8 @@
     "language": "en",
     "word": "variable",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -17261,7 +19654,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17348,7 +19754,8 @@
     "language": "en",
     "word": "mayor",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b2"
     ],
     "meanings": {
       "en": [
@@ -17367,7 +19774,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B2"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17399,7 +19819,8 @@
     "language": "en",
     "word": "garden",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
@@ -17418,7 +19839,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17487,7 +19921,8 @@
     "language": "en",
     "word": "merely",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-c1"
     ],
     "meanings": {
       "en": [
@@ -17506,7 +19941,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "C1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17538,7 +19986,8 @@
     "language": "en",
     "word": "weigh",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-b1"
     ],
     "meanings": {
       "en": [
@@ -17557,7 +20006,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "B1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17687,11 +20149,15 @@
     "language": "en",
     "word": "fire",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "heat and the flame produced when burning"
+      ],
+      "vi": [
+        "lửa; đám cháy; sa thải; bắn"
       ]
     },
     "frequencyRank": 613,
@@ -17706,7 +20172,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -17994,11 +20480,15 @@
     "language": "en",
     "word": "health",
     "topicIds": [
-      "en-ngsl-common"
+      "en-ngsl-common",
+      "en-ngsl-level-a1"
     ],
     "meanings": {
       "en": [
         "being in a good condition; being well"
+      ],
+      "vi": [
+        "sức khỏe; tình trạng sức khỏe"
       ]
     },
     "frequencyRank": 475,
@@ -18013,7 +20503,27 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the NGSL English definition; pending editorial review."
+        }
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {

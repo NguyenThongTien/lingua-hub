@@ -797,11 +797,18 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "đổi xe buýt, xe lửa, v.v."
+        "đổi xe buýt, tàu hỏa, v.v."
       ],
       "en": [
         "to change buses, trains etc"
@@ -2607,7 +2614,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "buồn nôn; ghê tởm"
+      ]
     }
   },
   {
@@ -3904,7 +3923,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "… phần … (cấu trúc diễn đạt phân số)"
+      ]
     }
   },
   {
@@ -4298,7 +4329,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "phu nhân; bà (cách gọi trang trọng)"
+      ]
     }
   },
   {

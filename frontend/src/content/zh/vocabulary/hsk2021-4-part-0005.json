@@ -877,7 +877,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tháng trước"
+      ]
     }
   },
   {
@@ -2315,7 +2327,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "trong tay; đang nắm giữ"
+      ]
     }
   },
   {
@@ -2519,7 +2543,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "không chịu nổi; không thể chịu đựng"
+      ]
     }
   },
   {
@@ -4800,7 +4836,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "dừng lại; ngừng lại"
+      ]
     }
   },
   {
@@ -5864,13 +5912,20 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "(tàu xe, v.v.) trễ",
+        "(tàu xe, v.v.) đến muộn",
         "chậm",
-        "trễ lịch",
+        "muộn giờ",
         "bữa tối nhẹ"
       ],
       "en": [

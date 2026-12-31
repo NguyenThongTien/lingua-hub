@@ -4594,11 +4594,17 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "đậu phộng",
         "lạc",
         "LT:粒[li4]"
       ],

@@ -22,7 +22,9 @@ for (const file of files) {
       word: item.word,
       source: item.metadata?.source?.name ?? '',
       status: item.metadata?.reviewStatus ?? '',
-      missingVietnamese: !senses.some((sense) => sense.glosses?.length),
+      missingVietnamese:
+        !item.meanings?.vi?.length &&
+        !senses.some((sense) => sense.glosses?.length),
       missingIpa: !reference?.ipa?.length,
       missingTranslatedExample: !senses.some((sense) =>
         sense.examples?.some((example) => example.text && example.translation),

@@ -1534,7 +1534,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "lô-gic; logic"
+      ]
     }
   },
   {
@@ -1690,12 +1702,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "purchase and sale; transaction",
         "shop; store"
+      ],
+      "vi": [
+        "mua bán; giao dịch",
+        "cửa hàng; cửa tiệm"
       ]
     }
   },

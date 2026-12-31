@@ -29,6 +29,11 @@ export function ContentGate({
             loadLearningContent(language, 'topics'),
             loadContentIndex(language),
           ])
+        : scope === 'topics' && !topicId
+          ? Promise.all([
+              loadLearningContent(language, 'topics'),
+              loadContentIndex(language),
+            ])
         : loadLearningContent(
             language,
             topicId ? { topicId } : scope === 'path' ? 'topics' : scope,

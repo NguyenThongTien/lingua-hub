@@ -24,6 +24,7 @@
     "data:collocation-topics": "python3 scripts/content/prepare_collocation_topics.py",
     "content:listening-from-conversations": "python3 scripts/content/prepare_listening_from_conversations.py",
     "data:collocaid": "python3 scripts/content/prepare_collocaid.py",
+    "data:split-ngsl": "node scripts/content/split_ngsl_by_level.mjs",
     "data:identity": "node scripts/content/check-ngsl-identity.mjs"
   },
   "dependencies": {

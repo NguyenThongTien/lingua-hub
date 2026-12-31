@@ -2009,7 +2009,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "hoạt bát; năng động"
+      ]
     }
   },
   {

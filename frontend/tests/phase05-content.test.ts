@@ -419,6 +419,12 @@ test('Phase 5 generated translations cover every source ID and token gloss', asy
       /[♪♫]/,
       `Generated translation contains a music glyph: ${topic}`,
     )
+    if (language === 'en')
+      assert.doesNotMatch(
+        JSON.stringify(translations),
+        /Một công việc mất một hoặc một\.|Câu hỏi trước đây: đã làm hình thức cơ bản\.|Đừng bao giờ nhận lời\.|Thuyết phục trước danh từ\.|Âm tính: không được\.|Hình thức cơ bản sau những gì\.\.\. đã làm\./i,
+        `Known mistranslation returned: ${topic}`,
+      )
     assert.equal(translations.model.name, 'OPUS-MT')
     assert.equal(translations.model.license, 'CC-BY-4.0')
     assert.match(translations.model.url, /^https:\/\//)
@@ -497,4 +503,24 @@ test('Phase 5 generated translations cover every source ID and token gloss', asy
       }
   }
   assert.equal(glossCount, 23072)
+})
+
+test('A1 grammar example explanations use curated Vietnamese', async () => {
+  const generated = (
+    await import('../src/content/phase05-generated/en-grammar-a1.json', {
+      with: { type: 'json' },
+    })
+  ).default as {
+    grammar: Record<string, { examples: { explanation: { vi: string } }[] }>
+  }
+  const explanations = Object.values(generated.grammar).flatMap((lesson) =>
+    lesson.examples.map((example) => example.explanation.vi),
+  )
+
+  assert.equal(explanations.length, 165)
+  assert.ok(explanations.every((text) => text.trim().length > 0))
+  assert.doesNotMatch(
+    explanations.join('\n'),
+    /thuyết phục trước danh từ|một công việc mất một hoặc một|đi đi\.|đừng bao giờ nhận lời/i,
+  )
 })

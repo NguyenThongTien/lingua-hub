@@ -4,7 +4,8 @@
     "language": "en",
     "word": "offset",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4304,
     "frequencyRankKind": "source-order",
@@ -1236,7 +1237,8 @@
     "language": "en",
     "word": "lively",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3355,
     "frequencyRankKind": "source-order",
@@ -1538,7 +1540,8 @@
     "language": "en",
     "word": "battery",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3041,
     "frequencyRankKind": "source-order",
@@ -1690,7 +1693,8 @@
     "language": "en",
     "word": "bulk",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3459,
     "frequencyRankKind": "source-order",
@@ -2233,7 +2237,9 @@
     "language": "en",
     "word": "email",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 1219,
     "frequencyRankKind": "source-order",
@@ -2248,7 +2254,20 @@
       "origin": "source",
       "reviewStatus": "pending",
       "level": {
-        "system": "unclassified"
+        "system": "CEFR",
+        "level": "A1"
+      },
+      "levelAssignment": {
+        "origin": "generated",
+        "reviewStatus": "pending",
+        "method": "Exact case-insensitive NGSL headword mapping to Wordecks CEFR-style levels; not an official CEFR assessment; pending editorial review.",
+        "source": {
+          "name": "Wordecks NGSL Level Assignment",
+          "url": "https://wordecks.app/ngsl/",
+          "version": "2026-10-21",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "New General Service List 1.2 by Charles Browne, Brent Culligan and Joseph Phillips; CEFR-style groupings by Wordecks, reused under CC BY-SA 4.0."
+        }
       }
     },
     "dictionaryReference": {
@@ -2278,7 +2297,8 @@
     "language": "en",
     "word": "ex",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3122,
     "frequencyRankKind": "source-order",
@@ -2916,7 +2936,8 @@
     "language": "en",
     "word": "headache",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3990,
     "frequencyRankKind": "source-order",
@@ -3311,7 +3332,8 @@
     "language": "en",
     "word": "bride",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4510,
     "frequencyRankKind": "source-order",
@@ -3415,7 +3437,9 @@
     "language": "en",
     "word": "classmate",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4852,
     "frequencyRankKind": "source-order",
@@ -3505,7 +3529,8 @@
     "language": "en",
     "word": "diverse",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3054,
     "frequencyRankKind": "source-order",
@@ -4397,7 +4422,8 @@
     "language": "en",
     "word": "fur",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3579,
     "frequencyRankKind": "source-order",
@@ -4413,7 +4439,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "lông thú"
+      ]
     }
   },
   {
@@ -5650,7 +5688,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "kết cấu; cấu trúc bề mặt"
+      ]
     }
   },
   {
@@ -6336,7 +6386,8 @@
     "language": "en",
     "word": "vague",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4129,
     "frequencyRankKind": "source-order",
@@ -6475,7 +6526,8 @@
     "language": "en",
     "word": "predator",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 5007,
     "frequencyRankKind": "source-order",
@@ -6592,7 +6644,8 @@
     "language": "en",
     "word": "stereotype",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3954,
     "frequencyRankKind": "source-order",
@@ -7249,7 +7302,8 @@
     "language": "en",
     "word": "queue",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3223,
     "frequencyRankKind": "source-order",
@@ -7766,7 +7820,8 @@
     "language": "en",
     "word": "basketball",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2897,
     "frequencyRankKind": "source-order",
@@ -7858,7 +7913,8 @@
     "language": "en",
     "word": "biography",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3989,
     "frequencyRankKind": "source-order",
@@ -8564,7 +8620,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "thuộc lứa tuổi thiếu niên"
+      ]
     }
   },
   {
@@ -8966,7 +9034,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tháng Sáu"
+      ]
     }
   },
   {
@@ -9042,7 +9122,8 @@
     "language": "en",
     "word": "hug",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3692,
     "frequencyRankKind": "source-order",
@@ -9146,7 +9227,8 @@
     "language": "en",
     "word": "gym",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3636,
     "frequencyRankKind": "source-order",
@@ -9433,7 +9515,8 @@
     "language": "en",
     "word": "affordable",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4845,
     "frequencyRankKind": "source-order",
@@ -9719,7 +9802,8 @@
     "language": "en",
     "word": "offend",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3787,
     "frequencyRankKind": "source-order",
@@ -10230,7 +10314,8 @@
     "language": "en",
     "word": "tidy",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4313,
     "frequencyRankKind": "source-order",

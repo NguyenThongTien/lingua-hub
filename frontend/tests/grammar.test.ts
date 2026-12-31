@@ -14,7 +14,8 @@ test('every legacy topic has localized grammar examples and links to its own sen
         item.level !== 'UNCLASSIFIED' &&
         !item.id.startsWith('zh-hsk30-2025-') &&
         !item.id.startsWith('zh-hsk2021-') &&
-        !item.id.startsWith('en-grammar-'),
+        !item.id.startsWith('en-grammar-') &&
+        !item.id.startsWith('en-ngsl-level-'),
     )) {
       const lessons = getGrammar(language, topic.id)
       const phrases = getPhrases(language, topic.id)
@@ -125,6 +126,10 @@ test('supplementary explanations match the learning language and construction', 
     guideFor('en', 'A, an and the: first uses', 'title')![2],
     /a \/ an/,
   )
+  const nameGuide = guideFor('en', 'My name is Lan.', 'sentence')
+  assert.ok(nameGuide)
+  assert.match(nameGuide[3], /tính từ sở hữu/)
+  assert.doesNotMatch(nameGuide[3], /My cho biết tên/)
   assert.equal(guideFor('zh', 'I would like …', 'sentence'), undefined)
   assert.equal(guideFor('en', 'She likes tea.', 'sentence'), undefined)
 })

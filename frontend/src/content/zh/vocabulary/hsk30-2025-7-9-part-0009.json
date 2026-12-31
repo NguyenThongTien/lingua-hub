@@ -141,11 +141,21 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "kite (lit. \"wind zither\", traditionally explained as being named after kites fitted with bamboo whistles that produced musical sounds when flown)"
+      ],
+      "vi": [
+        "diều (nguyên nghĩa: đàn tranh gió; tên gọi gắn với diều có sáo tre)"
       ]
     }
   },
@@ -5783,7 +5793,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "định dạng; thể thức"
+      ]
     }
   },
   {
@@ -5967,7 +5989,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "vóc dáng; chiều cao; kích cỡ"
+      ]
     }
   },
   {

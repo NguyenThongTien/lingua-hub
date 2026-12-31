@@ -4,7 +4,15 @@
 
 Dữ liệu từ **New General Service List 1.2** của Charles Browne, Brent Culligan và Joseph Phillips, tại [New General Service List Project](https://www.newgeneralservicelist.com/new-general-service-list), theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Các tác giả không bảo trợ hoặc chứng thực ứng dụng này.
 
-Các file nguồn: [bảng giải thích tiếng Anh](https://www.newgeneralservicelist.com/s/NGSL_12_with_English_definitions.xlsx) và [bảng thống kê](https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv). Chúng tôi chuyển bảng thành JSON, chuẩn hóa Unicode/khoảng trắng, đối chiếu headword không phân biệt hoa/thường để lấy rank SFI và loại 11 headword đã có để giữ ID cũ. `e-mail` không khớp chính xác `email` trong bảng rank nên không gán rank. Không gán CEFR, IPA hay nghĩa Việt từ các bảng này.
+Các file nguồn: [bảng giải thích tiếng Anh](https://www.newgeneralservicelist.com/s/NGSL_12_with_English_definitions.xlsx) và [bảng thống kê](https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv). Chúng tôi chuyển bảng thành JSON, chuẩn hóa Unicode/khoảng trắng, đối chiếu headword không phân biệt hoa/thường để lấy rank SFI và loại headword trùng nội dung đã có nhằm giữ ID cũ. `e-mail` không khớp chính xác `email` trong bảng rank nên không gán rank.
+
+### Cấp độ học cho NGSL
+
+CEFR-style level được gán bằng cách đối chiếu chính xác, không phân biệt hoa/thường, với [bảng NGSL và level của Wordecks](https://wordecks.app/ngsl/), cập nhật ngày 21-10-2026 và phát hành theo CC BY-SA 4.0. Snapshot CSV nằm tại `src/content/sources/wordecks-ngsl-levels.csv`; script tái tạo là `scripts/content/apply_ngsl_levels.py`. Kết quả hiện gán level cho 2.809 headword khớp chính xác. Trong chủ đề NGSL chính, 2.797/2.798 từ được gán A1–C1; `e-mail` giữ trạng thái chưa phân loại do không có headword khớp chính xác. 11 headword vốn nằm trong các chủ đề cũ và một headword có trong NGSL-GR cũng nhận level theo bảng khi khớp chính xác.
+
+Đây là **cách phân nhóm CEFR-style do Wordecks biên soạn**, không phải đánh giá level chính thức của Cambridge/CEFR cho từng nghĩa. Mỗi assignment được ghi provenance, giữ trạng thái `pending` và cần hiệu đính. Chủ đề NGSL vẫn để `UNCLASSIFIED` vì nó chứa nhiều level; level được gán cho từng mục từ.
+
+Để học theo cấp, `scripts/content/split_ngsl_by_level.mjs` thêm thành viên chủ đề A1–C1 cho các mục NGSL có level CEFR-style chính xác. Với NGSL-GR, script chỉ thêm vào chủ đề level khi headword khớp phân loại tham khảo EnglishCue; từ không khớp vẫn chỉ nằm trong danh sách tổng hợp. Các mục vẫn được giữ trong hai catalog tổng hợp `en-ngsl-common` và `en-ngsl-gr`. Chạy `npm run data:split-ngsl -- --apply` để tái tạo membership theo level. Các chủ đề cấp độ không tạo bản sao từ hay ID mới.
 
 ## NGSL-GR 1.0
 

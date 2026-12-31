@@ -16,7 +16,8 @@ test('each legacy topic produces localized choice and typed exercises linked to 
         item.level !== 'UNCLASSIFIED' &&
         !item.id.startsWith('zh-hsk30-2025-') &&
         !item.id.startsWith('zh-hsk2021-') &&
-        !item.id.startsWith('en-grammar-'),
+        !item.id.startsWith('en-grammar-') &&
+        !item.id.startsWith('en-ngsl-level-'),
     )) {
       const words = getVocabulary(language, topic.id)
       for (const locale of ['vi', 'en', 'zh'] as const) {

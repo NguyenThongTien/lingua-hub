@@ -39,7 +39,6 @@ export function Grammar({
     initialItemId ?? null,
   )
   const [query, setQuery] = useState('')
-  const [page, setPage] = useState(0)
   const headingRef = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
     if (selectedId) headingRef.current?.focus()
@@ -109,8 +108,11 @@ export function Grammar({
       )
     )
   })
-  const pages = Math.ceil(filtered.length / 48)
-  const currentPage = Math.min(page, Math.max(0, pages - 1))
+  function openLesson(id: string) {
+    setSelectedId(id)
+    onDetailChange?.(true)
+    window.scrollTo({ top: 0 })
+  }
   function play(text: string) {
     try {
       speak(text, {
@@ -189,7 +191,6 @@ export function Grammar({
                 value={query}
                 onChange={(event) => {
                   setQuery(event.target.value)
-                  setPage(0)
                 }}
               />
             </label>
@@ -198,10 +199,12 @@ export function Grammar({
           {filtered.length === 0 ? (
             <p className="notice">{t('noGrammar')}</p>
           ) : (
-            <div className="phrase-grid">
-              {filtered
-                .slice(currentPage * 48, (currentPage + 1) * 48)
-                .map((lesson) => {
+            <details className="grammar-picker">
+              <summary>
+                {t('grammarDropdown', { count: filtered.length })}
+              </summary>
+              <div className="grammar-picker-panel">
+                {filtered.map((lesson) => {
                   const translation = vietnameseGrammar(lesson.id)
                   const automatic = generated.data?.grammar[lesson.id]
                   const explanation =
@@ -216,47 +219,22 @@ export function Grammar({
                     lesson.explanation.en ??
                     (language === 'zh' ? lesson.explanation.zh : '')
                   return (
-                    <div className="phrase-tile" key={lesson.id}>
-                      <button
-                        type="button"
-                        className="phrase-tile-detail"
-                        onClick={() => {
-                          setSelectedId(lesson.id)
-                          onDetailChange?.(true)
-                          window.scrollTo({ top: 0 })
-                        }}
-                      >
-                        <strong>{localizedTitle(lesson)}</strong>
-                        <span>{explanation}</span>
-                        {automatic && !translation && !lesson.title.vi && (
-                          <small>{t('machineShort')}</small>
-                        )}
-                      </button>
-                    </div>
+                    <button
+                      type="button"
+                      className="grammar-picker-option"
+                      key={lesson.id}
+                      onClick={() => openLesson(lesson.id)}
+                    >
+                      <strong>{localizedTitle(lesson)}</strong>
+                      <span>{explanation}</span>
+                      {automatic && !translation && !lesson.title.vi && (
+                        <small>{t('machineShort')}</small>
+                      )}
+                    </button>
                   )
                 })}
-            </div>
-          )}
-          {pages > 1 && (
-            <nav className="pagination" aria-label={t('paginationLabel')}>
-              <button
-                type="button"
-                disabled={currentPage === 0}
-                onClick={() => setPage(currentPage - 1)}
-              >
-                {t('previousPage')}
-              </button>
-              <span>
-                {t('pageOf', { current: currentPage + 1, total: pages })}
-              </span>
-              <button
-                type="button"
-                disabled={currentPage >= pages - 1}
-                onClick={() => setPage(currentPage + 1)}
-              >
-                {t('nextPage')}
-              </button>
-            </nav>
+              </div>
+            </details>
           )}
         </>
       )}

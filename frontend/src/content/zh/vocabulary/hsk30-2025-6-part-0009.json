@@ -2168,7 +2168,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "nơi; chỗ; cơ sở"
+      ]
     }
   },
   {

@@ -1179,7 +1179,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "chỉ vào; trỏ vào"
+      ]
     }
   },
   {
@@ -2605,7 +2617,21 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "nói chuyện một mình",
+        "nghĩ thành lời",
+        "độc thoại"
+      ]
     }
   },
   {

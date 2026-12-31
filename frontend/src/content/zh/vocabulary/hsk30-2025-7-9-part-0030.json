@@ -2252,11 +2252,21 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "second half of a game or contest"
+      ],
+      "vi": [
+        "hiệp hai; nửa sau trận đấu"
       ]
     }
   },
@@ -2728,14 +2738,18 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "(của xe lửa) đi xuống (tức là rời thủ đô)",
-        "(của thuyền trên sông) đi xuôi dòng",
-        "ban hành (văn bản) đến các cấp hành chính thấp hơn",
-        "(của chữ viết trên trang giấy) dọc, tiến từ trên xuống dưới"
+        "(tàu hỏa) đi xuôi tuyến, rời thủ đô"
       ],
       "en": [
         "(of trains) down (i.e. away from the capital)",
@@ -5860,6 +5874,13 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
@@ -5867,7 +5888,7 @@
         "nấu chảy (kim loại)",
         "hủy; thủ tiêu",
         "bán",
-        "tiêu tốn; tiêu xài",
+        "chi tiêu",
         "chốt; bu lông",
         "gài bằng chốt hoặc bu lông"
       ],

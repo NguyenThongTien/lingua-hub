@@ -663,7 +663,20 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tiến thêm một bước",
+        "(phát triển, hiểu, cải thiện, v.v.) hơn nữa; thêm"
+      ]
     }
   },
   {
@@ -3040,7 +3053,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "túi; túi áo/quần"
+      ]
     }
   },
   {
@@ -3570,7 +3595,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "vợ (cách gọi thân mật)"
+      ]
     }
   },
   {
@@ -4284,7 +4321,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "sức mạnh; lực lượng"
+      ]
     }
   },
   {
@@ -6036,7 +6085,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "lô-gic; logic"
+      ]
     }
   },
   {
@@ -6108,12 +6169,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": 5
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "purchase and sale; transaction",
         "shop; store"
+      ],
+      "vi": [
+        "mua bán; giao dịch",
+        "cửa hàng; cửa tiệm"
       ]
     }
   },

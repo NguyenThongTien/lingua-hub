@@ -120,7 +120,7 @@
           "id": "vi-breakdown-en-noun-41OaXJFB",
           "partOfSpeech": "noun",
           "glosses": [
-            "Sự hỏng máy (ô tô, xe lửa)."
+            "Sự hỏng máy (ô tô, tàu hỏa)."
           ],
           "examples": []
         },
@@ -676,7 +676,8 @@
     "language": "en",
     "word": "cage",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3749,
     "frequencyRankKind": "source-order",
@@ -858,7 +859,8 @@
     "language": "en",
     "word": "garment",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4991,
     "frequencyRankKind": "source-order",
@@ -1605,7 +1607,8 @@
     "language": "en",
     "word": "homework",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3400,
     "frequencyRankKind": "source-order",
@@ -2181,7 +2184,8 @@
     "language": "en",
     "word": "quit",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3064,
     "frequencyRankKind": "source-order",
@@ -2818,7 +2822,8 @@
     "language": "en",
     "word": "delegate",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 2947,
     "frequencyRankKind": "source-order",
@@ -5130,7 +5135,8 @@
     "language": "en",
     "word": "wardrobe",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4860,
     "frequencyRankKind": "source-order",
@@ -5784,7 +5790,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "chỉ; riêng; độc quyền"
+      ]
     }
   },
   {
@@ -6092,7 +6110,8 @@
     "language": "en",
     "word": "supportive",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4319,
     "frequencyRankKind": "source-order",
@@ -6232,7 +6251,8 @@
     "language": "en",
     "word": "underground",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 2914,
     "frequencyRankKind": "source-order",
@@ -6522,7 +6542,8 @@
     "language": "en",
     "word": "jewelry",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4052,
     "frequencyRankKind": "source-order",
@@ -7003,7 +7024,7 @@
           "id": "vi-pardon-en-noun-l6s3R-JQ",
           "partOfSpeech": "noun",
           "glosses": [
-            "Sự ăn xài."
+            "Việc tiêu pha."
           ],
           "examples": [
             {
@@ -7028,7 +7049,8 @@
     "language": "en",
     "word": "trailer",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4919,
     "frequencyRankKind": "source-order",
@@ -7243,7 +7265,8 @@
     "language": "en",
     "word": "downtown",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3321,
     "frequencyRankKind": "source-order",
@@ -8036,7 +8059,7 @@
           "id": "vi-cave-en-noun-RFIbSnuw",
           "partOfSpeech": "noun",
           "glosses": [
-            "Hố tro, máng tro, hộp tro (ở xe lửa...)."
+            "Hố tro, máng tro, hộp tro (ở tàu hỏa...)."
           ],
           "examples": []
         },
@@ -8210,7 +8233,8 @@
     "language": "en",
     "word": "revive",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3955,
     "frequencyRankKind": "source-order",
@@ -8402,7 +8426,8 @@
     "language": "en",
     "word": "nest",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3404,
     "frequencyRankKind": "source-order",
@@ -9375,7 +9400,9 @@
     "language": "en",
     "word": "heritage",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3927,
     "frequencyRankKind": "source-order",
@@ -9983,7 +10010,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tháng Bảy"
+      ]
     }
   },
   {
@@ -10334,7 +10373,8 @@
     "language": "en",
     "word": "privacy",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3290,
     "frequencyRankKind": "source-order",
@@ -10452,7 +10492,8 @@
     "language": "en",
     "word": "lion",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3816,
     "frequencyRankKind": "source-order",

@@ -1016,11 +1016,21 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "reputation; fame"
+      ],
+      "vi": [
+        "danh tiếng; tiếng tăm"
       ]
     }
   },
@@ -1358,7 +1368,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 6
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "người mẫu (từ mượn)"
+      ]
     }
   },
   {

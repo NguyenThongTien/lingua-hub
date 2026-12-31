@@ -73,6 +73,15 @@ test('Phase 8 index searches across native text and translations', () => {
   )
 })
 
+test('search index includes Vietnamese dictionary glosses and example text', () => {
+  const item = english.entries.find(
+    (entry) => entry.id === 'en-ngsl-12-000860ef97572d491371ba55',
+  )
+  assert.ok(item)
+  assert.match(item.summary.vi, /Sự tham gia/)
+  assert.ok(item.search.toLocaleLowerCase().includes('sự tham gia'))
+})
+
 test('search model combines tokens and filters by level and content type', () => {
   const result = searchItems(chinese.entries, {
     query: '  THỰC   hiện  ',
@@ -97,4 +106,17 @@ test('search model combines tokens and filters by level and content type', () =>
   assert.equal(broad.results.length, 2)
   assert.ok(broad.total > 2)
   assert.equal(broad.hasMore, true)
+
+  const expanded = searchItems(chinese.entries, {
+    query: 'a',
+    interfaceLanguage: 'vi',
+    limit: 4,
+  })
+  assert.equal(expanded.results.length, 4)
+  assert.equal(expanded.total, broad.total)
+  assert.deepEqual(
+    expanded.results.slice(0, 2).map((entry) => entry.id),
+    broad.results.map((entry) => entry.id),
+  )
+  assert.equal(expanded.hasMore, expanded.total > 4)
 })

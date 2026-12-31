@@ -5724,11 +5724,21 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "to occupy (a position)"
+      ],
+      "vi": [
+        "ở; giữ một vị trí"
       ]
     }
   },

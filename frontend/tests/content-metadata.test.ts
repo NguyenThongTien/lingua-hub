@@ -15,6 +15,13 @@ test('metadata preserves legacy data and validates source, review, levels and to
       {
         origin: 'generated',
         reviewStatus: 'pending',
+        generatedFields: {
+          vi: {
+            origin: 'generated',
+            reviewStatus: 'pending',
+            method: 'AI-assisted translation from source definitions',
+          },
+        },
         level: { system: 'HSK', version: '3.0', level: 9 },
         topicIds: topics,
       },
@@ -24,6 +31,21 @@ test('metadata preserves legacy data and validates source, review, levels and to
   )
   assert.throws(() =>
     validateContentMetadata({ origin: 'generated' }, 'zh', topics),
+  )
+  assert.throws(() =>
+    validateContentMetadata(
+      {
+        generatedFields: {
+          vi: {
+            origin: 'source',
+            reviewStatus: 'pending',
+            method: 'bad provenance',
+          },
+        },
+      },
+      'zh',
+      topics,
+    ),
   )
   assert.throws(() =>
     validateContentMetadata(

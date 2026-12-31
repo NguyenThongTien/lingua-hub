@@ -33,3 +33,10 @@ Index được lấy theo ngôn ngữ và chỉ fetch khi mở trang Tìm kiếm
 ## Tài liệu bảo trì
 
 Quy trình cập nhật catalog, rebuild index, kiểm tra dữ liệu, giữ ID và test giao diện nằm trong [MAINTENANCE.md](MAINTENANCE.md).
+
+## Smoke test trình duyệt bổ sung — 2026-12-31
+
+- Chrome headless: tìm “giấy” ra mục English `paper`, mở chi tiết thấy nghĩa Việt; tìm tiếng Trung `聪明`, mở chi tiết thấy “thông minh”.
+- Đánh dấu từ đã học và xác nhận số lần học được lưu, bài nghe mở đúng bài và thanh tiến trình có phạm vi theo transcript.
+- Giả lập callback của Speech Synthesis để kiểm tra chuyển trạng thái phát / tạm dừng / tiếp tục / dừng. Chrome headless không có giọng đọc khả dụng nên lượt này không xác nhận âm thanh phát ra thực tế; API báo lỗi phát giọng như thiết kế.
+- Khung 390 × 844 không bị tràn ngang; không phát hiện exception JavaScript.

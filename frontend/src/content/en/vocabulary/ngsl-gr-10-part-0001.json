@@ -584,7 +584,7 @@
           "id": "vi-railway-en-noun-lvPzVTk7",
           "partOfSpeech": "noun",
           "glosses": [
-            "Đường sắt, đường xe lửa, đường ray."
+            "Đường sắt, đường tàu hỏa, đường ray."
           ],
           "examples": []
         },
@@ -601,19 +601,19 @@
             },
             {
               "text": "railway car (carriage, coach)",
-              "translation": "toa xe lửa"
+              "translation": "toa tàu hỏa"
             },
             {
               "text": "railway engine",
-              "translation": "đầu máy xe lửa"
+              "translation": "đầu máy tàu hỏa"
             },
             {
               "text": "railway rug",
-              "translation": "chăn len để đắp chân (trên xe lửa)"
+              "translation": "chăn len để đắp chân (trên tàu hỏa)"
             },
             {
               "text": "railway station",
-              "translation": "nhà ga xe lửa"
+              "translation": "nhà ga tàu hỏa"
             },
             {
               "text": "at railway speed",
@@ -1165,7 +1165,8 @@
     "language": "en",
     "word": "shy",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3523,
     "frequencyRankKind": "source-order",
@@ -1458,7 +1459,8 @@
     "language": "en",
     "word": "keyboard",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3944,
     "frequencyRankKind": "source-order",
@@ -1614,7 +1616,8 @@
     "language": "en",
     "word": "vivid",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4577,
     "frequencyRankKind": "source-order",
@@ -1695,7 +1698,8 @@
     "language": "en",
     "word": "inevitable",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3139,
     "frequencyRankKind": "source-order",
@@ -1916,7 +1920,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "đã thành lập; được sáng lập"
+      ]
     }
   },
   {
@@ -1924,7 +1940,8 @@
     "language": "en",
     "word": "tutor",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4106,
     "frequencyRankKind": "source-order",
@@ -2027,7 +2044,8 @@
     "language": "en",
     "word": "trousers",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2955,
     "frequencyRankKind": "source-order",
@@ -2563,7 +2581,8 @@
     "language": "en",
     "word": "fever",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4122,
     "frequencyRankKind": "source-order",
@@ -2911,7 +2930,8 @@
     "language": "en",
     "word": "loyal",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3897,
     "frequencyRankKind": "source-order",
@@ -2964,7 +2984,8 @@
     "language": "en",
     "word": "unemployed",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3407,
     "frequencyRankKind": "source-order",
@@ -3768,7 +3789,8 @@
     "language": "en",
     "word": "bitter",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3206,
     "frequencyRankKind": "source-order",
@@ -4871,7 +4893,8 @@
     "language": "en",
     "word": "dolphin",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 5029,
     "frequencyRankKind": "source-order",
@@ -4934,7 +4957,8 @@
     "language": "en",
     "word": "rubbish",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3666,
     "frequencyRankKind": "source-order",
@@ -5202,7 +5226,8 @@
     "language": "en",
     "word": "chop",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3673,
     "frequencyRankKind": "source-order",
@@ -5733,7 +5758,8 @@
     "language": "en",
     "word": "toxic",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4350,
     "frequencyRankKind": "source-order",
@@ -6096,7 +6122,8 @@
     "language": "en",
     "word": "hungry",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3188,
     "frequencyRankKind": "source-order",
@@ -6307,7 +6334,8 @@
     "language": "en",
     "word": "medal",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3410,
     "frequencyRankKind": "source-order",
@@ -6946,7 +6974,8 @@
     "language": "en",
     "word": "fantasy",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3314,
     "frequencyRankKind": "source-order",
@@ -7445,7 +7474,8 @@
     "language": "en",
     "word": "publish",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 2861,
     "frequencyRankKind": "source-order",
@@ -7849,7 +7879,8 @@
     "language": "en",
     "word": "deteriorate",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4783,
     "frequencyRankKind": "source-order",
@@ -8727,7 +8758,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tháng Mười"
+      ]
     }
   },
   {
@@ -9905,7 +9948,8 @@
     "language": "en",
     "word": "recipe",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3418,
     "frequencyRankKind": "source-order",

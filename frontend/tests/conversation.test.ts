@@ -16,7 +16,8 @@ test('each legacy topic has a localized conversation for both roles', () => {
         item.level !== 'UNCLASSIFIED' &&
         !item.id.startsWith('zh-hsk30-2025-') &&
         !item.id.startsWith('zh-hsk2021-') &&
-        !item.id.startsWith('en-grammar-'),
+        !item.id.startsWith('en-grammar-') &&
+        !item.id.startsWith('en-ngsl-level-'),
     )) {
       const dialogs = getConversations(language, topic.id)
       assert.ok(dialogs.length > 0)

@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { getVocabulary } from '../src/features/vocabulary/catalog.ts'
+import { getTopics } from '../src/features/topics/catalog.ts'
 import { recordContentStudy } from '../src/core/progress/study.ts'
 
 test('HSK 2025 records retain level, reading, source and pending review', () => {
@@ -61,6 +62,40 @@ test('HSK advanced is kept as the combined 7–9 band, including missing reading
     ),
   )
   assert.ok(words.some((item) => item.word === '精彩纷呈' && !item.phonetic))
+})
+
+test('HSK records with new Vietnamese translations remain pending review', () => {
+  const translated = new Map(
+    getTopics('zh')
+      .flatMap((topic) => getVocabulary('zh', topic.id))
+      .filter((item) => item.metadata?.generatedFields?.vi)
+      .map((item) => [item.id, item]),
+  )
+  assert.equal(translated.size, 467)
+  assert.ok(
+    [...translated.values()].every(
+      (item) =>
+        item.meaning.vi &&
+        item.metadata?.generatedFields?.vi?.reviewStatus === 'pending',
+    ),
+  )
+})
+
+test('Hanoi Vietnamese corrections keep Chinese food and travel meanings natural', () => {
+  const potatoes = getVocabulary('zh', 'zh-hsk30-2025-5').find(
+    (item) => item.word === '土豆',
+  )
+  const peanuts = getVocabulary('zh', 'zh-hsk30-2025-6').find(
+    (item) => item.word === '花生',
+  )
+  const platform = getVocabulary('zh', 'zh-hsk30-2025-5').find(
+    (item) => item.word === '站台',
+  )
+  assert.ok(potatoes?.meaning.vi?.includes('khoai tây'))
+  assert.ok(peanuts?.meaning.vi?.includes('lạc'))
+  assert.ok(platform?.meaning.vi?.includes('tàu hỏa'))
+  assert.ok(!peanuts?.meaning.vi?.includes('đậu phộng'))
+  assert.ok(!platform?.meaning.vi?.includes('xe lửa'))
 })
 
 test('2021 standard has separate topic IDs and keeps all six source bands', () => {

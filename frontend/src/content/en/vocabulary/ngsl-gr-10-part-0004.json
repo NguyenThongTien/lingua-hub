@@ -1472,7 +1472,8 @@
     "language": "en",
     "word": "leisure",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 2922,
     "frequencyRankKind": "source-order",
@@ -1699,7 +1700,8 @@
     "language": "en",
     "word": "documentary",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3465,
     "frequencyRankKind": "source-order",
@@ -1842,7 +1844,8 @@
     "language": "en",
     "word": "rhythm",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3259,
     "frequencyRankKind": "source-order",
@@ -2036,7 +2039,9 @@
     "language": "en",
     "word": "decorate",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3180,
     "frequencyRankKind": "source-order",
@@ -3712,7 +3717,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "không; phi- (tiền tố phủ định)"
+      ]
     }
   },
   {
@@ -4004,7 +4021,8 @@
     "language": "en",
     "word": "passionate",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4557,
     "frequencyRankKind": "source-order",
@@ -4295,7 +4313,8 @@
     "language": "en",
     "word": "bow",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3231,
     "frequencyRankKind": "source-order",
@@ -4522,7 +4541,8 @@
     "language": "en",
     "word": "integration",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 2960,
     "frequencyRankKind": "source-order",
@@ -4736,7 +4756,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "nơi làm việc"
+      ]
     }
   },
   {
@@ -8352,7 +8384,8 @@
     "language": "en",
     "word": "receipt",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3860,
     "frequencyRankKind": "source-order",
@@ -8477,7 +8510,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "trụ sở"
+      ]
     }
   },
   {
@@ -8926,7 +8971,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "viết tay"
+      ]
     }
   },
   {
@@ -9081,7 +9138,8 @@
     "language": "en",
     "word": "nickname",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4916,
     "frequencyRankKind": "source-order",
@@ -9305,7 +9363,7 @@
             },
             {
               "text": "ambulance train",
-              "translation": "xe lửa cứu thương"
+              "translation": "tàu hỏa cứu thương"
             },
             {
               "text": "ambulance airplane",
@@ -9538,7 +9596,8 @@
     "language": "en",
     "word": "genre",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3710,
     "frequencyRankKind": "source-order",
@@ -10031,7 +10090,8 @@
     "language": "en",
     "word": "resume",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3052,
     "frequencyRankKind": "source-order",
@@ -10438,7 +10498,8 @@
     "language": "en",
     "word": "sunny",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3334,
     "frequencyRankKind": "source-order",

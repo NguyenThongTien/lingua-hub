@@ -17,6 +17,16 @@ export interface ContentMetadata {
   source?: ContentSource
   reviewStatus?: 'pending' | 'reviewed' | 'rejected'
   origin?: 'source' | 'generated'
+  generatedFields?: Partial<
+    Record<
+      'vi' | 'en' | 'zh',
+      {
+        origin: 'generated'
+        reviewStatus: 'pending' | 'reviewed'
+        method: string
+      }
+    >
+  >
   level?: ContentLevel
   levelAssignment?: {
     origin: 'generated'
@@ -73,6 +83,31 @@ export function validateContentMetadata(
     !['source', 'generated'].includes(metadata.origin as string)
   )
     throw new Error('Invalid content origin')
+  if (metadata.generatedFields !== undefined) {
+    if (
+      !metadata.generatedFields ||
+      typeof metadata.generatedFields !== 'object' ||
+      Array.isArray(metadata.generatedFields)
+    )
+      throw new Error('Invalid generated fields')
+    for (const [field, raw] of Object.entries(metadata.generatedFields)) {
+      if (
+        !['vi', 'en', 'zh'].includes(field) ||
+        !raw ||
+        typeof raw !== 'object' ||
+        Array.isArray(raw)
+      )
+        throw new Error('Invalid generated field')
+      const value = raw as Record<string, unknown>
+      if (
+        value.origin !== 'generated' ||
+        !['pending', 'reviewed'].includes(value.reviewStatus as string) ||
+        typeof value.method !== 'string' ||
+        !value.method.trim()
+      )
+        throw new Error('Invalid generated field')
+    }
+  }
   if (metadata.origin === 'generated' && metadata.reviewStatus === undefined)
     throw new Error('Generated content requires a review status')
   if (

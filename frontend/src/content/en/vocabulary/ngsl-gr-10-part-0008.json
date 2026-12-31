@@ -69,7 +69,8 @@
     "language": "en",
     "word": "entrepreneur",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3685,
     "frequencyRankKind": "source-order",
@@ -381,7 +382,8 @@
     "language": "en",
     "word": "tiger",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4807,
     "frequencyRankKind": "source-order",
@@ -505,7 +507,8 @@
     "language": "en",
     "word": "recycle",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3160,
     "frequencyRankKind": "source-order",
@@ -558,7 +561,8 @@
     "language": "en",
     "word": "lifestyle",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 2925,
     "frequencyRankKind": "source-order",
@@ -574,7 +578,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "lối sống"
+      ]
     }
   },
   {
@@ -598,7 +614,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tháng Mười Hai"
+      ]
     }
   },
   {
@@ -1205,7 +1233,8 @@
     "language": "en",
     "word": "subscription",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4952,
     "frequencyRankKind": "source-order",
@@ -1723,7 +1752,8 @@
     "language": "en",
     "word": "inherit",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3490,
     "frequencyRankKind": "source-order",
@@ -1836,7 +1866,8 @@
     "language": "en",
     "word": "adaptation",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4104,
     "frequencyRankKind": "source-order",
@@ -2654,7 +2685,8 @@
     "language": "en",
     "word": "laptop",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4697,
     "frequencyRankKind": "source-order",
@@ -3191,7 +3223,8 @@
     "language": "en",
     "word": "destination",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3070,
     "frequencyRankKind": "source-order",
@@ -3457,7 +3490,8 @@
     "language": "en",
     "word": "ingredient",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3252,
     "frequencyRankKind": "source-order",
@@ -3759,7 +3793,9 @@
     "language": "en",
     "word": "generous",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3158,
     "frequencyRankKind": "source-order",
@@ -4460,7 +4496,8 @@
     "language": "en",
     "word": "euro",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4666,
     "frequencyRankKind": "source-order",
@@ -5276,7 +5313,8 @@
     "language": "en",
     "word": "acquaintance",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4967,
     "frequencyRankKind": "source-order",
@@ -5456,7 +5494,8 @@
     "language": "en",
     "word": "elephant",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3677,
     "frequencyRankKind": "source-order",
@@ -5860,7 +5899,8 @@
     "language": "en",
     "word": "punish",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3371,
     "frequencyRankKind": "source-order",
@@ -6030,7 +6070,8 @@
     "language": "en",
     "word": "scary",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3975,
     "frequencyRankKind": "source-order",
@@ -7252,7 +7293,8 @@
     "language": "en",
     "word": "waiter",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4574,
     "frequencyRankKind": "source-order",
@@ -7511,7 +7553,8 @@
     "language": "en",
     "word": "actress",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3143,
     "frequencyRankKind": "source-order",
@@ -8112,7 +8155,8 @@
     "language": "en",
     "word": "timetable",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4124,
     "frequencyRankKind": "source-order",
@@ -8383,7 +8427,8 @@
     "language": "en",
     "word": "hospitality",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4882,
     "frequencyRankKind": "source-order",
@@ -8534,7 +8579,8 @@
     "language": "en",
     "word": "spoil",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3331,
     "frequencyRankKind": "source-order",
@@ -9478,7 +9524,8 @@
     "language": "en",
     "word": "prey",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4499,
     "frequencyRankKind": "source-order",
@@ -10321,7 +10368,8 @@
     "language": "en",
     "word": "mild",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3365,
     "frequencyRankKind": "source-order",
@@ -10864,7 +10912,7 @@
           "id": "vi-rack-en-noun-O0duc-OL",
           "partOfSpeech": "noun",
           "glosses": [
-            "Giá (để đồ đạc); giá để hành lý (trên xe lửa) ((cũng) luggage rack)."
+            "Giá (để đồ đạc); giá để hành lý (trên tàu hỏa) ((cũng) luggage rack)."
           ],
           "examples": []
         },

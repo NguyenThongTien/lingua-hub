@@ -13,7 +13,8 @@ test('every legacy topic provides localized chunks and sentence patterns linked 
         item.level !== 'UNCLASSIFIED' &&
         !item.id.startsWith('zh-hsk30-2025-') &&
         !item.id.startsWith('zh-hsk2021-') &&
-        !item.id.startsWith('en-grammar-'),
+        !item.id.startsWith('en-grammar-') &&
+        !item.id.startsWith('en-ngsl-level-'),
     )) {
       const phrases = getPhrases(language, topic.id)
       const words = getVocabulary(language, topic.id)

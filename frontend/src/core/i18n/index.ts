@@ -10,7 +10,10 @@ void i18n.use(initReactI18next).init({
         subtitle: 'Không gian học ngoại ngữ của bạn',
         dashboard: 'Trang chủ',
         topics: 'Chủ đề',
+        aggregate: 'Tổng hợp',
+        aggregateExpand: 'Bấm để xem các mục',
         search: 'Tìm kiếm',
+        searchSubmit: 'Tìm kiếm nội dung học',
         searchIntro:
           'Tìm từ vựng, cụm từ, mẫu câu, ngữ pháp, hội thoại và bài nghe trong ngôn ngữ đang học.',
         searchPlaceholder: 'Nhập từ hoặc cụm từ…',
@@ -20,11 +23,16 @@ void i18n.use(initReactI18next).init({
         searchError: 'Không thể tải chỉ mục tìm kiếm.',
         searchPrompt: 'Nhập ít nhất một từ để tìm trong nội dung học.',
         searchNoResults: 'Không tìm thấy nội dung phù hợp.',
-        searchResultCount: 'Hiển thị {{count}} kết quả (tối đa 100).',
+        searchResultCount: 'Đang hiển thị {{shown}} / {{total}} kết quả.',
+        searchProgressLoading: 'Đang tải tiến độ học…',
+        searchProgressUnavailable: 'Chưa tải được tiến độ học',
+        searchNotStarted: 'Chưa học',
+        searchCompleted: 'Đã hoàn thành',
+        searchMastered: 'Đã thành thạo',
+        searchStudyCount: 'Đã học {{count}} lần',
         searchTopic: 'Chủ đề',
         searchOpenItem: 'Mở mục học',
-        searchLimited:
-          'Đang hiển thị 100 kết quả đầu; hãy lọc thêm theo trình độ hoặc loại nội dung.',
+        searchShowMore: 'Hiện thêm kết quả',
         subjectUnclassified: 'Chưa phân loại chủ đề',
         thuoclReference:
           'Chủ đề tham khảo từ THUOCL và Mandarin Most Common Words; kết quả cần kiểm duyệt.',
@@ -76,6 +84,7 @@ void i18n.use(initReactI18next).init({
         backToPhraseList: '← Quay lại mẫu câu',
         backToGrammarList: '← Quay lại ngữ pháp',
         searchGrammar: 'Tìm ngữ pháp',
+        grammarDropdown: 'Danh sách {{count}} mục ngữ pháp',
         phraseWordBreakdown: 'Tách từ tham khảo',
         phraseWordBreakdownNote:
           'Từ và phiên âm do nguồn phân tách; nghĩa tiếng Anh là nghĩa từ điển. Nghĩa Việt được dịch tự động và có thể khác nghĩa trong câu.',
@@ -128,6 +137,10 @@ void i18n.use(initReactI18next).init({
         nextPage: 'Trang sau',
         pageOf: 'Trang {{current}} / {{total}}',
         meaningUnavailable: 'Chưa có nghĩa cho ngôn ngữ giao diện này.',
+        vocabularyTranslationMissing:
+          'Chưa có bản dịch nghĩa cho ngôn ngữ giao diện đã chọn.',
+        vocabularySourceMeaningMissing:
+          'Dữ liệu nguồn chưa cung cấp nghĩa cho từ này.',
         simplifiedChinese: 'Giản thể',
         traditionalChinese: 'Phồn thể',
         contentLoadError:
@@ -341,7 +354,10 @@ void i18n.use(initReactI18next).init({
         subtitle: 'Your language learning space',
         dashboard: 'Dashboard',
         topics: 'Topics',
+        aggregate: 'Collections',
+        aggregateExpand: 'Click to view items',
         search: 'Search',
+        searchSubmit: 'Search learning content',
         searchIntro:
           'Search vocabulary, phrases, sentence patterns, grammar, conversations, and listening in your selected learning language.',
         searchPlaceholder: 'Enter a word or phrase…',
@@ -351,11 +367,16 @@ void i18n.use(initReactI18next).init({
         searchError: 'Could not load the search index.',
         searchPrompt: 'Enter at least one word to search learning content.',
         searchNoResults: 'No matching content found.',
-        searchResultCount: 'Showing {{count}} results (up to 100).',
+        searchResultCount: 'Showing {{shown}} of {{total}} results.',
+        searchProgressLoading: 'Loading learning progress…',
+        searchProgressUnavailable: 'Learning progress is unavailable',
+        searchNotStarted: 'Not started',
+        searchCompleted: 'Completed',
+        searchMastered: 'Mastered',
+        searchStudyCount: 'Studied {{count}} times',
         searchTopic: 'Topic',
         searchOpenItem: 'Open learning item',
-        searchLimited:
-          'Showing the first 100 results; narrow the search by level or content type.',
+        searchShowMore: 'Show more results',
         subjectUnclassified: 'Topic unclassified',
         thuoclReference:
           'Reference topics use THUOCL and Mandarin Most Common Words; results need review.',
@@ -410,6 +431,7 @@ void i18n.use(initReactI18next).init({
         backToPhraseList: '← Back to sentences',
         backToGrammarList: '← Back to grammar',
         searchGrammar: 'Search grammar',
+        grammarDropdown: 'Browse {{count}} grammar items',
         phraseWordBreakdown: 'Word breakdown',
         phraseWordBreakdownNote:
           'Segmentation and readings come from the source; English dictionary glosses may differ from the sentence meaning. Vietnamese glosses are machine translated.',
@@ -463,6 +485,10 @@ void i18n.use(initReactI18next).init({
         pageOf: 'Page {{current}} / {{total}}',
         meaningUnavailable:
           'No meaning is available in this interface language.',
+        vocabularyTranslationMissing:
+          'No meaning translation is available in the selected interface language.',
+        vocabularySourceMeaningMissing:
+          'The source data does not provide a definition for this word.',
         simplifiedChinese: 'Simplified',
         traditionalChinese: 'Traditional',
         contentLoadError:
@@ -680,6 +706,7 @@ void i18n.use(initReactI18next).init({
         dashboard: '首页',
         topics: '主题',
         search: '搜索',
+        searchSubmit: '搜索学习内容',
         searchIntro: '在当前学习语言中搜索词汇、短语、句型、语法、对话和听力。',
         searchPlaceholder: '输入单词或短语…',
         filterContentType: '内容类型',
@@ -688,10 +715,16 @@ void i18n.use(initReactI18next).init({
         searchError: '无法加载搜索索引。',
         searchPrompt: '输入至少一个词来搜索学习内容。',
         searchNoResults: '没有找到匹配内容。',
-        searchResultCount: '显示 {{count}} 条结果（最多 100 条）。',
+        searchResultCount: '显示 {{shown}} / {{total}} 条结果。',
+        searchProgressLoading: '正在加载学习进度…',
+        searchProgressUnavailable: '暂时无法加载学习进度',
+        searchNotStarted: '尚未学习',
+        searchCompleted: '已完成',
+        searchMastered: '已掌握',
+        searchStudyCount: '已学习 {{count}} 次',
         searchTopic: '主题',
         searchOpenItem: '打开学习内容',
-        searchLimited: '仅显示前 100 条结果；请按等级或内容类型缩小范围。',
+        searchShowMore: '显示更多结果',
         subjectUnclassified: '主题未分类',
         thuoclReference:
           '参考主题来自 THUOCL 和 Mandarin Most Common Words，结果待审核。',
@@ -742,6 +775,7 @@ void i18n.use(initReactI18next).init({
         backToPhraseList: '← 返回句子列表',
         backToGrammarList: '← 返回语法列表',
         searchGrammar: '搜索语法',
+        grammarDropdown: '{{count}} 条语法内容',
         phraseWordBreakdown: '参考分词',
         phraseWordBreakdownNote:
           '分词和拼音来自原始数据；英语词典释义可能与句中含义不同。越南语释义由机器翻译。',
@@ -756,6 +790,8 @@ void i18n.use(initReactI18next).init({
         pathDataError: '无法加载学习路径。',
         contentLoading: '正在加载学习内容…',
         unclassifiedLevel: '级别未分类',
+        aggregate: '汇总',
+        aggregateExpand: '点击查看内容',
         englishDefinition: '英语释义',
         contentPendingReview: '内容待审核',
         contentSource: '来源',
@@ -789,6 +825,8 @@ void i18n.use(initReactI18next).init({
         nextPage: '下一页',
         pageOf: '第 {{current}} / {{total}} 页',
         meaningUnavailable: '暂无当前界面语言的释义。',
+        vocabularyTranslationMissing: '所选界面语言暂无释义译文。',
+        vocabularySourceMeaningMissing: '来源数据未提供此词的释义。',
         simplifiedChinese: '简体',
         traditionalChinese: '繁體',
         contentLoadError: '无法加载学习内容，请重新打开页面。',

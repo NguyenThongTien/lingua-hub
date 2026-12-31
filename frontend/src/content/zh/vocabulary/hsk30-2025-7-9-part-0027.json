@@ -3330,12 +3330,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "trailing or climbing stem; vine",
         "Taiwan pr. [teng2man4]"
+      ],
+      "vi": [
+        "dây leo; thân cây bò hoặc leo",
+        "cách phát âm tại Đài Loan: téngmàn"
       ]
     }
   },

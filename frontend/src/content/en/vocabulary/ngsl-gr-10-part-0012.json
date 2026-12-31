@@ -49,7 +49,8 @@
     "language": "en",
     "word": "fry",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3744,
     "frequencyRankKind": "source-order",
@@ -773,7 +774,8 @@
     "language": "en",
     "word": "suitcase",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4231,
     "frequencyRankKind": "source-order",
@@ -1969,7 +1971,8 @@
     "language": "en",
     "word": "pill",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3838,
     "frequencyRankKind": "source-order",
@@ -2410,7 +2413,8 @@
     "language": "en",
     "word": "boyfriend",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3068,
     "frequencyRankKind": "source-order",
@@ -2457,7 +2461,8 @@
     "language": "en",
     "word": "rabbit",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3145,
     "frequencyRankKind": "source-order",
@@ -2545,7 +2550,8 @@
     "language": "en",
     "word": "garage",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3211,
     "frequencyRankKind": "source-order",
@@ -3058,7 +3064,8 @@
     "language": "en",
     "word": "amateur",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4067,
     "frequencyRankKind": "source-order",
@@ -3720,7 +3727,8 @@
     "language": "en",
     "word": "productive",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3111,
     "frequencyRankKind": "source-order",
@@ -4251,7 +4259,8 @@
     "language": "en",
     "word": "faithful",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4573,
     "frequencyRankKind": "source-order",
@@ -4650,7 +4659,8 @@
     "language": "en",
     "word": "supermarket",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2937,
     "frequencyRankKind": "source-order",
@@ -6068,7 +6078,8 @@
     "language": "en",
     "word": "flu",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4465,
     "frequencyRankKind": "source-order",
@@ -6242,7 +6253,8 @@
     "language": "en",
     "word": "pet",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2995,
     "frequencyRankKind": "source-order",
@@ -6340,7 +6352,8 @@
     "language": "en",
     "word": "delicious",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3511,
     "frequencyRankKind": "source-order",
@@ -6744,7 +6757,8 @@
     "language": "en",
     "word": "residential",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3089,
     "frequencyRankKind": "source-order",
@@ -6831,7 +6845,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "làm kinh hãi; khiến sửng sốt"
+      ]
     }
   },
   {
@@ -6981,7 +7007,8 @@
     "language": "en",
     "word": "prescription",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3751,
     "frequencyRankKind": "source-order",
@@ -7186,7 +7213,8 @@
     "language": "en",
     "word": "jeans",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2910,
     "frequencyRankKind": "source-order",
@@ -7328,7 +7356,8 @@
     "language": "en",
     "word": "recession",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 2977,
     "frequencyRankKind": "source-order",
@@ -7405,7 +7434,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "thiếu niên"
+      ]
     }
   },
   {
@@ -7429,7 +7470,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "trên toàn thế giới"
+      ]
     }
   },
   {
@@ -7574,7 +7627,9 @@
     "language": "en",
     "word": "sustainable",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4211,
     "frequencyRankKind": "source-order",
@@ -8589,7 +8644,8 @@
     "language": "en",
     "word": "disrupt",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4512,
     "frequencyRankKind": "source-order",
@@ -9533,7 +9589,8 @@
     "language": "en",
     "word": "cinema",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2874,
     "frequencyRankKind": "source-order",
@@ -9775,7 +9832,9 @@
     "language": "en",
     "word": "reception",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 2911,
     "frequencyRankKind": "source-order",
@@ -10975,7 +11034,8 @@
     "language": "en",
     "word": "soccer",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3242,
     "frequencyRankKind": "source-order",
@@ -11161,7 +11221,8 @@
     "language": "en",
     "word": "roast",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4859,
     "frequencyRankKind": "source-order",
@@ -11433,7 +11494,8 @@
     "language": "en",
     "word": "bark",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4202,
     "frequencyRankKind": "source-order",

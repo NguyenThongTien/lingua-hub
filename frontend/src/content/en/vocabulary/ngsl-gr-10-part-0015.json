@@ -684,7 +684,8 @@
     "language": "en",
     "word": "cute",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4005,
     "frequencyRankKind": "source-order",
@@ -1959,7 +1960,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "ông hoặc bà"
+      ]
     }
   },
   {
@@ -2022,7 +2035,8 @@
     "language": "en",
     "word": "knit",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3847,
     "frequencyRankKind": "source-order",
@@ -2118,7 +2132,7 @@
           "id": "vi-junction-en-noun-K3dOSxtd",
           "partOfSpeech": "noun",
           "glosses": [
-            "Ga đầu mối (nơi các đường xe lửa gặp nhau)."
+            "Ga đầu mối (nơi các đường tàu hỏa gặp nhau)."
           ],
           "examples": []
         }
@@ -2339,7 +2353,8 @@
     "language": "en",
     "word": "classroom",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2872,
     "frequencyRankKind": "source-order",
@@ -2527,7 +2542,8 @@
     "language": "en",
     "word": "snack",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3913,
     "frequencyRankKind": "source-order",
@@ -2588,7 +2604,8 @@
     "language": "en",
     "word": "feather",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4532,
     "frequencyRankKind": "source-order",
@@ -4145,7 +4162,8 @@
     "language": "en",
     "word": "tag",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3493,
     "frequencyRankKind": "source-order",
@@ -4834,7 +4852,8 @@
     "language": "en",
     "word": "accent",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3029,
     "frequencyRankKind": "source-order",
@@ -5372,7 +5391,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "thuộc về quy định; có chức năng quản lý"
+      ]
     }
   },
   {
@@ -5502,7 +5533,8 @@
     "language": "en",
     "word": "vet",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4554,
     "frequencyRankKind": "source-order",
@@ -6364,7 +6396,8 @@
     "language": "en",
     "word": "franchise",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4553,
     "frequencyRankKind": "source-order",
@@ -6788,7 +6821,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tạm thời"
+      ]
     }
   },
   {
@@ -7552,7 +7597,8 @@
     "language": "en",
     "word": "balloon",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3622,
     "frequencyRankKind": "source-order",
@@ -7656,7 +7702,8 @@
     "language": "en",
     "word": "polite",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3958,
     "frequencyRankKind": "source-order",
@@ -8161,7 +8208,8 @@
     "language": "en",
     "word": "thousand",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 46,
     "frequencyRankKind": "source-order",
@@ -8902,7 +8950,8 @@
     "language": "en",
     "word": "pencil",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2945,
     "frequencyRankKind": "source-order",
@@ -9882,7 +9931,8 @@
     "language": "en",
     "word": "elder",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3566,
     "frequencyRankKind": "source-order",
@@ -10919,7 +10969,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "thuộc về hành vi"
+      ]
     }
   },
   {
@@ -11067,7 +11129,8 @@
     "language": "en",
     "word": "elegant",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3397,
     "frequencyRankKind": "source-order",

@@ -1,4 +1,9 @@
 import { visibleTopics } from '../src/features/topics/visibility.ts'
+import { topicsWithContentType } from '../src/features/topics/visibility.ts'
+import {
+  getContentIndex,
+  loadContentIndex,
+} from '../src/core/content/index.ts'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import {
@@ -29,6 +34,19 @@ test('level filters respect the selected language and empty results', () => {
   assert.ok(getTopics('zh', 'HSK1').length > 0)
   assert.deepEqual(getTopics('en', 'HSK1'), [])
   assert.ok(getTopics('zh', 'HSK6').every((topic) => topic.level === 'HSK6'))
+})
+
+test('feature catalogs only show topics that contain that feature', async () => {
+  await loadContentIndex('en')
+  const topics = getTopics('en')
+  const index = getContentIndex('en')
+  const vocabularyTopics = topicsWithContentType(topics, index, 'VOCABULARY')
+  const grammarTopics = topicsWithContentType(topics, index, 'GRAMMAR')
+
+  assert.ok(vocabularyTopics.some((topic) => topic.id === 'en-ngsl-level-a1'))
+  assert.ok(vocabularyTopics.some((topic) => topic.id === 'en-ngsl-common'))
+  assert.ok(!grammarTopics.some((topic) => topic.id.startsWith('en-ngsl-')))
+  assert.ok(grammarTopics.some((topic) => topic.id === 'en-grammar-a1'))
 })
 
 test('invalid catalogs and duplicate identifiers are rejected', () => {

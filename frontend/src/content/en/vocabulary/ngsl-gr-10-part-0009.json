@@ -109,7 +109,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "theo truyền thống"
+      ]
     }
   },
   {
@@ -933,7 +945,9 @@
     "language": "en",
     "word": "download",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4487,
     "frequencyRankKind": "source-order",
@@ -1266,7 +1280,8 @@
     "language": "en",
     "word": "surveillance",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4747,
     "frequencyRankKind": "source-order",
@@ -2112,7 +2127,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "tháng Chín"
+      ]
     }
   },
   {
@@ -2652,7 +2679,8 @@
     "language": "en",
     "word": "insect",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3562,
     "frequencyRankKind": "source-order",
@@ -2707,7 +2735,8 @@
     "language": "en",
     "word": "exclusive",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3229,
     "frequencyRankKind": "source-order",
@@ -4642,7 +4671,8 @@
     "language": "en",
     "word": "indigenous",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4833,
     "frequencyRankKind": "source-order",
@@ -5802,7 +5832,8 @@
     "language": "en",
     "word": "upstairs",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3107,
     "frequencyRankKind": "source-order",
@@ -6007,7 +6038,8 @@
     "language": "en",
     "word": "lamp",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3253,
     "frequencyRankKind": "source-order",
@@ -6179,7 +6211,9 @@
     "language": "en",
     "word": "lonely",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3472,
     "frequencyRankKind": "source-order",
@@ -6647,7 +6681,7 @@
           "id": "vi-railroad-en-noun-N-Gy7JOW",
           "partOfSpeech": "noun",
           "glosses": [
-            "Đường sắt, đường xe lửa."
+            "Đường sắt, đường tàu hỏa."
           ],
           "examples": []
         },
@@ -6655,7 +6689,7 @@
           "id": "vi-railroad-en-verb-L7amm~Vp",
           "partOfSpeech": "verb",
           "glosses": [
-            "Gửi (hàng hoá) bằng xe lửa; chuyên chở (hàng hoá) bằng xe lửa."
+            "Gửi (hàng hoá) bằng tàu hỏa; chuyên chở (hàng hoá) bằng tàu hỏa."
           ],
           "examples": []
         },
@@ -6687,7 +6721,7 @@
           "id": "vi-railroad-en-verb-BWg5M-O7",
           "partOfSpeech": "verb",
           "glosses": [
-            "Đi du lịch bằng xe lửa."
+            "Đi du lịch bằng tàu hỏa."
           ],
           "examples": []
         },
@@ -7390,7 +7424,8 @@
     "language": "en",
     "word": "spectator",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4832,
     "frequencyRankKind": "source-order",
@@ -7490,7 +7525,8 @@
     "language": "en",
     "word": "dentist",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4579,
     "frequencyRankKind": "source-order",
@@ -7905,7 +7941,8 @@
     "language": "en",
     "word": "deadline",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3342,
     "frequencyRankKind": "source-order",
@@ -8538,7 +8575,7 @@
           "id": "vi-corridor-en-noun-0Ep~2bFD",
           "partOfSpeech": "noun",
           "glosses": [
-            "Hành lang (nhà, toa xe lửa)."
+            "Hành lang (nhà, toa tàu hỏa)."
           ],
           "examples": []
         },
@@ -8598,7 +8635,7 @@
           "examples": [
             {
               "text": "the train will depart at 6",
-              "translation": "xe lửa sẽ khởi hành lúc 6 giờ"
+              "translation": "tàu hỏa sẽ khởi hành lúc 6 giờ"
             }
           ]
         },
@@ -9060,7 +9097,8 @@
     "language": "en",
     "word": "hurricane",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4667,
     "frequencyRankKind": "source-order",
@@ -9387,7 +9425,8 @@
     "language": "en",
     "word": "custody",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4490,
     "frequencyRankKind": "source-order",
@@ -10272,7 +10311,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "sự phối hợp; sự điều phối"
+      ]
     }
   },
   {
@@ -11413,7 +11464,8 @@
     "language": "en",
     "word": "notebook",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3452,
     "frequencyRankKind": "source-order",
@@ -11521,7 +11573,19 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "công dụng; tiện ích"
+      ]
     }
   },
   {

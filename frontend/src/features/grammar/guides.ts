@@ -40,7 +40,7 @@ const en: Guide[] = [
     /introducing a name/i,
     /\bmy name is\b/i,
     'My name is + tên',
-    'My cho biết tên của ai. Chủ ngữ là cả cụm my name nên động từ là is. Khi lấy I làm chủ ngữ, dùng am.',
+    'My là tính từ sở hữu, cho biết tên thuộc về ai. Chủ ngữ là cả cụm my name nên dùng is. Nếu dùng I làm chủ ngữ, dùng am.',
     'My name is Lan. = I’m Lan. → Tôi tên Lan.',
     'Vì sao không nói My name am Lan?',
     'Am chỉ đi với chủ ngữ I. My name là cụm danh từ số ít.',

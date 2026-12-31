@@ -1,6 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import type { LearningLanguage } from '../../core/database/database'
+import type {
+  ContentType,
+  LearningLanguage,
+  LearningProgress,
+} from '../../core/database/database'
 import type { Settings } from '../../core/storage/settings'
 import { getLevels, getTopics, type Topic } from '../topics/catalog'
 import type { ContentSection } from '../topics/sections'
@@ -20,6 +24,14 @@ const resultTypes: ContentSection[] = [
   'conversations',
   'listening',
 ]
+const contentTypes: Partial<Record<ContentSection, ContentType>> = {
+  vocabulary: 'VOCABULARY',
+  chunks: 'CHUNK',
+  sentencePatterns: 'SENTENCE_PATTERN',
+  grammar: 'GRAMMAR',
+  conversations: 'CONVERSATION',
+  listening: 'LISTENING',
+}
 
 async function loadIndex(language: LearningLanguage): Promise<SearchIndex> {
   const response = await fetch(
@@ -38,9 +50,15 @@ async function loadIndex(language: LearningLanguage): Promise<SearchIndex> {
 
 export function SearchLibrary({
   settings,
+  query,
+  progress,
+  progressError,
   onOpen,
 }: {
   settings: Settings
+  query: string
+  progress: LearningProgress[] | null
+  progressError: boolean
   onOpen: (section: ContentSection, topicId: string, itemId: string) => void
 }) {
   const { t } = useTranslation()
@@ -48,10 +66,12 @@ export function SearchLibrary({
   const [index, setIndex] = useState<SearchIndex | null>(null)
   const [loading, setLoading] = useState(true)
   const [failed, setFailed] = useState(false)
-  const [query, setQuery] = useState('')
   const [level, setLevel] = useState('')
   const [type, setType] = useState<ContentSection | ''>('')
+  const [pagination, setPagination] = useState({ key: '', limit: 100 })
   const interfaceLanguage = settings.interfaceLanguage
+  const paginationKey = JSON.stringify([query, level, type])
+  const resultLimit = pagination.key === paginationKey ? pagination.limit : 100
 
   useEffect(() => {
     let active = true
@@ -75,6 +95,16 @@ export function SearchLibrary({
     () => new Map(topics.map((topic) => [topic.id, topic])),
     [topics],
   )
+  const progressById = useMemo(
+    () =>
+      new Map(
+        (progress ?? []).map((item) => [
+          JSON.stringify([item.contentType, item.contentId]),
+          item,
+        ]),
+      ),
+    [progress],
+  )
   const result = useMemo(
     () =>
       searchItems(index?.entries ?? [], {
@@ -82,8 +112,9 @@ export function SearchLibrary({
         level,
         type,
         interfaceLanguage,
+        limit: resultLimit,
       }),
-    [index, interfaceLanguage, level, query, type],
+    [index, interfaceLanguage, level, query, resultLimit, type],
   )
   const { results: matches, total, hasMore } = result
   const hasQuery = query.normalize('NFKC').trim().length > 0
@@ -97,21 +128,13 @@ export function SearchLibrary({
         </div>
       </header>
       <div className="search-controls">
-        <label className="search-query">
-          {t('search')}
-          <input
-            type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder={t('searchPlaceholder')}
-            autoComplete="off"
-          />
-        </label>
         <label>
           {t('filterLevel')}
           <select
             value={level}
-            onChange={(event) => setLevel(event.target.value)}
+            onChange={(event) => {
+              setLevel(event.target.value)
+            }}
           >
             <option value="">{t('allLevels')}</option>
             {getLevels(language).map((item) => (
@@ -125,9 +148,9 @@ export function SearchLibrary({
           {t('filterContentType')}
           <select
             value={type}
-            onChange={(event) =>
+            onChange={(event) => {
               setType(event.target.value as ContentSection | '')
-            }
+            }}
           >
             <option value="">{t('allContentTypes')}</option>
             {resultTypes.map((item) => (
@@ -150,7 +173,7 @@ export function SearchLibrary({
       {!loading && !failed && hasQuery && (
         <>
           <p className="footnote" aria-live="polite">
-            {t('searchResultCount', { count: Math.min(total, matches.length) })}
+            {t('searchResultCount', { shown: matches.length, total })}
           </p>
           {matches.length === 0 ? (
             <p className="notice">{t('searchNoResults')}</p>
@@ -158,6 +181,21 @@ export function SearchLibrary({
             <div className="search-results">
               {matches.map((item) => {
                 const topic: Topic | undefined = topicById.get(item.topicId)
+                const contentType = contentTypes[item.type]
+                const itemProgress = contentType
+                  ? progressById.get(JSON.stringify([contentType, item.id]))
+                  : undefined
+                const statusLabel = progressError
+                  ? t('searchProgressUnavailable')
+                  : progress === null
+                    ? t('searchProgressLoading')
+                    : itemProgress?.status === 'LEARNING'
+                      ? t('inProgress')
+                      : itemProgress?.status === 'COMPLETED'
+                        ? t('searchCompleted')
+                        : itemProgress?.status === 'MASTERED'
+                          ? t('searchMastered')
+                          : t('searchNotStarted')
                 const summary =
                   item.summary[interfaceLanguage] ||
                   item.summary[language] ||
@@ -170,9 +208,25 @@ export function SearchLibrary({
                     key={`${item.type}:${item.id}`}
                   >
                     <div className="search-result-heading">
-                      <span className="topic-level">{item.level}</span>
+                      <span className="topic-level">
+                        {item.level === 'UNCLASSIFIED'
+                          ? t('unclassifiedLevel')
+                          : item.level}
+                      </span>
                       <span>{t(item.type)}</span>
                     </div>
+                    <p className="search-progress">
+                      <span className="search-progress-status">
+                        {statusLabel}
+                      </span>
+                      {itemProgress && (
+                        <small>
+                          {t('searchStudyCount', {
+                            count: itemProgress.studyCount,
+                          })}
+                        </small>
+                      )}
+                    </p>
                     <h2>{item.title[interfaceLanguage] || item.title.vi}</h2>
                     {summary && <p>{summary.slice(0, 240)}</p>}
                     {topic && (
@@ -192,7 +246,17 @@ export function SearchLibrary({
               })}
             </div>
           )}
-          {hasMore && <p className="footnote">{t('searchLimited')}</p>}
+          {hasMore && (
+            <button
+              type="button"
+              className="topic-open search-load-more"
+              onClick={() =>
+                setPagination({ key: paginationKey, limit: resultLimit + 100 })
+              }
+            >
+              {t('searchShowMore')}
+            </button>
+          )}
         </>
       )}
     </section>

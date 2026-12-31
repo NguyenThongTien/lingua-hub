@@ -234,12 +234,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "không có đủ thời gian (làm gì đó)",
-        "quá trễ (để làm gì đó)"
+        "không có đủ thời gian (để làm gì đó)",
+        "quá muộn (để làm gì đó)"
       ],
       "en": [
         "there's not enough time (to do sth); it's too late"
@@ -429,7 +436,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "vợ (cách gọi thân mật)"
+      ]
     }
   },
   {

@@ -125,9 +125,9 @@
       "zh": "常用英语词汇（NGSL）"
     },
     "description": {
-      "vi": "Từ thông dụng với giải thích tiếng Anh; trình độ và bản dịch tiếng Việt chưa được xác định.",
-      "en": "Common words with English definitions; level and Vietnamese translations are not classified.",
-      "zh": "常用词及英语释义；级别和越南语翻译尚未确定。"
+      "vi": "Từ tiếng Anh thông dụng thuộc nhiều cấp độ; có thể lọc theo trình độ ngay trong danh sách từ.",
+      "en": "Common English words across multiple levels; filter by level within the vocabulary list.",
+      "zh": "涵盖多个级别的常用英语词汇；可在词汇列表中按级别筛选。"
     },
     "goals": {
       "vi": [
@@ -154,9 +154,9 @@
       "zh": "扩展词汇（NGSL-GR）"
     },
     "description": {
-      "vi": "Từ vựng mở rộng cho đọc hiểu; trình độ CEFR chưa được xác định.",
-      "en": "Extended vocabulary for reading; CEFR levels are not assigned.",
-      "zh": "阅读扩展词汇；尚未分配 CEFR 等级。"
+      "vi": "Từ vựng mở rộng cho đọc hiểu; xem các cấp tham khảo trong bộ lọc của danh sách từ.",
+      "en": "Extended vocabulary for reading; see reference levels in the vocabulary filters.",
+      "zh": "阅读扩展词汇；可在词汇列表筛选器中查看参考级别。"
     },
     "goals": {
       "vi": [
@@ -344,6 +344,136 @@
       "zh": [
         "识别常见语法错误",
         "参考订正和解释"
+      ]
+    }
+  },
+  {
+    "id": "en-ngsl-level-a1",
+    "language": "en",
+    "level": "A1",
+    "title": {
+      "vi": "Từ vựng tiếng Anh A1",
+      "en": "English vocabulary A1",
+      "zh": "A1 级英语词汇"
+    },
+    "description": {
+      "vi": "Gồm từ NGSL được xếp ở mức CEFR-style A1 và từ NGSL-GR có cấp tham khảo A1. Các phân loại đang chờ hiệu đính.",
+      "en": "Includes NGSL words grouped at CEFR-style A1 and NGSL-GR words with A1 reference classifications. Assignments await editorial review.",
+      "zh": "收录按 CEFR 风格分为 A1 的 NGSL 词汇，以及参考级别为 A1 的 NGSL-GR 词汇；分级仍待编辑审核。"
+    },
+    "goals": {
+      "vi": [
+        "Học và ôn các từ tiếng Anh mức A1 từ NGSL và NGSL-GR"
+      ],
+      "en": [
+        "Study and review A1 English vocabulary from NGSL and NGSL-GR"
+      ],
+      "zh": [
+        "学习和复习 NGSL 与 NGSL-GR 中 A1 级英语词汇"
+      ]
+    }
+  },
+  {
+    "id": "en-ngsl-level-a2",
+    "language": "en",
+    "level": "A2",
+    "title": {
+      "vi": "Từ vựng tiếng Anh A2",
+      "en": "English vocabulary A2",
+      "zh": "A2 级英语词汇"
+    },
+    "description": {
+      "vi": "Gồm từ NGSL được xếp ở mức CEFR-style A2 và từ NGSL-GR có cấp tham khảo A2. Các phân loại đang chờ hiệu đính.",
+      "en": "Includes NGSL words grouped at CEFR-style A2 and NGSL-GR words with A2 reference classifications. Assignments await editorial review.",
+      "zh": "收录按 CEFR 风格分为 A2 的 NGSL 词汇，以及参考级别为 A2 的 NGSL-GR 词汇；分级仍待编辑审核。"
+    },
+    "goals": {
+      "vi": [
+        "Học và ôn các từ tiếng Anh mức A2 từ NGSL và NGSL-GR"
+      ],
+      "en": [
+        "Study and review A2 English vocabulary from NGSL and NGSL-GR"
+      ],
+      "zh": [
+        "学习和复习 NGSL 与 NGSL-GR 中 A2 级英语词汇"
+      ]
+    }
+  },
+  {
+    "id": "en-ngsl-level-b1",
+    "language": "en",
+    "level": "B1",
+    "title": {
+      "vi": "Từ vựng tiếng Anh B1",
+      "en": "English vocabulary B1",
+      "zh": "B1 级英语词汇"
+    },
+    "description": {
+      "vi": "Gồm từ NGSL được xếp ở mức CEFR-style B1 và từ NGSL-GR có cấp tham khảo B1. Các phân loại đang chờ hiệu đính.",
+      "en": "Includes NGSL words grouped at CEFR-style B1 and NGSL-GR words with B1 reference classifications. Assignments await editorial review.",
+      "zh": "收录按 CEFR 风格分为 B1 的 NGSL 词汇，以及参考级别为 B1 的 NGSL-GR 词汇；分级仍待编辑审核。"
+    },
+    "goals": {
+      "vi": [
+        "Học và ôn các từ tiếng Anh mức B1 từ NGSL và NGSL-GR"
+      ],
+      "en": [
+        "Study and review B1 English vocabulary from NGSL and NGSL-GR"
+      ],
+      "zh": [
+        "学习和复习 NGSL 与 NGSL-GR 中 B1 级英语词汇"
+      ]
+    }
+  },
+  {
+    "id": "en-ngsl-level-b2",
+    "language": "en",
+    "level": "B2",
+    "title": {
+      "vi": "Từ vựng tiếng Anh B2",
+      "en": "English vocabulary B2",
+      "zh": "B2 级英语词汇"
+    },
+    "description": {
+      "vi": "Gồm từ NGSL được xếp ở mức CEFR-style B2 và từ NGSL-GR có cấp tham khảo B2. Các phân loại đang chờ hiệu đính.",
+      "en": "Includes NGSL words grouped at CEFR-style B2 and NGSL-GR words with B2 reference classifications. Assignments await editorial review.",
+      "zh": "收录按 CEFR 风格分为 B2 的 NGSL 词汇，以及参考级别为 B2 的 NGSL-GR 词汇；分级仍待编辑审核。"
+    },
+    "goals": {
+      "vi": [
+        "Học và ôn các từ tiếng Anh mức B2 từ NGSL và NGSL-GR"
+      ],
+      "en": [
+        "Study and review B2 English vocabulary from NGSL and NGSL-GR"
+      ],
+      "zh": [
+        "学习和复习 NGSL 与 NGSL-GR 中 B2 级英语词汇"
+      ]
+    }
+  },
+  {
+    "id": "en-ngsl-level-c1",
+    "language": "en",
+    "level": "C1",
+    "title": {
+      "vi": "Từ vựng tiếng Anh C1",
+      "en": "English vocabulary C1",
+      "zh": "C1 级英语词汇"
+    },
+    "description": {
+      "vi": "Gồm từ NGSL được xếp ở mức CEFR-style C1 và từ NGSL-GR có cấp tham khảo C1. Các phân loại đang chờ hiệu đính.",
+      "en": "Includes NGSL words grouped at CEFR-style C1 and NGSL-GR words with C1 reference classifications. Assignments await editorial review.",
+      "zh": "收录按 CEFR 风格分为 C1 的 NGSL 词汇，以及参考级别为 C1 的 NGSL-GR 词汇；分级仍待编辑审核。"
+    },
+    "goals": {
+      "vi": [
+        "Học và ôn các từ tiếng Anh mức C1 từ NGSL và NGSL-GR"
+      ],
+      "en": [
+        "Study and review C1 English vocabulary from NGSL and NGSL-GR"
+      ],
+      "zh": [
+        "学习和复习 NGSL 与 NGSL-GR 中 C1 级英语词汇"
       ]
     }
   }

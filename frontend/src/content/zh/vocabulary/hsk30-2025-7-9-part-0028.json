@@ -2871,12 +2871,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "(coll.) to complain humorously; to gripe about (sth) in a teasing way",
         "also pr. [tu4cao2]"
+      ],
+      "vi": [
+        "cà khịa; phàn nàn theo cách hài hước, trêu chọc",
+        "cũng có cách đọc: tùcáo"
       ]
     }
   },
@@ -4368,7 +4379,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "thỏa đáng; ổn thỏa; thích hợp"
+      ]
     }
   },
   {
@@ -4705,7 +4728,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "mỉa mai; chế giễu; châm chọc"
+      ]
     }
   },
   {
@@ -5597,7 +5632,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "đồ vật; thứ; trò chơi (cách nói khẩu ngữ)"
+      ]
     }
   },
   {

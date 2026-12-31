@@ -2101,7 +2101,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "chi phí; khoản phí"
+      ]
     }
   },
   {
@@ -3053,12 +3065,18 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "vội vàng",
-        "không chậm trễ"
+        "vội vàng; không trì hoãn"
       ],
       "en": [
         "hurriedly",
@@ -3522,7 +3540,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Copied from the same simplified Chinese headword in the HSK 3.0 catalog, whose Vietnamese meanings cite CVDICT; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "biến thể er hoá của 幹活|干活[gan4 huo2]"
+      ]
     }
   },
   {
@@ -5840,7 +5870,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "điều có lợi; lợi ích"
+      ]
     }
   },
   {

@@ -143,7 +143,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "khỏe mạnh; cường tráng"
+      ]
     }
   },
   {
@@ -2002,13 +2014,20 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
         "bị quá hạn",
         "không kịp thời hạn",
-        "bị chậm trễ trong việc gì đó"
+        "quá hạn; chậm thời hạn"
       ],
       "en": [
         "to be overdue",

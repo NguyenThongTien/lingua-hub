@@ -1519,7 +1519,8 @@
     "language": "en",
     "word": "doll",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4013,
     "frequencyRankKind": "source-order",
@@ -1574,7 +1575,8 @@
     "language": "en",
     "word": "thrive",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4059,
     "frequencyRankKind": "source-order",
@@ -2523,7 +2525,8 @@
     "language": "en",
     "word": "airport",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2869,
     "frequencyRankKind": "source-order",
@@ -4197,7 +4200,8 @@
     "language": "en",
     "word": "ritual",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3265,
     "frequencyRankKind": "source-order",
@@ -4260,7 +4264,8 @@
     "language": "en",
     "word": "foul",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4817,
     "frequencyRankKind": "source-order",
@@ -4559,7 +4564,8 @@
     "language": "en",
     "word": "sweater",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4538,
     "frequencyRankKind": "source-order",
@@ -4620,7 +4626,8 @@
     "language": "en",
     "word": "sofa",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4146,
     "frequencyRankKind": "source-order",
@@ -5280,7 +5287,7 @@
           "id": "vi-loop-en-noun-pbA3nJNp",
           "partOfSpeech": "noun",
           "glosses": [
-            "Đường nhánh, đường vòng (đường xe lửa, đường dây điện báo (cũng) loop-line)"
+            "Đường nhánh, đường vòng (đường tàu hỏa, đường dây điện báo (cũng) loop-line)"
           ],
           "examples": []
         },
@@ -5510,7 +5517,8 @@
     "language": "en",
     "word": "vacation",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2941,
     "frequencyRankKind": "source-order",
@@ -5611,7 +5619,8 @@
     "language": "en",
     "word": "parade",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3841,
     "frequencyRankKind": "source-order",
@@ -6795,7 +6804,7 @@
           "id": "vi-runner-en-noun-yuDgVvgV",
           "partOfSpeech": "noun",
           "glosses": [
-            "Công nhân đầu máy xe lửa."
+            "Công nhân đầu máy tàu hỏa."
           ],
           "examples": []
         },
@@ -7236,7 +7245,8 @@
     "language": "en",
     "word": "robot",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3509,
     "frequencyRankKind": "source-order",
@@ -7296,7 +7306,8 @@
     "language": "en",
     "word": "dancer",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3965,
     "frequencyRankKind": "source-order",
@@ -7448,7 +7459,8 @@
     "language": "en",
     "word": "memoir",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 5015,
     "frequencyRankKind": "source-order",
@@ -8121,7 +8133,8 @@
     "language": "en",
     "word": "ambition",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3057,
     "frequencyRankKind": "source-order",
@@ -9050,7 +9063,7 @@
           "id": "vi-aboard-en-adv-VzjhUuZu",
           "partOfSpeech": "adv",
           "glosses": [
-            "Trên tàu, trên boong tàu, trên thuyền, trên xe lửa; trên máy bay."
+            "Trên tàu, trên boong tàu, trên thuyền, trên tàu hỏa; trên máy bay."
           ],
           "examples": [
             {
@@ -9088,7 +9101,7 @@
           "id": "vi-aboard-en-prep-kv0y-F1f",
           "partOfSpeech": "prep",
           "glosses": [
-            "Lên trên (tàu thuỷ, xe lửa, máy bay... )."
+            "Lên trên (tàu thuỷ, tàu hỏa, máy bay... )."
           ],
           "examples": [
             {
@@ -9097,7 +9110,7 @@
             },
             {
               "text": "to travel aboard a special train",
-              "translation": "đi du lịch trên một chuyến xe lửa đặc biệt"
+              "translation": "đi du lịch trên một chuyến tàu hỏa đặc biệt"
             }
           ]
         }
@@ -9717,7 +9730,8 @@
     "language": "en",
     "word": "chemistry",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3742,
     "frequencyRankKind": "source-order",
@@ -10149,7 +10163,8 @@
     "language": "en",
     "word": "optimistic",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3641,
     "frequencyRankKind": "source-order",
@@ -11149,7 +11164,8 @@
     "language": "en",
     "word": "headline",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3073,
     "frequencyRankKind": "source-order",
@@ -11223,7 +11239,8 @@
     "language": "en",
     "word": "luggage",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4866,
     "frequencyRankKind": "source-order",
@@ -11321,7 +11338,8 @@
     "language": "en",
     "word": "cartoon",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4031,
     "frequencyRankKind": "source-order",
@@ -11721,7 +11739,8 @@
     "language": "en",
     "word": "habitat",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4318,
     "frequencyRankKind": "source-order",
@@ -11855,7 +11874,8 @@
     "language": "en",
     "word": "apple",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 3074,
     "frequencyRankKind": "source-order",

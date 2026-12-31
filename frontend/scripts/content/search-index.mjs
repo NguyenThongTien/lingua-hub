@@ -118,9 +118,22 @@ function makeEntry(type, item, topicLevels) {
     '',
     false,
   )
+  const referenceSenses = item.dictionaryReference?.senses ?? []
+  const referenceGlosses = referenceSenses.flatMap((sense) => sense.glosses ?? [])
+  if (!summary.vi && referenceGlosses.length)
+    summary.vi = [...new Set(referenceGlosses)].join('; ')
   const searchable = [
     ...new Set(
-      strings(item)
+      [
+        ...strings(item),
+        ...referenceGlosses,
+        ...referenceSenses.flatMap((sense) =>
+          (sense.examples ?? []).flatMap((example) => [
+            example.text,
+            example.translation,
+          ]),
+        ),
+      ]
         .map((part) => part.trim())
         .filter(Boolean),
     ),

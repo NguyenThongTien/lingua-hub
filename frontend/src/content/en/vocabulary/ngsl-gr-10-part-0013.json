@@ -351,7 +351,8 @@
     "language": "en",
     "word": "melt",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 3264,
     "frequencyRankKind": "source-order",
@@ -1604,7 +1605,8 @@
     "language": "en",
     "word": "reconcile",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4954,
     "frequencyRankKind": "source-order",
@@ -3611,7 +3613,8 @@
     "language": "en",
     "word": "cheat",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4004,
     "frequencyRankKind": "source-order",
@@ -4206,7 +4209,8 @@
     "language": "en",
     "word": "vaccine",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 3680,
     "frequencyRankKind": "source-order",
@@ -5218,7 +5222,8 @@
     "language": "en",
     "word": "fridge",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 4362,
     "frequencyRankKind": "source-order",
@@ -5460,7 +5465,8 @@
     "language": "en",
     "word": "drought",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 4938,
     "frequencyRankKind": "source-order",
@@ -6483,7 +6489,8 @@
     "language": "en",
     "word": "rumor",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3049,
     "frequencyRankKind": "source-order",
@@ -6728,7 +6735,8 @@
     "language": "en",
     "word": "speculate",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4370,
     "frequencyRankKind": "source-order",
@@ -6799,7 +6807,9 @@
     "language": "en",
     "word": "noisy",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4038,
     "frequencyRankKind": "source-order",
@@ -7901,7 +7911,8 @@
     "language": "en",
     "word": "tenant",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b1"
     ],
     "frequencyRank": 3560,
     "frequencyRankKind": "source-order",
@@ -7983,7 +7994,8 @@
     "language": "en",
     "word": "globalization",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-b2"
     ],
     "frequencyRank": 4366,
     "frequencyRankKind": "source-order",
@@ -8972,6 +8984,13 @@
       "reviewStatus": "pending",
       "level": {
         "system": "unclassified"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "dictionaryReference": {
@@ -8987,6 +9006,11 @@
         "ˈmɑː"
       ],
       "senses": []
+    },
+    "meanings": {
+      "vi": [
+        "mẹ; má (cách gọi thân mật)"
+      ]
     }
   },
   {
@@ -10705,7 +10729,8 @@
     "language": "en",
     "word": "bathroom",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a1"
     ],
     "frequencyRank": 2888,
     "frequencyRankKind": "source-order",
@@ -11447,7 +11472,8 @@
     "language": "en",
     "word": "wool",
     "topicIds": [
-      "en-ngsl-gr"
+      "en-ngsl-gr",
+      "en-ngsl-level-a2"
     ],
     "frequencyRank": 4448,
     "frequencyRankKind": "source-order",

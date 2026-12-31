@@ -144,7 +144,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "điểm bất lợi; tác hại"
+      ]
     }
   },
   {
@@ -521,7 +533,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "hoạt bát; năng động"
+      ]
     }
   },
   {
@@ -889,7 +913,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "về cơ bản; nhìn chung"
+      ]
     }
   },
   {
@@ -999,12 +1035,18 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "kịp thời; đúng lúc",
-        "ngay lập tức; không chậm trễ"
+        "kịp thời; đúng lúc; nhanh chóng"
       ],
       "en": [
         "timely; at the right time",
@@ -1906,7 +1948,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Vietnamese translation written from the Chinese headword and Pinyin; pending editorial review."
+        }
       }
+    },
+    "meanings": {
+      "vi": [
+        "giá; giá tiền"
+      ]
     }
   },
   {
@@ -6254,12 +6308,19 @@
         "system": "HSK",
         "version": "3.0",
         "level": 4
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "Editorial correction toward standard Hanoi Vietnamese; pending editorial review."
+        }
       }
     },
     "meanings": {
       "vi": [
-        "không có đủ thời gian (làm gì đó)",
-        "quá trễ (để làm gì đó)"
+        "không có đủ thời gian (để làm gì đó)",
+        "quá muộn (để làm gì đó)"
       ],
       "en": [
         "there's not enough time (to do sth); it's too late"

@@ -2409,6 +2409,13 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
@@ -2416,6 +2423,11 @@
         "final and most important item (on a program, schedule etc); grand finale; (attributive) final; climactic",
         "(traditional Chinese opera) penultimate item on the program",
         "Taiwan pr. [ya1zhou2]"
+      ],
+      "vi": [
+        "tiết mục cuối cùng và quan trọng nhất; màn kết thúc đặc sắc",
+        "tiết mục áp chót trong chương trình kinh kịch truyền thống",
+        "cuối cùng; cao trào (đứng trước danh từ)"
       ]
     }
   },
@@ -3361,12 +3373,23 @@
         "system": "HSK",
         "version": "3.0",
         "level": "7-9"
+      },
+      "generatedFields": {
+        "vi": {
+          "origin": "generated",
+          "reviewStatus": "pending",
+          "method": "AI-assisted Vietnamese translation from the source definition; pending editorial review."
+        }
       }
     },
     "meanings": {
       "en": [
         "(Buddhism) Yama, the King of Hell",
         "(fig.) cruel and tyrannical person"
+      ],
+      "vi": [
+        "Diêm Vương (Phật giáo); vua cõi âm",
+        "người tàn nhẫn, chuyên quyền (nghĩa bóng)"
       ]
     }
   },
